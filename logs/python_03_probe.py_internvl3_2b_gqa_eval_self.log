@@ -1,3 +1,6 @@
 [internvl3_2b] gqa_eval/self: 2644 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
   48/2644  1.4 min
+  96/2644  2.7 min
+  144/2644  3.9 min
+  192/2644  5.3 min
