@@ -61,3 +61,5 @@
 11-13 11:48 START gpu5: python 03_probe.py qwen25vl3b gqa_testdev plain --bs 16
 11-13 12:09 END(0) gpu4: python 03_probe.py qwen3vl8b gqa_dev main --bs 8
 11-13 12:09 START gpu4: python 03_probe.py qwen25vl7b gqa_dev self --bs 8
+11-13 12:09 END(0) gpu4: python 03_probe.py qwen25vl7b gqa_dev self --bs 8
+11-13 12:09 START gpu4: python 03_probe.py internvl3_8b gqa_eval self --bs 8

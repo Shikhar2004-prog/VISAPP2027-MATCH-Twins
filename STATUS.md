@@ -1,6 +1,6 @@
-# Status (2026-11-13 12:09 UTC)
+# Status (2026-11-13 12:10 UTC)
 
-**Jobs:** 26 finished (0 failed), 8 running, 51 queued.
+**Jobs:** 27 finished (1 failed), 8 running, 51 queued.
 
 Running now:
 
@@ -11,7 +11,10 @@ Running now:
 - `python 03_probe.py qwen25vl3b pope_full plain --bs 16`
 - `bash sweep_dev.sh m2d5t5 2.0 0.5 0.5`
 - `python 03_probe.py qwen25vl3b gqa_testdev plain --bs 16`
-- `python 03_probe.py qwen25vl7b gqa_dev self --bs 8`
+- `python 03_probe.py internvl3_8b gqa_eval self --bs 8`
+
+Failed:
+- `11-13 12:09 END(0) gpu4: python 03_probe.py qwen25vl7b gqa_dev self --bs 8  [Traceback in log]`
 
 ## Training (Qwen2.5-VL-3B, LoRA)
 
@@ -28,7 +31,7 @@ Running now:
 | model | dataset | n | acc | ECA (twin) | naive ECA | fragile | evidence share of p(gold) | artifact |
 |---|---|---|---|---|---|---|---|---|
 | internvl3_2b | gqa_eval | 1000 | 0.657 | 0.271 | 0.291 | 0.024 | 0.222 | 0.004 |
-| internvl3_2b | pope_eval | 511 | 0.890 | 0.413 | 0.423 | 0.012 | 0.406 | -0.005 |
+| internvl3_2b | pope_eval | 529 | 0.892 | 0.408 | 0.418 | 0.011 | 0.404 | -0.005 |
 | internvl3_8b | pope_eval | 914 | 0.949 | 0.329 | 0.334 | 0.004 | 0.324 | -0.001 |
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b+cfunk | gqa_eval | 886 | 0.630 | 0.365 | 0.552 | 0.203 | 0.324 | 0.179 |
@@ -46,7 +49,7 @@ Running now:
 
 | model | flip when evidence masked | flip when twin masked | twin-induced false 'yes' on no-items |
 |---|---|---|---|
-| internvl3_2b | 0.475 | 0.017 | 0.033 |
+| internvl3_2b | 0.468 | 0.016 | 0.032 |
 | internvl3_8b | 0.352 | 0.005 | 0.022 |
 | llavaov7b | 0.472 | 0.006 | 0.011 |
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |

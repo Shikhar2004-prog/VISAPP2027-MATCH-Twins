@@ -8,6 +8,12 @@ started = {l.split(": ", 1)[1]: l for l in wl if " START " in l}
 ended = {l.split(": ", 1)[1]: l for l in wl if " END(" in l}
 running = [c for c in started if c not in ended]
 fails = [l for l in ended.values() if "END(0)" not in l]
+import re as _re
+for c in ended:
+    tag = _re.sub(r"[ /]", "_", c)[:80]
+    lp = f"{R}/logs/{tag}.log"
+    if os.path.exists(lp) and "Traceback" in open(lp, errors="ignore").read() and ended[c] not in fails:
+        fails.append(ended[c] + "  [Traceback in log]")
 out.append(f"**Jobs:** {len(ended)} finished ({len(fails)} failed), {len(running)} running, "
            f"{sum(len(open(q).read().split(chr(10))) - 1 for q in glob.glob(f'{R}/queue/*.txt'))} queued.\n")
 if running:

@@ -28,7 +28,7 @@ ground = {}
 if args.condset == "self":
     for g in load_jsonl(f"{RES}/ground/{args.dataset}.jsonl"):
         ground[g["qid"]] = g
-    rows = [r for r in rows if r["qid"] in ground and ground[r["qid"]]["twins"]]
+    rows = [r for r in rows if r["qid"] in ground and len(ground[r["qid"]]["twins"]) >= 3]
 
 if args.condset == "main":
     CONDS = ["O", "N", "B:gray", "E:gray", "T0:gray", "T1:gray", "T2:gray"]
