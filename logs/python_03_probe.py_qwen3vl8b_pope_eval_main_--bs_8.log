@@ -60,3 +60,13 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   1856/2189  45.9 min
   1888/2189  46.8 min
   1920/2189  47.9 min
+  1952/2189  48.9 min
+  1984/2189  49.9 min
+  2016/2189  50.9 min
+  2048/2189  52.0 min
+  2080/2189  52.9 min
+  2112/2189  53.9 min
+  2144/2189  55.0 min
+  2176/2189  56.0 min
+  2189/2189  56.4 min
+FINISHED qwen3vl8b pope_eval main

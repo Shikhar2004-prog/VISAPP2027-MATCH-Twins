@@ -23,3 +23,5 @@
 11-13 06:11 START gpu5: python 03_probe.py qwen25vl3b gqa_eval main
 11-13 06:35 END(0) gpu2: python 04_match.py qwen25vl3b match --steps 1500 --gc 1
 11-13 06:35 START gpu2: bash eval_adapter.sh qwen25vl3b match ops
+11-13 06:44 END(0) gpu5: python 03_probe.py qwen3vl8b pope_eval main --bs 8
+11-13 06:44 START gpu5: python 03_probe.py qwen25vl7b gqa_dev main --bs 8
