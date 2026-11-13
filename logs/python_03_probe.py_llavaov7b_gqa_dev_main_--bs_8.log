@@ -1,2 +1,6 @@
 [llavaov7b] gqa_dev/main: 749 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  32/749  7.6 min
+  64/749  14.0 min
+  96/749  21.8 min
+  128/749  29.2 min
