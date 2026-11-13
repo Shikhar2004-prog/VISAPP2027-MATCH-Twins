@@ -33,3 +33,6 @@ A reviewer-style audit of the project after the first ~20 finished jobs. Each po
 - **Go: lead with training-induced artifacts.** CF-Unknown (DeFacto-style, unmatched random-box controls) on GQA (2304/3000): naive ECA .299 → .554, but twin-corrected ECA only .276 → .362; fragile 2.9% → 20.2%; artifact +.010 → +.178; accuracy .672 → .623. The twin exposes a learned mask detector.
 - MATCH m2/λD .25/λT 1: no artifact (−.000), fragile halved on dev, but ECA .255 vs base .279 on dev → too weak. Queued λD = 1.0 (m2d1t1) with priority; SFT (the fair same-budget control) next on GPU2.
 - Corollary 1(ii) ranking test, 3 models on POPE: cross-model SD of log operator ratios, DiD .049 vs naive .067 → supports leakage being an operator property.
+
+## Update 2026-11-13 17:20 UTC: MATCH works on balanced data
+Dev split (GQA, Qwen2.5-VL-3B): MATCH m=2, λD=.5, λT=.5 reaches acc .722 (base .709), ECA .473 (base .279), fragile 4.8%, artifact .041. CF-Unknown on dev (partial): ECA .397, fragile 20.5%, artifact .197. MATCH is Pareto-better than base on dev, so it is claimed if test confirms. The test evaluation is queued with priority; the remaining sweep configs (λD=1.0, m=1) still compete on dev.
