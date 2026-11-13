@@ -4,4 +4,3 @@ python 03_probe.py internvl3_2b gqa_eval self
 python 03_probe.py internvl3_2b pope_eval self
 python 03_probe.py qwen3vl4b gqa_dev self
 python 03_probe.py qwen3vl4b gqa_eval self
-python 03_probe.py qwen3vl4b pope_eval self

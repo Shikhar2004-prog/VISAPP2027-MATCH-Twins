@@ -1,1 +1,1 @@
-python 03_probe.py smolvlm500m gqa_eval main
+python 03_probe.py qwen3vl4b pope_eval self
