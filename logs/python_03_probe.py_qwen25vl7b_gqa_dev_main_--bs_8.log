@@ -1,2 +1,8 @@
 [qwen25vl7b] gqa_dev/main: 749 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  32/749  1.6 min
+  64/749  3.3 min
+  96/749  5.1 min
+  128/749  6.7 min
+  160/749  8.4 min
+  192/749  10.0 min
