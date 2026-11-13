@@ -161,3 +161,5 @@
 11-13 21:41 START gpu3: bash sweep_dev.sh m2d1t1 2.0 1.0 1.0
 11-13 22:33 END(0) gpu5: python 03_probe.py qwen3vl8b gqa_eval self --bs 8
 11-13 22:33 START gpu5: python 03_probe.py qwen25vl7b pope_eval ops --n 600 --bs 8
+11-13 23:19 END(0) gpu4: python 03_probe.py qwen25vl7b gqa_eval self --bs 8
+11-13 23:19 START gpu4: python 03_probe.py internvl3_8b pope_eval self --bs 8

@@ -1,1 +1,0 @@
-python 03_probe.py internvl3_8b pope_eval self --bs 8
