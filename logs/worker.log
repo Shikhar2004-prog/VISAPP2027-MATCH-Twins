@@ -153,3 +153,5 @@
 11-13 19:49 END(0) gpu6: python 03_probe.py smolvlm2b gqa_eval self
 11-13 19:59 END(0) gpu5: python 03_probe.py qwen3vl4b pope_eval self
 11-13 19:59 START gpu5: python 03_probe.py qwen3vl8b gqa_eval self --bs 8
+11-13 21:05 END(0) gpu5: python 04_match.py qwen25vl3b naive --steps 1500 --gc 1
+11-13 21:05 START gpu5: bash eval_adapter.sh qwen25vl3b naive
