@@ -1,4 +1,4 @@
-# Status (2026-11-13 17:00 UTC)
+# Status (2026-11-13 17:01 UTC)
 
 **Jobs:** 48 finished (0 failed), 9 running, 32 queued.
 
@@ -44,11 +44,11 @@ Running now:
 | qwen3vl4b | gqa_eval | 2418 | 0.703 | 0.283 | 0.297 | 0.016 | 0.268 | 0.001 |
 | qwen3vl4b | pope_eval | 914 | 0.902 | 0.432 | 0.437 | 0.008 | 0.423 | -0.003 |
 | qwen3vl8b | pope_eval | 914 | 0.898 | 0.405 | 0.412 | 0.009 | 0.397 | -0.005 |
-| smolvlm256m | gqa_eval | 403 | 0.395 | 0.117 | 0.154 | 0.060 | 0.091 | 0.019 |
+| smolvlm256m | gqa_eval | 438 | 0.395 | 0.123 | 0.162 | 0.059 | 0.092 | 0.020 |
 | smolvlm256m | pope_eval | 914 | 0.563 | 0.317 | 0.357 | 0.053 | 0.264 | 0.017 |
 | smolvlm2b | gqa_eval | 2014 | 0.396 | 0.128 | 0.153 | 0.035 | 0.084 | 0.011 |
 | smolvlm2b | pope_eval | 914 | 0.674 | 0.411 | 0.491 | 0.088 | 0.272 | 0.067 |
-| smolvlm500m | gqa_eval | 241 | 0.473 | 0.158 | 0.191 | 0.041 | 0.123 | 0.012 |
+| smolvlm500m | gqa_eval | 284 | 0.465 | 0.158 | 0.194 | 0.042 | 0.134 | 0.008 |
 | smolvlm500m | pope_eval | 914 | 0.720 | 0.388 | 0.412 | 0.026 | 0.340 | 0.006 |
 
 ## POPE yes-items: answer flips among originally-correct items
