@@ -27,6 +27,7 @@ ap.add_argument("--lr", type=float, default=1e-4); ap.add_argument("--margin", t
 ap.add_argument("--ld", type=float, default=0.5); ap.add_argument("--lt", type=float, default=0.5)
 ap.add_argument("--rank", type=int, default=16); ap.add_argument("--seed", type=int, default=0)
 ap.add_argument("--tag", default=""); ap.add_argument("--gc", type=int, default=0)
+ap.add_argument("--data", default="gqa_train_bal")
 args = ap.parse_args()
 torch.manual_seed(args.seed); random.seed(args.seed); np.random.seed(args.seed)
 TRAIN_OPS = ["gray", "black", "blur", "noise"]
@@ -34,7 +35,7 @@ UNK = "unanswerable"
 out_dir = f"{ROOT}/ckpt/{args.model}_{args.variant}{args.tag}"
 os.makedirs(out_dir, exist_ok=True)
 
-rows = load_jsonl(f"{PROC}/gqa_train.jsonl")
+rows = load_jsonl(f"{PROC}/{args.data}.jsonl")
 random.Random(args.seed).shuffle(rows)
 vlm = VLM(args.model)
 model = vlm.model
