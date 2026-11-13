@@ -1,2 +1,15 @@
 [qwen25vl3b] gqa_eval/main: 3000 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  48/3000  1.8 min
+  96/3000  3.5 min
+  144/3000  5.4 min
+  192/3000  7.1 min
+  240/3000  8.7 min
+  288/3000  10.4 min
+  336/3000  12.2 min
+  384/3000  14.0 min
+  432/3000  15.7 min
+  480/3000  17.4 min
+  528/3000  19.1 min
+  576/3000  20.9 min
+  624/3000  22.6 min
