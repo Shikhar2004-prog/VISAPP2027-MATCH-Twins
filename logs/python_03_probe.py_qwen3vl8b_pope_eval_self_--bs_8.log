@@ -48,3 +48,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   1472/1840  63.6 min
   1504/1840  65.1 min
   1536/1840  66.1 min
+  1568/1840  67.6 min
+  1600/1840  69.0 min
+  1632/1840  70.3 min
+  1664/1840  71.9 min
+  1696/1840  73.3 min
+  1728/1840  74.8 min
+  1760/1840  76.1 min
+  1792/1840  77.5 min
+  1824/1840  78.9 min
+  1840/1840  79.6 min
+FINISHED qwen3vl8b pope_eval self

@@ -83,3 +83,7 @@
 11-13 13:55 START gpu5: python 03_probe.py internvl3_8b gqa_eval self --bs 8
 11-13 14:12 END(0) gpu4: python 03_probe.py internvl3_8b gqa_dev main --bs 8
 11-13 14:12 START gpu4: python 03_probe.py internvl3_8b gqa_eval ops --n 600 --bs 8
+11-13 14:26 END(0) gpu4: python 03_probe.py qwen3vl8b pope_eval self --bs 8
+11-13 14:26 START gpu4: python 03_probe.py internvl3_8b gqa_eval main --bs 8
+11-13 14:27 END(0) gpu2: python 03_probe.py qwen2vl2b gqa_eval main
+11-13 14:27 START gpu2: python 03_probe.py qwen2vl2b gqa_dev main
