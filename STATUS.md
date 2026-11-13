@@ -1,31 +1,30 @@
-# Status (2026-11-13 18:54 UTC)
+# Status (2026-11-13 19:01 UTC)
 
-**Jobs:** 63 finished (0 failed), 10 running, 17 queued.
+**Jobs:** 64 finished (0 failed), 9 running, 16 queued.
 
 Running now:
 
-- `python 04_match.py qwen25vl3b sft --steps 1500 --gc 1`
 - `bash eval_adapter.sh qwen25vl3b cfunk ops`
 - `bash eval_adapter.sh qwen25vl3b match_m2d5t5 ops`
 - `python 03_probe.py qwen25vl3b gqa_eval self --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_cfunk --tag cfunk`
 - `python 04_match.py qwen25vl3b naive --steps 1500 --gc 1`
 - `python 03_probe.py qwen3vl4b gqa_eval self`
-- `python 03_probe.py internvl3_2b gqa_eval self`
 - `python 03_probe.py smolvlm2b gqa_eval self`
 - `bash sweep_dev.sh m1d25t1 1.0 0.25 1.0`
 - `python 03_probe.py qwen3vl4b pope_eval self`
+- `python 03_probe.py qwen25vl3b gqa_dev main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_sft --tag sft`
 
 ## Training (Qwen2.5-VL-3B, LoRA)
 
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
 | qwen25vl3b_cfunk (done) | 1500 | 0.483 | nan | nan |
-| qwen25vl3b_match_m1d25t1 (training) | 26 | 2.497 | 2.512 | 0.11 |
+| qwen25vl3b_match_m1d25t1 (training) | 51 | 0.834 | 0.935 | 0.18 |
 | qwen25vl3b_match_m2d25t1 (done) | 1500 | 0.462 | 0.459 | 1.40 |
 | qwen25vl3b_match_m2d5t5 (done) | 1500 | 0.434 | 1.231 | 3.55 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
-| qwen25vl3b_naive (training) | 651 | 0.995 | nan | 13.28 |
-| qwen25vl3b_sft (training) | 1401 | 0.610 | nan | nan |
+| qwen25vl3b_naive (training) | 701 | 0.379 | nan | 11.54 |
+| qwen25vl3b_sft (done) | 1500 | 0.465 | nan | nan |
 | qwen25vl3b_sft_v0 (done) | 1500 | 1.371 | nan | nan |
 
 ## Evidence-contingent accuracy (evidence-necessary items, gray masks; partial runs included)
@@ -39,7 +38,7 @@ Running now:
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b+cfunk | gqa_eval | 2418 | 0.653 | 0.377 | 0.579 | 0.213 | 0.322 | 0.194 |
 | qwen25vl3b+cfunk | pope_eval | 914 | 0.941 | 0.367 | 0.828 | 0.514 | 0.243 | 0.430 |
-| qwen25vl3b+match_m2d5t5 | gqa_eval | 1038 | 0.656 | 0.451 | 0.500 | 0.054 | 0.419 | 0.051 |
+| qwen25vl3b+match_m2d5t5 | gqa_eval | 1165 | 0.649 | 0.441 | 0.490 | 0.053 | 0.412 | 0.052 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | gqa_eval | 2418 | 0.670 | 0.294 | 0.310 | 0.020 | 0.257 | 0.006 |

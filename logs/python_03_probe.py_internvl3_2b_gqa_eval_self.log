@@ -50,3 +50,10 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   2304/2644  52.5 min
   2352/2644  53.4 min
   2400/2644  54.3 min
+  2448/2644  55.4 min
+  2496/2644  56.4 min
+  2544/2644  57.4 min
+  2592/2644  58.3 min
+  2640/2644  59.3 min
+  2644/2644  59.5 min
+FINISHED internvl3_2b gqa_eval self
