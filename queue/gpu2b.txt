@@ -1,0 +1,1 @@
+python 03_probe.py qwen3vl4b gqa_eval self

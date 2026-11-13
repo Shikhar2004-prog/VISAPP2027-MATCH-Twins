@@ -53,6 +53,11 @@ def big_ok(n):
     return n in BIG_OK or n in st.get("big_ok", [])
 
 
+def movable(cmd):
+    """only independent jobs may change queue: plain probes / grounding without a trained adapter"""
+    return cmd.startswith(("python 03_probe.py", "python 05_ground.py")) and "--adapter" not in cmd
+
+
 def compatible(cmd):
     names = [n for n in qfiles()]
     return [n for n in names if (not BIG.search(cmd)) or big_ok(n)]
@@ -155,6 +160,8 @@ def cycle():
             moved = []
             def take(lines):
                 for i in range(len(lines) - 1, -1, -1):
+                    if not movable(lines[i]):
+                        continue
                     if (not BIG.search(lines[i])) or big_ok(n):
                         moved.append(lines.pop(i)); return lines
                 return None
