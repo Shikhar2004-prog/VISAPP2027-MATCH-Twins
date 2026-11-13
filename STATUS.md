@@ -1,18 +1,18 @@
-# Status (2026-11-13 17:12 UTC)
+# Status (2026-11-13 17:17 UTC)
 
-**Jobs:** 49 finished (0 failed), 9 running, 31 queued.
+**Jobs:** 50 finished (0 failed), 9 running, 30 queued.
 
 Running now:
 
 - `bash eval_adapter.sh qwen25vl3b cfunk ops`
 - `bash sweep_dev.sh m2d5t5 2.0 0.5 0.5`
-- `python 03_probe.py smolvlm2b gqa_eval main`
 - `python 03_probe.py qwen25vl7b pope_eval self --bs 8`
 - `python 03_probe.py smolvlm256m gqa_eval main`
 - `python 03_probe.py smolvlm500m gqa_eval main`
 - `python 03_probe.py qwen25vl3b gqa_dev main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_cfunk --tag cfunk`
 - `python 03_probe.py qwen25vl3b gqa_dev self --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_cfunk --tag cfunk`
 - `python 03_probe.py qwen2vl2b pope_eval self`
+- `python 03_probe.py smolvlm2b gqa_dev main`
 
 ## Training (Qwen2.5-VL-3B, LoRA)
 
@@ -44,11 +44,11 @@ Running now:
 | qwen3vl4b | gqa_eval | 2418 | 0.703 | 0.283 | 0.297 | 0.016 | 0.268 | 0.001 |
 | qwen3vl4b | pope_eval | 914 | 0.902 | 0.432 | 0.437 | 0.008 | 0.423 | -0.003 |
 | qwen3vl8b | pope_eval | 914 | 0.898 | 0.405 | 0.412 | 0.009 | 0.397 | -0.005 |
-| smolvlm256m | gqa_eval | 646 | 0.385 | 0.125 | 0.169 | 0.062 | 0.090 | 0.019 |
+| smolvlm256m | gqa_eval | 763 | 0.381 | 0.119 | 0.166 | 0.066 | 0.086 | 0.020 |
 | smolvlm256m | pope_eval | 914 | 0.563 | 0.317 | 0.357 | 0.053 | 0.264 | 0.017 |
-| smolvlm2b | gqa_eval | 2319 | 0.415 | 0.131 | 0.157 | 0.034 | 0.085 | 0.012 |
+| smolvlm2b | gqa_eval | 2418 | 0.408 | 0.128 | 0.153 | 0.034 | 0.083 | 0.012 |
 | smolvlm2b | pope_eval | 914 | 0.674 | 0.411 | 0.491 | 0.088 | 0.272 | 0.067 |
-| smolvlm500m | gqa_eval | 521 | 0.441 | 0.167 | 0.200 | 0.046 | 0.135 | 0.003 |
+| smolvlm500m | gqa_eval | 602 | 0.432 | 0.168 | 0.196 | 0.040 | 0.134 | 0.004 |
 | smolvlm500m | pope_eval | 914 | 0.720 | 0.388 | 0.412 | 0.026 | 0.340 | 0.006 |
 
 ## POPE yes-items: answer flips among originally-correct items

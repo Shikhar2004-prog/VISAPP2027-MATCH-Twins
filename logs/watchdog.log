@@ -14,3 +14,4 @@
 11-13 17:01 SYNC pushed 04579f4
 11-13 17:09 BALANCE: moved 'bash eval_adapter.sh qwen25vl3b maskaug' gpu2 -> gpu2b
 11-13 17:09 BALANCE: moved 'python 03_probe.py qwen3vl4b gqa_eval self' gpu3b -> gpu2b
+11-13 17:12 SYNC pushed 5dc6115
