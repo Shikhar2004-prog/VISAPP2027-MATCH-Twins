@@ -141,6 +141,24 @@ if __name__ == "__main__":
                                      naive_range=float(max(nv) - min(nv)), did_range=float(max(dd) - min(dd)),
                                      flipE_range=float(max(fe) - min(fe)), flipDiD_range=float(max(fd) - min(fd)))
             OPS[f"{m}|{ds}"] = res
+    # Corollary 1(ii): cross-model consistency of operator ratios, DiD vs naive
+    RAT = {}
+    for ds in ["gqa_eval", "pope_eval"]:
+        ms = [k for k in OPS if k.endswith("|" + ds) and "+" not in k]
+        if len(ms) < 2:
+            continue
+        ops_ = ["black", "blur", "noise", "inpaint"]
+        out = {}
+        for est in ["naive", "did"]:
+            L = np.array([[math.log(max(1e-6, OPS[k][o][est][0]) / max(1e-6, OPS[k]["gray"][est][0])) for o in ops_] for k in ms])
+            out[est] = dict(per_model={k.split("|")[0]: dict(zip(ops_, np.exp(L[i]).round(3).tolist())) for i, k in enumerate(ms)},
+                            mean_sd_logratio=float(L.std(0).mean()))
+        # artifact per operator per model
+        out["artifact"] = {k.split("|")[0]: {o: OPS[k][o]["art"][0] for o in ["gray"] + ops_} for k in ms}
+        RAT[ds] = out
+    json.dump(RAT, open(f"{OUT}/ratios.json", "w"), indent=1)
+    for ds, v in RAT.items():
+        print(ds, "cross-model SD of log(op/gray) ratios: naive %.3f vs DiD %.3f" % (v["naive"]["mean_sd_logratio"], v["did"]["mean_sd_logratio"]))
     for n, o in [("decomp", DEC), ("eca", ECA), ("ops", OPS), ("pope", POPE), ("bytype", BYT)]:
         json.dump(o, open(f"{OUT}/{n}.json", "w"), indent=1)
     # console summary

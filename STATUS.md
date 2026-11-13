@@ -1,4 +1,4 @@
-# Status (2026-11-13 11:49 UTC)
+# Status (2026-11-13 11:50 UTC)
 
 **Jobs:** 25 finished (0 failed), 8 running, 52 queued.
 
@@ -19,7 +19,7 @@ Running now:
 |---|---|---|---|---|
 | qwen25vl3b_cfunk (done) | 1500 | 0.483 | nan | nan |
 | qwen25vl3b_match_m2d25t1 (done) | 1500 | 0.462 | 0.459 | 1.40 |
-| qwen25vl3b_match_m2d5t5 (training) | 26 | 2.515 | 2.509 | 0.00 |
+| qwen25vl3b_match_m2d5t5 (training) | 51 | 0.864 | 0.902 | 0.01 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
 | qwen25vl3b_sft_v0 (done) | 1500 | 1.371 | nan | nan |
 
@@ -31,7 +31,7 @@ Running now:
 | internvl3_2b | pope_eval | 382 | 0.882 | 0.387 | 0.401 | 0.016 | 0.386 | -0.002 |
 | internvl3_8b | pope_eval | 914 | 0.949 | 0.329 | 0.334 | 0.004 | 0.324 | -0.001 |
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
-| qwen25vl3b+cfunk | gqa_eval | 723 | 0.646 | 0.360 | 0.560 | 0.217 | 0.323 | 0.182 |
+| qwen25vl3b+cfunk | gqa_eval | 763 | 0.644 | 0.359 | 0.560 | 0.216 | 0.324 | 0.183 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | gqa_eval | 2418 | 0.670 | 0.294 | 0.310 | 0.020 | 0.257 | 0.006 |

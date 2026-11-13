@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  13 NOV 2026 11:48
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  13 NOV 2026 11:50
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -866,18 +866,23 @@ File: figs/decomp.pdf Graphic file (type pdf)
 <use figs/decomp.pdf>
 Package pdftex.def Info: figs/decomp.pdf  used on input line 25.
 (pdftex.def)             Requested size: 413.62303pt x 159.31921pt.
- [6 <./figs/bytype.pdf>] (./tables/ops.tex
-Underfull \hbox (badness 1509) in paragraph at lines 3--3
-[]\OT1/ptm/m/n/9 Table 2: |Op-er-a-tor study, Qwen2.5-VL-3B on POPE-
+
+Underfull \hbox (badness 1168) in paragraph at lines 40--41
+\OT1/ptm/b/n/10 Artifact-free mod-els. \OT1/ptm/m/n/10 For Qwen2.5-VL-3B and
+ []
+
+[6 <./figs/bytype.pdf>] (./tables/ops.tex
+Overfull \hbox (37.33795pt too wide) in paragraph at lines 5--18
+ [][] 
  []
 
 )
 <figs/ops.pdf, id=103, 486.9094pt x 162.55606pt>
 File: figs/ops.pdf Graphic file (type pdf)
 <use figs/ops.pdf>
-Package pdftex.def Info: figs/ops.pdf  used on input line 44.
+Package pdftex.def Info: figs/ops.pdf  used on input line 50.
 (pdftex.def)             Requested size: 213.41443pt x 71.24707pt.
-) (./sec_conclusion.tex) [7 <./figs/decomp.pdf> <./figs/ops.pdf>] (./main.bbl
+) (./sec_conclusion.tex [7 <./figs/decomp.pdf> <./figs/ops.pdf>]) (./main.bbl
 Underfull \hbox (badness 1052) in paragraph at lines 57--61
 []\OT1/ptm/m/n/9 Dai, Y., Huang, B., Zhang, H., and Xie, H. (2026).
  []
@@ -924,13 +929,13 @@ Underfull \hbox (badness 1478) in paragraph at lines 302--306
 nt
  []
 
-
+[9]
 Underfull \hbox (badness 1062) in paragraph at lines 315--320
 \OT1/ptm/m/n/9 grounded and faith-ful rea-son-ing.  \OT1/ptm/m/it/9 arXiv prepr
 int
  []
 
-[9]) [10
+) [10
 
 ] (./main.aux)
  ***********
@@ -958,7 +963,7 @@ pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share
 /texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-
 dist/fonts/type1/urw/times/utmri8a.pfb></usr/share/texlive/texmf-dist/fonts/typ
 e1/urw/zapfchan/uzcmi8a.pfb>
-Output written on main.pdf (10 pages, 908361 bytes).
+Output written on main.pdf (10 pages, 909485 bytes).
 PDF statistics:
  227 PDF objects out of 1000 (max. 8388607)
  126 compressed objects within 2 object streams

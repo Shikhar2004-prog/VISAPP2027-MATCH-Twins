@@ -33,20 +33,28 @@ def pope_table():
 
 def ops_table():
     O = J("ops")
-    k = "qwen25vl3b|pope_eval"
-    if k not in O:
-        open(f"{T}/ops.tex", "w").write("")
-        return
-    v = O[k]
-    rows = [f"\\textsc{{{op}}} & {v[op]['naive'][0]:.2f} & {v[op]['did'][0]:.2f} & {v[op]['art'][0]:+.3f} & "
-            f"{f3(v[op]['flipE'][0])} & {f3(v[op]['flipT'][0])} & {f3(v[op]['prior'][0])} \\\\" for op in
-            ["gray", "black", "blur", "noise", "inpaint"]]
-    s = ("\\begin{table}[t]\n\\centering\\small\\setlength{\\tabcolsep}{3.5pt}\n"
-         f"\\caption{{Operator study, Qwen2.5-VL-3B on POPE-Evidence ($n={v['gray']['n']}$). Drops in nats; "
-         "prior = $p(\\text{yes})$ for a fully masked image.}\n\\label{tab:ops}\n"
-         "\\begin{tabular}{lrrrrrr}\n\\toprule\n"
-         "Operator & naive $D$ & twin $\\hat\\Delta$ & artifact & flip$_E$ & flip$_T$ & prior \\\\\n\\midrule\n"
-         + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
+    ms = [m for m in NAMES if f"{m}|pope_eval" in O][:3]
+    if not ms:
+        open(f"{T}/ops.tex", "w").write(""); return
+    ops = ["gray", "black", "blur", "noise", "inpaint"]
+    head = " & ".join(f"\\multicolumn{{3}}{{c}}{{{NAMES[m]}}}" for m in ms)
+    cm = "".join(f"\\cmidrule(lr){{{2 + 3 * i}-{4 + 3 * i}}}" for i in range(len(ms)))
+    sub = " & ".join(["$D$ & $\\hat\\Delta$ & flip$_T$"] * len(ms))
+    rows = []
+    for op in ops:
+        cells = []
+        for m in ms:
+            v = O[f"{m}|pope_eval"][op]
+            cells += [f"{v['naive'][0]:.2f}", f"{v['did'][0]:.2f}", f3(v['flipT'][0])]
+        prior = f3(O[f"{ms[0]}|pope_eval"][op]["prior"][0])
+        rows.append(f"\\textsc{{{op}}} & " + " & ".join(cells) + f" & {prior} \\\\")
+    n = O[f"{ms[0]}|pope_eval"]["gray"]["n"]
+    s = ("\\begin{table}[t]\n\\centering\\footnotesize\\setlength{\\tabcolsep}{2.4pt}\n"
+         f"\\caption{{Operator study on POPE-Evidence yes-items ($n={n}$). $D$: naive drop, $\\hat\\Delta$: twin DiD (nats); "
+         "flip$_T$: correct answers lost under a twin; prior: $p(\\text{yes})$ of the first model for a fully masked image.}\n\\label{tab:ops}\n"
+         "\\begin{tabular}{l" + "ccc" * len(ms) + "c}\n\\toprule\n"
+         f" & {head} & \\\\\n{cm}\n"
+         f"Op. & {sub} & prior \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
     open(f"{T}/ops.tex", "w").write(s)
 
 
