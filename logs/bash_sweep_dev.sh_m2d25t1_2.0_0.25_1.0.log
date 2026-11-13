@@ -68,3 +68,6 @@ TRAINED /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d25t1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
   48/749  1.5 min
   96/749  2.8 min
+  144/749  4.3 min
+  192/749  5.7 min
+  240/749  7.1 min
