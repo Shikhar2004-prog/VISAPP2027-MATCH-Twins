@@ -1,4 +1,4 @@
-# Status (2026-11-13 11:50 UTC)
+# Status (2026-11-13 11:52 UTC)
 
 **Jobs:** 25 finished (0 failed), 8 running, 52 queued.
 
@@ -27,8 +27,8 @@ Running now:
 
 | model | dataset | n | acc | ECA (twin) | naive ECA | fragile | evidence share of p(gold) | artifact |
 |---|---|---|---|---|---|---|---|---|
-| internvl3_2b | gqa_eval | 723 | 0.647 | 0.271 | 0.288 | 0.021 | 0.224 | 0.001 |
-| internvl3_2b | pope_eval | 382 | 0.882 | 0.387 | 0.401 | 0.016 | 0.386 | -0.002 |
+| internvl3_2b | gqa_eval | 763 | 0.646 | 0.265 | 0.282 | 0.021 | 0.219 | 0.001 |
+| internvl3_2b | pope_eval | 401 | 0.883 | 0.389 | 0.401 | 0.015 | 0.389 | -0.004 |
 | internvl3_8b | pope_eval | 914 | 0.949 | 0.329 | 0.334 | 0.004 | 0.324 | -0.001 |
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b+cfunk | gqa_eval | 763 | 0.644 | 0.359 | 0.560 | 0.216 | 0.324 | 0.183 |
@@ -46,7 +46,7 @@ Running now:
 
 | model | flip when evidence masked | flip when twin masked | twin-induced false 'yes' on no-items |
 |---|---|---|---|
-| internvl3_2b | 0.454 | 0.020 | 0.039 |
+| internvl3_2b | 0.455 | 0.019 | 0.038 |
 | internvl3_8b | 0.352 | 0.005 | 0.022 |
 | llavaov7b | 0.472 | 0.006 | 0.011 |
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |

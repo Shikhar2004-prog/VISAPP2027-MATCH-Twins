@@ -2,3 +2,5 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
   64/12578  0.8 min
   128/12578  1.5 min
+  192/12578  2.2 min
+  256/12578  3.0 min
