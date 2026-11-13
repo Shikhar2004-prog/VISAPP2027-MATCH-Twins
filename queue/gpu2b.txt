@@ -1,2 +1,1 @@
-python 03_probe.py qwen2vl2b gqa_eval self
 python 03_probe.py qwen2vl2b pope_eval self

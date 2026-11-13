@@ -3,10 +3,10 @@
   "naive": {
    "per_model": {
     "internvl3_8b": {
-     "black": 0.985,
-     "blur": 0.885,
-     "noise": 1.007,
-     "inpaint": 0.901
+     "black": 0.983,
+     "blur": 0.893,
+     "noise": 1.003,
+     "inpaint": 0.91
     },
     "qwen25vl3b": {
      "black": 1.027,
@@ -15,15 +15,15 @@
      "inpaint": 0.951
     }
    },
-   "mean_sd_logratio": 0.01798730417706405
+   "mean_sd_logratio": 0.016675595204424937
   },
   "did": {
    "per_model": {
     "internvl3_8b": {
-     "black": 0.992,
-     "blur": 0.899,
-     "noise": 1.013,
-     "inpaint": 0.919
+     "black": 0.998,
+     "blur": 0.92,
+     "noise": 1.019,
+     "inpaint": 0.944
     },
     "qwen25vl3b": {
      "black": 1.019,
@@ -32,15 +32,15 @@
      "inpaint": 0.95
     }
    },
-   "mean_sd_logratio": 0.012395804559706469
+   "mean_sd_logratio": 0.006231078599560351
   },
   "artifact": {
    "internvl3_8b": {
-    "gray": 0.05747091097308489,
-    "black": 0.047157867494824014,
-    "blur": 0.03132277432712215,
-    "noise": 0.04929865424430641,
-    "inpaint": 0.02653933747412008
+    "gray": 0.07877733333333334,
+    "black": 0.055633688888888894,
+    "blur": 0.03317955555555555,
+    "noise": 0.057159733333333324,
+    "inpaint": 0.024504088888888886
    },
    "qwen25vl3b": {
     "gray": 0.0038059214903526217,
