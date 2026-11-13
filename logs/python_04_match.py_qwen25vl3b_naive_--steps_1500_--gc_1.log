@@ -4,3 +4,6 @@ The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast proc
 `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
 trainable params: 29,933,568 || all params: 3,784,556,544 || trainable%: 0.7909
 {"ce": 0.5554, "did": 2.4378, "l_did": 1.0689, "step": 0, "loss": 1.0899, "lr": 0.0, "min": 0.1378}
+{"ce": 2.5064, "did": -0.0087, "l_did": 2.1522, "step": 25, "loss": 3.5825, "lr": 0.0, "min": 2.2569}
+{"ce": 1.0151, "did": -0.0043, "l_did": 2.1382, "step": 50, "loss": 2.0842, "lr": 0.0001, "min": 4.3145}
+{"ce": 0.6053, "did": 0.275, "l_did": 1.9361, "step": 75, "loss": 1.5733, "lr": 0.0001, "min": 6.4252}

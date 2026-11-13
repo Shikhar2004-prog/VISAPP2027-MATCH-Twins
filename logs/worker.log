@@ -131,3 +131,7 @@
 11-13 17:51 START gpu4: python 03_probe.py internvl3_2b pope_eval self
 11-13 17:52 END(0) gpu5: python 03_probe.py smolvlm2b gqa_dev self
 11-13 17:52 START gpu5: python 04_match.py qwen25vl3b naive --steps 1500 --gc 1
+11-13 17:56 END(0) gpu2: python 03_probe.py qwen2vl2b pope_eval self
+11-13 17:56 START gpu2: python 03_probe.py qwen3vl4b gqa_eval self
+11-13 17:59 END(0) gpu3: python 03_probe.py internvl3_2b gqa_dev self
+11-13 17:59 START gpu3: python 03_probe.py internvl3_2b gqa_eval self

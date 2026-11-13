@@ -27,3 +27,4 @@
 11-13 17:46 BALANCE: moved 'python 03_probe.py smolvlm2b gqa_eval self' gpu5 -> gpu6x1
 11-13 17:50 NEWGPU: GPU7 has 28 GB free -> started worker gpu7x2
 11-13 17:54 NEWGPU: GPU7 has 28 GB free -> started worker gpu7x3
+11-13 17:54 SYNC pushed b60e223

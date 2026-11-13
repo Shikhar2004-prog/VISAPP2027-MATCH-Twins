@@ -1,15 +1,15 @@
 \begin{table}[t]
 \centering\small\setlength{\tabcolsep}{4pt}
-\caption{GT-free grounding audit on GQA-Evidence: AUROC for detecting which \emph{correct} answers are grounded (label from the annotated twin test; selector fit on the development split). For error-based abstention the same features do not help (AURC, lower is better; Qwen2-VL-2B: MSP 0.106 vs.\ +Twin 0.106; Qwen2.5-VL-3B: MSP 0.105 vs.\ +Twin 0.106).}
+\caption{GT-free grounding audit on GQA-Evidence: AUROC for detecting which \emph{correct} answers are grounded (label from the annotated twin test; selector fit on the development split). For error-based abstention the same features do not help (AURC, lower is better; Qwen2-VL-2B: MSP 0.106 vs.\ +Twin 0.106; Qwen2.5-VL-3B: MSP 0.105 vs.\ +Twin 0.106; Qwen3-VL-4B: MSP 0.090 vs.\ +Twin 0.093).}
 \label{tab:audit}
-\begin{tabular}{lcc}
+\begin{tabular}{lccc}
 \toprule
-Signal & Qwen2-VL-2B & Qwen2.5-VL-3B \\
+Signal & Qwen2-VL-2B & Qwen2.5-VL-3B & Qwen3-VL-4B \\
 \midrule
-MSP & 0.568 & 0.581 \\
-Blind agreement & 0.605 & 0.578 \\
-Naive self-drop & 0.832 & 0.827 \\
-Self-twin DiD (ours) & 0.824 & 0.831 \\
+MSP & 0.568 & 0.581 & 0.564 \\
+Blind agreement & 0.605 & 0.578 & 0.513 \\
+Naive self-drop & 0.832 & 0.827 & 0.862 \\
+Self-twin DiD (ours) & 0.824 & 0.831 & 0.862 \\
 \bottomrule
 \end{tabular}
 \end{table}
