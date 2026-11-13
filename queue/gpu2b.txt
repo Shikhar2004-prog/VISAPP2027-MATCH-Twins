@@ -1,0 +1,9 @@
+python 03_probe.py qwen2vl2b gqa_dev main
+python 03_probe.py smolvlm2b gqa_eval main
+python 03_probe.py smolvlm2b gqa_dev main
+python 03_probe.py qwen2vl2b gqa_dev self
+python 03_probe.py qwen2vl2b gqa_eval self
+python 03_probe.py qwen2vl2b pope_eval self
+python 03_probe.py smolvlm2b gqa_dev self
+python 03_probe.py smolvlm2b gqa_eval self
+python 03_probe.py smolvlm2b pope_eval self
