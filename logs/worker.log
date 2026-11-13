@@ -151,3 +151,5 @@
 11-13 19:42 END(0) gpu4: python 03_probe.py qwen25vl3b gqa_eval self --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_cfunk --tag cfunk
 11-13 19:42 START gpu4: python 03_probe.py qwen25vl7b gqa_eval ops --n 600 --bs 8
 11-13 19:49 END(0) gpu6: python 03_probe.py smolvlm2b gqa_eval self
+11-13 19:59 END(0) gpu5: python 03_probe.py qwen3vl4b pope_eval self
+11-13 19:59 START gpu5: python 03_probe.py qwen3vl8b gqa_eval self --bs 8

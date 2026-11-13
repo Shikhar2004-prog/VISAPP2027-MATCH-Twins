@@ -37,3 +37,7 @@
 11-13 19:05 SYNC pushed 660231e
 11-13 19:29 SYNC pushed c2ef28b
 11-13 19:40 SYNC pushed e4d2c71
+11-13 19:51 SYNC pushed 7613505
+11-13 19:53 NEWGPU: GPU6 has 29 GB free -> started worker gpu6x2
+11-13 19:57 NEWGPU: GPU6 has 29 GB free -> started worker gpu6x3
+11-13 19:59 BALANCE: moved 'python 03_probe.py qwen25vl7b pope_eval ops --n 600 --bs 8' gpu4 -> gpu5b

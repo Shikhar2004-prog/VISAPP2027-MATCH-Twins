@@ -461,3 +461,5 @@ FINISHED qwen25vl3b+cfunk pope_full plain
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
   48/600  5.2 min
   96/600  10.5 min
+  144/600  16.0 min
+  192/600  20.9 min
