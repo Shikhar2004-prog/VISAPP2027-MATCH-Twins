@@ -46,3 +46,4 @@
 11-13 21:07 SYNC pushed a989081
 11-13 21:30 SYNC pushed 1d015df
 11-13 21:43 SYNC pushed 2c01216
+11-13 22:33 BALANCE: moved 'python 03_probe.py llavaov7b gqa_eval main --bs 8' gpu4 -> gpu5b

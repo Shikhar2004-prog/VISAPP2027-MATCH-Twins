@@ -1,1 +1,1 @@
-python 03_probe.py qwen25vl7b pope_eval ops --n 600 --bs 8
+python 03_probe.py llavaov7b gqa_eval main --bs 8

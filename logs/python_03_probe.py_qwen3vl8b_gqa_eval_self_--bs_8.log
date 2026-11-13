@@ -65,3 +65,22 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   2016/2644  120.5 min
   2048/2644  122.3 min
   2080/2644  124.0 min
+  2112/2644  125.6 min
+  2144/2644  127.5 min
+  2176/2644  129.3 min
+  2208/2644  130.9 min
+  2240/2644  132.7 min
+  2272/2644  134.4 min
+  2304/2644  136.0 min
+  2336/2644  137.7 min
+  2368/2644  139.3 min
+  2400/2644  140.8 min
+  2432/2644  142.5 min
+  2464/2644  144.2 min
+  2496/2644  145.9 min
+  2528/2644  147.6 min
+  2560/2644  149.4 min
+  2592/2644  151.1 min
+  2624/2644  152.7 min
+  2644/2644  153.8 min
+FINISHED qwen3vl8b gqa_eval self
