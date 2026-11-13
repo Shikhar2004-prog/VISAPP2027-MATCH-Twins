@@ -137,3 +137,4 @@
 11-13 17:59 START gpu3: python 03_probe.py internvl3_2b gqa_eval self
 11-13 18:30 END(0) gpu6: python 03_probe.py smolvlm2b pope_eval self
 11-13 18:30 START gpu6: python 03_probe.py smolvlm2b gqa_eval self
+11-13 18:33 END(0) gpu4: python 03_probe.py internvl3_2b pope_eval self
