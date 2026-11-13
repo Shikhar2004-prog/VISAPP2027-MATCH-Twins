@@ -4,3 +4,11 @@ The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast proc
 `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`...
 trainable params: 29,933,568 || all params: 3,784,556,544 || trainable%: 0.7909
 {"ce": 0.5554, "ce_twin": 0.6659, "did": 2.3416, "l_did": 1.1189, "step": 0, "loss": 2.3402, "lr": 0.0, "min": 0.1219}
+{"ce": 2.5143, "ce_twin": 2.6908, "did": -0.1871, "l_did": 2.3157, "step": 25, "loss": 7.5209, "lr": 0.0, "min": 2.8678}
+{"ce": 0.9123, "ce_twin": 0.8323, "did": 0.037, "l_did": 2.113, "step": 50, "loss": 3.8576, "lr": 0.0001, "min": 5.5686}
+{"ce": 0.6065, "ce_twin": 0.8115, "did": 0.1229, "l_did": 2.0471, "step": 75, "loss": 3.465, "lr": 0.0001, "min": 8.3292}
+{"ce": 0.5752, "ce_twin": 0.6018, "did": 1.2065, "l_did": 1.4438, "step": 100, "loss": 2.6208, "lr": 0.0001, "min": 10.9778}
+{"ce": 1.961, "ce_twin": 1.6731, "did": 2.5401, "l_did": 0.9833, "step": 125, "loss": 4.6173, "lr": 0.0001, "min": 13.8243}
+{"ce": 2.9698, "ce_twin": 3.4411, "did": 0.3004, "l_did": 1.9628, "step": 150, "loss": 8.3737, "lr": 0.0001, "min": 16.5856}
+{"ce": 0.7465, "ce_twin": 0.7098, "did": 1.5242, "l_did": 1.302, "step": 175, "loss": 2.7583, "lr": 0.0001, "min": 19.2906}
+{"ce": 0.5134, "ce_twin": 0.4878, "did": 1.6356, "l_did": 1.1105, "step": 200, "loss": 2.1117, "lr": 0.0001, "min": 22.0464}

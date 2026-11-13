@@ -1,4 +1,4 @@
-# Status (2026-11-13 21:43 UTC)
+# Status (2026-11-13 22:04 UTC)
 
 **Jobs:** 72 finished (0 failed), 7 running, 10 queued.
 
@@ -17,8 +17,8 @@ Running now:
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
 | qwen25vl3b_cfunk (done) | 1500 | 0.483 | nan | nan |
-| qwen25vl3b_match_m1d25t1 (training) | 776 | 0.660 | 0.667 | 0.76 |
-| qwen25vl3b_match_m2d1t1 (training) | 1 | 0.555 | 0.666 | 2.34 |
+| qwen25vl3b_match_m1d25t1 (training) | 876 | 1.226 | 0.941 | 2.13 |
+| qwen25vl3b_match_m2d1t1 (training) | 201 | 0.513 | 0.488 | 1.64 |
 | qwen25vl3b_match_m2d25t1 (done) | 1500 | 0.462 | 0.459 | 1.40 |
 | qwen25vl3b_match_m2d5t5 (done) | 1500 | 0.434 | 1.231 | 3.55 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
@@ -38,10 +38,10 @@ Running now:
 | qwen25vl3b+cfunk | gqa_eval | 2418 | 0.653 | 0.377 | 0.579 | 0.213 | 0.322 | 0.194 |
 | qwen25vl3b+cfunk | pope_eval | 914 | 0.941 | 0.367 | 0.828 | 0.514 | 0.243 | 0.430 |
 | qwen25vl3b+match_m2d5t5 | gqa_eval | 2418 | 0.681 | 0.452 | 0.511 | 0.063 | 0.420 | 0.056 |
-| qwen25vl3b+match_m2d5t5 | pope_eval | 773 | 0.908 | 0.677 | 0.735 | 0.065 | 0.591 | 0.061 |
-| qwen25vl3b+naive | gqa_eval | 362 | 0.624 | 0.003 | 0.610 | 0.616 | -0.005 | 0.633 |
+| qwen25vl3b+match_m2d5t5 | pope_eval | 914 | 0.906 | 0.671 | 0.728 | 0.066 | 0.588 | 0.062 |
+| qwen25vl3b+naive | gqa_eval | 602 | 0.621 | 0.002 | 0.605 | 0.616 | -0.010 | 0.635 |
 | qwen25vl3b+sft | gqa_eval | 2418 | 0.672 | 0.214 | 0.230 | 0.019 | 0.188 | 0.003 |
-| qwen25vl3b+sft | pope_eval | 570 | 0.963 | 0.165 | 0.167 | 0.002 | 0.189 | -0.006 |
+| qwen25vl3b+sft | pope_eval | 914 | 0.973 | 0.152 | 0.155 | 0.003 | 0.184 | -0.005 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | gqa_eval | 2418 | 0.670 | 0.294 | 0.310 | 0.020 | 0.257 | 0.006 |
@@ -67,8 +67,8 @@ Running now:
 | llavaov7b | 0.472 | 0.006 | 0.011 |
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |
 | qwen25vl3b+cfunk | 0.037 | 0.002 | 0.012 |
-| qwen25vl3b+match_m2d5t5 | 0.809 | 0.090 | 0.013 |
-| qwen25vl3b+sft | 0.173 | 0.002 | 0.207 |
+| qwen25vl3b+match_m2d5t5 | 0.803 | 0.089 | 0.015 |
+| qwen25vl3b+sft | 0.160 | 0.003 | 0.192 |
 | qwen25vl7b | 0.619 | 0.008 | 0.012 |
 | qwen2vl2b | 0.574 | 0.024 | 0.017 |
 | qwen3vl4b | 0.484 | 0.012 | 0.012 |
