@@ -766,3 +766,259 @@
 {"qid": "201156304", "O": {"pred": "boy", "c": 1, "lg": -0.2805, "ly": null}}
 {"qid": "201570788", "O": {"pred": "no", "c": 1, "lg": -0.0125, "ly": null}}
 {"qid": "202021477", "O": {"pred": "signs", "c": 0, "lg": -12.844, "ly": null}}
+{"qid": "201491071", "O": {"pred": "goats", "c": 1, "lg": -0.0546, "ly": null}}
+{"qid": "201491070", "O": {"pred": "calves", "c": 0, "lg": -2.7273, "ly": null}}
+{"qid": "201445018", "O": {"pred": "hard", "c": 1, "lg": -0.221, "ly": null}}
+{"qid": "201623420", "O": {"pred": "silver", "c": 1, "lg": -0.0162, "ly": null}}
+{"qid": "20442165", "O": {"pred": "cabinets", "c": 0, "lg": -1.552, "ly": null}}
+{"qid": "20442164", "O": {"pred": "cabinet", "c": 1, "lg": -0.8888, "ly": null}}
+{"qid": "202100414", "O": {"pred": "no", "c": 0, "lg": -0.9043, "ly": null}}
+{"qid": "20245693", "O": {"pred": "yes", "c": 1, "lg": -0.356, "ly": null}}
+{"qid": "20287908", "O": {"pred": "yes", "c": 0, "lg": -1.9284, "ly": null}}
+{"qid": "20492010", "O": {"pred": "yes", "c": 1, "lg": -0.0833, "ly": null}}
+{"qid": "201624139", "O": {"pred": "spatula", "c": 1, "lg": -0.544, "ly": null}}
+{"qid": "202125899", "O": {"pred": "spectators", "c": 0, "lg": -2.9484, "ly": null}}
+{"qid": "20227104", "O": {"pred": "tablecloth", "c": 0, "lg": -3.496, "ly": null}}
+{"qid": "20227105", "O": {"pred": "yes", "c": 1, "lg": -0.0492, "ly": null}}
+{"qid": "202012599", "O": {"pred": "right", "c": 0, "lg": -6.503, "ly": null}}
+{"qid": "201621484", "O": {"pred": "shelf", "c": 0, "lg": -3.116, "ly": null}}
+{"qid": "201621489", "O": {"pred": "left", "c": 1, "lg": -0.0394, "ly": null}}
+{"qid": "201624134", "O": {"pred": "spatula", "c": 0, "lg": -2.7548, "ly": null}}
+{"qid": "201536418", "O": {"pred": "no", "c": 1, "lg": -0.0064, "ly": null}}
+{"qid": "20511621", "O": {"pred": "no", "c": 0, "lg": -1.7057, "ly": null}}
+{"qid": "202218593", "O": {"pred": "bottom", "c": 1, "lg": -0.008, "ly": null}}
+{"qid": "201975071", "O": {"pred": "adidas", "c": 1, "lg": -0.6851, "ly": null}}
+{"qid": "201434265", "O": {"pred": "glass", "c": 1, "lg": -0.0611, "ly": null}}
+{"qid": "201654426", "O": {"pred": "horses", "c": 1, "lg": -0.2152, "ly": null}}
+{"qid": "201654424", "O": {"pred": "no", "c": 1, "lg": -0.0026, "ly": null}}
+{"qid": "20211274", "O": {"pred": "yes", "c": 1, "lg": -0.0459, "ly": null}}
+{"qid": "20543092", "O": {"pred": "elephant", "c": 1, "lg": -0.0218, "ly": null}}
+{"qid": "201412341", "O": {"pred": "yes", "c": 1, "lg": -0.1975, "ly": null}}
+{"qid": "201976777", "O": {"pred": "no", "c": 0, "lg": -1.2976, "ly": null}}
+{"qid": "201641288", "O": {"pred": "street sign", "c": 1, "lg": -0.9007, "ly": null}}
+{"qid": "20717109", "O": {"pred": "bedroom dresser", "c": 0, "lg": -0.2486, "ly": null}}
+{"qid": "201975049", "O": {"pred": "no", "c": 0, "lg": -0.7606, "ly": null}}
+{"qid": "201641287", "O": {"pred": "traffic light", "c": 0, "lg": -4.606, "ly": null}}
+{"qid": "201641286", "O": {"pred": "signs", "c": 0, "lg": -4.3996, "ly": null}}
+{"qid": "201641282", "O": {"pred": "pole", "c": 0, "lg": -3.2638, "ly": null}}
+{"qid": "201794876", "O": {"pred": "color, red, green, brown, unanswer", "c": 0, "lg": -4.0214, "ly": null}}
+{"qid": "20412052", "O": {"pred": "no", "c": 1, "lg": -0.0001, "ly": null}}
+{"qid": "20412053", "O": {"pred": "cheesecake", "c": 0, "lg": -3.4959, "ly": null}}
+{"qid": "20673114", "O": {"pred": "yes", "c": 1, "lg": -0.0329, "ly": null}}
+{"qid": "2044674", "O": {"pred": "no", "c": 1, "lg": -0.0629, "ly": null}}
+{"qid": "20673117", "O": {"pred": "toilet paper roll", "c": 0, "lg": -1.0302, "ly": null}}
+{"qid": "20923068", "O": {"pred": "carriage horse carriage", "c": 0, "lg": -4.4959, "ly": null}}
+{"qid": "2017111", "O": {"pred": "no", "c": 1, "lg": -0.5396, "ly": null}}
+{"qid": "20705812", "O": {"pred": "desk", "c": 1, "lg": -0.1846, "ly": null}}
+{"qid": "20550406", "O": {"pred": "horse", "c": 1, "lg": -0.0262, "ly": null}}
+{"qid": "20550407", "O": {"pred": "horse", "c": 1, "lg": -0.0569, "ly": null}}
+{"qid": "20673118", "O": {"pred": "table top", "c": 0, "lg": -1.4224, "ly": null}}
+{"qid": "20705816", "O": {"pred": "desk", "c": 1, "lg": -0.1406, "ly": null}}
+{"qid": "20468429", "O": {"pred": "unanswerable", "c": 0, "lg": -2.5985, "ly": null}}
+{"qid": "201739230", "O": {"pred": "no", "c": 0, "lg": -1.0667, "ly": null}}
+{"qid": "20248159", "O": {"pred": "unanswerable", "c": 0, "lg": -4.4154, "ly": null}}
+{"qid": "202021472", "O": {"pred": "red and white.", "c": 0, "lg": -0.6755, "ly": null}}
+{"qid": "201068695", "O": {"pred": "jacket", "c": 0, "lg": -2.1408, "ly": null}}
+{"qid": "20248154", "O": {"pred": "sweater", "c": 1, "lg": -1.8148, "ly": null}}
+{"qid": "20144639", "O": {"pred": "no", "c": 1, "lg": -0.0156, "ly": null}}
+{"qid": "201735564", "O": {"pred": "right", "c": 1, "lg": -0.0544, "ly": null}}
+{"qid": "201391831", "O": {"pred": "controller", "c": 0, "lg": -3.628, "ly": null}}
+{"qid": "201391832", "O": {"pred": "controller", "c": 0, "lg": -3.4326, "ly": null}}
+{"qid": "201065519", "O": {"pred": "yes", "c": 1, "lg": -0.0564, "ly": null}}
+{"qid": "20204532", "O": {"pred": "chair", "c": 1, "lg": -0.2289, "ly": null}}
+{"qid": "202101231", "O": {"pred": "left", "c": 1, "lg": -0.547, "ly": null}}
+{"qid": "20258759", "O": {"pred": "boy", "c": 0, "lg": -1.9351, "ly": null}}
+{"qid": "20262704", "O": {"pred": "girl", "c": 1, "lg": -0.3357, "ly": null}}
+{"qid": "202265747", "O": {"pred": "woman", "c": 1, "lg": -0.2795, "ly": null}}
+{"qid": "202024849", "O": {"pred": "field", "c": 0, "lg": -1.0639, "ly": null}}
+{"qid": "20340632", "O": {"pred": "resting", "c": 0, "lg": -3.0584, "ly": null}}
+{"qid": "201498444", "O": {"pred": "yes", "c": 1, "lg": -0.0422, "ly": null}}
+{"qid": "201037030", "O": {"pred": "no", "c": 1, "lg": -0.3519, "ly": null}}
+{"qid": "2044903", "O": {"pred": "right", "c": 1, "lg": -0.0011, "ly": null}}
+{"qid": "201593873", "O": {"pred": "ball", "c": 0, "lg": -1.5455, "ly": null}}
+{"qid": "201593875", "O": {"pred": "ball", "c": 0, "lg": -1.4473, "ly": null}}
+{"qid": "201438282", "O": {"pred": "home plate", "c": 0, "lg": -2.8152, "ly": null}}
+{"qid": "2075243", "O": {"pred": "yes", "c": 1, "lg": -0.0176, "ly": null}}
+{"qid": "20691469", "O": {"pred": "cabinet door", "c": 0, "lg": -7.1765, "ly": null}}
+{"qid": "201407334", "O": {"pred": "yes", "c": 0, "lg": -1.7122, "ly": null}}
+{"qid": "20691466", "O": {"pred": "white", "c": 0, "lg": -4.6557, "ly": null}}
+{"qid": "201407331", "O": {"pred": "fence", "c": 1, "lg": -0.16, "ly": null}}
+{"qid": "20177899", "O": {"pred": "small", "c": 1, "lg": -0.4138, "ly": null}}
+{"qid": "201735690", "O": {"pred": "yes", "c": 1, "lg": -0.0051, "ly": null}}
+{"qid": "201987605", "O": {"pred": "yes", "c": 1, "lg": -0.4514, "ly": null}}
+{"qid": "20169603", "O": {"pred": "no", "c": 1, "lg": -0.1034, "ly": null}}
+{"qid": "201983045", "O": {"pred": "yes", "c": 1, "lg": -0.0526, "ly": null}}
+{"qid": "201864553", "O": {"pred": "no", "c": 1, "lg": -0.1015, "ly": null}}
+{"qid": "20706289", "O": {"pred": "no", "c": 1, "lg": -0.4107, "ly": null}}
+{"qid": "202003684", "O": {"pred": "no", "c": 1, "lg": -0.5347, "ly": null}}
+{"qid": "201481487", "O": {"pred": "umbrella", "c": 1, "lg": -0.0498, "ly": null}}
+{"qid": "201756642", "O": {"pred": "no", "c": 1, "lg": -0.0023, "ly": null}}
+{"qid": "202285540", "O": {"pred": "no", "c": 1, "lg": -0.0019, "ly": null}}
+{"qid": "202119928", "O": {"pred": "right", "c": 1, "lg": -0.0006, "ly": null}}
+{"qid": "20984434", "O": {"pred": "young", "c": 1, "lg": -0.1932, "ly": null}}
+{"qid": "20340983", "O": {"pred": "no", "c": 0, "lg": -1.2549, "ly": null}}
+{"qid": "20984387", "O": {"pred": "boy", "c": 0, "lg": -5.6979, "ly": null}}
+{"qid": "201347368", "O": {"pred": "skating", "c": 1, "lg": -0.1243, "ly": null}}
+{"qid": "20541514", "O": {"pred": "right", "c": 1, "lg": -0.0087, "ly": null}}
+{"qid": "20340988", "O": {"pred": "narrow", "c": 0, "lg": -1.2215, "ly": null}}
+{"qid": "202006219", "O": {"pred": "brown", "c": 0, "lg": -1.5848, "ly": null}}
+{"qid": "20705745", "O": {"pred": "computer mouse", "c": 0, "lg": -4.496, "ly": null}}
+{"qid": "201556920", "O": {"pred": "laptop computer", "c": 0, "lg": -0.7242, "ly": null}}
+{"qid": "201956961", "O": {"pred": "closed", "c": 1, "lg": -0.0565, "ly": null}}
+{"qid": "202006213", "O": {"pred": "yes", "c": 1, "lg": -0.5821, "ly": null}}
+{"qid": "20756914", "O": {"pred": "yes", "c": 1, "lg": -0.0458, "ly": null}}
+{"qid": "202243791", "O": {"pred": "red-brown", "c": 0, "lg": -0.8814, "ly": null}}
+{"qid": "20330509", "O": {"pred": "behind", "c": 1, "lg": -0.2845, "ly": null}}
+{"qid": "20247860", "O": {"pred": "yes", "c": 1, "lg": -0.1693, "ly": null}}
+{"qid": "20596312", "O": {"pred": "standing", "c": 1, "lg": -0.3299, "ly": null}}
+{"qid": "201247081", "O": {"pred": "plant pot", "c": 0, "lg": -1.0227, "ly": null}}
+{"qid": "202245872", "O": {"pred": "yes", "c": 0, "lg": -0.9046, "ly": null}}
+{"qid": "20551315", "O": {"pred": "yes", "c": 1, "lg": -0.257, "ly": null}}
+{"qid": "202162658", "O": {"pred": "black", "c": 1, "lg": -0.2022, "ly": null}}
+{"qid": "20667821", "O": {"pred": "shirt and shorts", "c": 0, "lg": -1.8678, "ly": null}}
+{"qid": "202158779", "O": {"pred": "concrete", "c": 1, "lg": -0.1338, "ly": null}}
+{"qid": "201795384", "O": {"pred": "bench", "c": 1, "lg": -0.1033, "ly": null}}
+{"qid": "201795385", "O": {"pred": "yes", "c": 1, "lg": -0.0158, "ly": null}}
+{"qid": "201795382", "O": {"pred": "no", "c": 1, "lg": -0.115, "ly": null}}
+{"qid": "202158778", "O": {"pred": "concrete", "c": 1, "lg": -0.134, "ly": null}}
+{"qid": "201766528", "O": {"pred": "left", "c": 1, "lg": -0.0009, "ly": null}}
+{"qid": "202241056", "O": {"pred": "yellow", "c": 0, "lg": -2.6215, "ly": null}}
+{"qid": "202000663", "O": {"pred": "yes", "c": 0, "lg": -0.922, "ly": null}}
+{"qid": "2056075", "O": {"pred": "no", "c": 1, "lg": -0.0117, "ly": null}}
+{"qid": "20968332", "O": {"pred": "pole", "c": 1, "lg": -0.8978, "ly": null}}
+{"qid": "20541546", "O": {"pred": "right", "c": 1, "lg": -0.0012, "ly": null}}
+{"qid": "201393608", "O": {"pred": "gray", "c": 0, "lg": -2.9347, "ly": null}}
+{"qid": "20954058", "O": {"pred": "backpacks", "c": 0, "lg": -12.2497, "ly": null}}
+{"qid": "20637305", "O": {"pred": "stove top oven", "c": 0, "lg": -0.0911, "ly": null}}
+{"qid": "20516049", "O": {"pred": "left", "c": 1, "lg": -0.0656, "ly": null}}
+{"qid": "201393601", "O": {"pred": "socks", "c": 0, "lg": -0.0072, "ly": null}}
+{"qid": "201393603", "O": {"pred": "jeans", "c": 0, "lg": -1.296, "ly": null}}
+{"qid": "201795116", "O": {"pred": "elephant", "c": 1, "lg": -0.0998, "ly": null}}
+{"qid": "20782987", "O": {"pred": "chair", "c": 1, "lg": -0.1765, "ly": null}}
+{"qid": "20151769", "O": {"pred": "no", "c": 1, "lg": -0.0025, "ly": null}}
+{"qid": "202285048", "O": {"pred": "yes", "c": 0, "lg": -1.7062, "ly": null}}
+{"qid": "201882905", "O": {"pred": "television set", "c": 0, "lg": -0.2474, "ly": null}}
+{"qid": "202262837", "O": {"pred": "no", "c": 1, "lg": -0.0054, "ly": null}}
+{"qid": "201879568", "O": {"pred": "truck", "c": 1, "lg": -0.8955, "ly": null}}
+{"qid": "20596524", "O": {"pred": "concrete", "c": 1, "lg": -0.095, "ly": null}}
+{"qid": "20611554", "O": {"pred": "large", "c": 1, "lg": -0.9094, "ly": null}}
+{"qid": "201669332", "O": {"pred": "yes", "c": 1, "lg": -0.0518, "ly": null}}
+{"qid": "201624192", "O": {"pred": "yes", "c": 1, "lg": -0.0027, "ly": null}}
+{"qid": "201804274", "O": {"pred": "yes", "c": 1, "lg": -0.0168, "ly": null}}
+{"qid": "201972699", "O": {"pred": "yes", "c": 1, "lg": -0.6012, "ly": null}}
+{"qid": "201770658", "O": {"pred": "yes", "c": 1, "lg": -0.0078, "ly": null}}
+{"qid": "201574214", "O": {"pred": "no", "c": 1, "lg": -0.0435, "ly": null}}
+{"qid": "202156687", "O": {"pred": "no", "c": 1, "lg": -0.2294, "ly": null}}
+{"qid": "201885214", "O": {"pred": "right", "c": 1, "lg": -0.0008, "ly": null}}
+{"qid": "201896270", "O": {"pred": "large", "c": 1, "lg": -0.0191, "ly": null}}
+{"qid": "20982174", "O": {"pred": "long sleeved", "c": 1, "lg": -0.0718, "ly": null}}
+{"qid": "20982179", "O": {"pred": "black", "c": 1, "lg": -0.23, "ly": null}}
+{"qid": "201896318", "O": {"pred": "cake", "c": 1, "lg": -0.1715, "ly": null}}
+{"qid": "20618861", "O": {"pred": "yes", "c": 1, "lg": -0.0325, "ly": null}}
+{"qid": "202147831", "O": {"pred": "spectator", "c": 0, "lg": -8.6769, "ly": null}}
+{"qid": "201996785", "O": {"pred": "gold", "c": 1, "lg": -0.7417, "ly": null}}
+{"qid": "20434808", "O": {"pred": "yes", "c": 1, "lg": -0.002, "ly": null}}
+{"qid": "20618869", "O": {"pred": "no", "c": 1, "lg": -0.0053, "ly": null}}
+{"qid": "201974935", "O": {"pred": "no", "c": 1, "lg": -0.003, "ly": null}}
+{"qid": "202258138", "O": {"pred": "cloth", "c": 1, "lg": -0.1139, "ly": null}}
+{"qid": "202258139", "O": {"pred": "yes", "c": 1, "lg": -0.0143, "ly": null}}
+{"qid": "20385517", "O": {"pred": "yes", "c": 1, "lg": -0.2567, "ly": null}}
+{"qid": "2062362", "O": {"pred": "no", "c": 1, "lg": -0.0725, "ly": null}}
+{"qid": "201735165", "O": {"pred": "no", "c": 1, "lg": -0.316, "ly": null}}
+{"qid": "20699279", "O": {"pred": "jacket", "c": 1, "lg": -0.0493, "ly": null}}
+{"qid": "201959852", "O": {"pred": "large", "c": 1, "lg": -0.0024, "ly": null}}
+{"qid": "201439380", "O": {"pred": "unanswerable", "c": 0, "lg": -1.069, "ly": null}}
+{"qid": "201757688", "O": {"pred": "yes", "c": 1, "lg": -0.0136, "ly": null}}
+{"qid": "201429017", "O": {"pred": "stove", "c": 1, "lg": -0.4243, "ly": null}}
+{"qid": "202133566", "O": {"pred": "yes", "c": 0, "lg": -2.4724, "ly": null}}
+{"qid": "201902557", "O": {"pred": "keyboard", "c": 0, "lg": -5.5384, "ly": null}}
+{"qid": "202133564", "O": {"pred": "boyfriend", "c": 0, "lg": -1.6724, "ly": null}}
+{"qid": "202133563", "O": {"pred": "boyfriend", "c": 0, "lg": -1.8675, "ly": null}}
+{"qid": "201902552", "O": {"pred": "keyboard", "c": 0, "lg": -3.6341, "ly": null}}
+{"qid": "202244266", "O": {"pred": "cookies", "c": 0, "lg": -3.6192, "ly": null}}
+{"qid": "201188320", "O": {"pred": "man", "c": 1, "lg": -0.0688, "ly": null}}
+{"qid": "201951734", "O": {"pred": "van", "c": 1, "lg": -0.1411, "ly": null}}
+{"qid": "20385778", "O": {"pred": "no", "c": 1, "lg": -0.0882, "ly": null}}
+{"qid": "201188325", "O": {"pred": "no", "c": 1, "lg": -0.0216, "ly": null}}
+{"qid": "20462152", "O": {"pred": "girl", "c": 0, "lg": -1.9079, "ly": null}}
+{"qid": "20462153", "O": {"pred": "girl", "c": 0, "lg": -2.1497, "ly": null}}
+{"qid": "20462158", "O": {"pred": "girl", "c": 0, "lg": -1.7063, "ly": null}}
+{"qid": "201804491", "O": {"pred": "no", "c": 0, "lg": -1.7089, "ly": null}}
+{"qid": "20953087", "O": {"pred": "player", "c": 1, "lg": -0.6334, "ly": null}}
+{"qid": "20891689", "O": {"pred": "boy", "c": 0, "lg": -1.6566, "ly": null}}
+{"qid": "20953081", "O": {"pred": "player", "c": 1, "lg": -0.6818, "ly": null}}
+{"qid": "201737879", "O": {"pred": "left", "c": 1, "lg": -0.0128, "ly": null}}
+{"qid": "20953088", "O": {"pred": "player", "c": 1, "lg": -0.5819, "ly": null}}
+{"qid": "20827504", "O": {"pred": "bar stool", "c": 0, "lg": -4.5062, "ly": null}}
+{"qid": "201322631", "O": {"pred": "left", "c": 1, "lg": -0.0013, "ly": null}}
+{"qid": "202174096", "O": {"pred": "black", "c": 1, "lg": -0.0901, "ly": null}}
+{"qid": "201935943", "O": {"pred": "yes", "c": 1, "lg": -0.0918, "ly": null}}
+{"qid": "20978612", "O": {"pred": "wooden posts and wire mesh.", "c": 0, "lg": -0.0094, "ly": null}}
+{"qid": "20434779", "O": {"pred": "plastic", "c": 0, "lg": -2.0068, "ly": null}}
+{"qid": "201556748", "O": {"pred": "keyboard", "c": 1, "lg": -0.5254, "ly": null}}
+{"qid": "201030339", "O": {"pred": "small", "c": 1, "lg": -0.499, "ly": null}}
+{"qid": "20434770", "O": {"pred": "no", "c": 1, "lg": -0.0687, "ly": null}}
+{"qid": "20827501", "O": {"pred": "bar stools", "c": 0, "lg": -4.9807, "ly": null}}
+{"qid": "20636816", "O": {"pred": "open", "c": 0, "lg": -1.0593, "ly": null}}
+{"qid": "201935924", "O": {"pred": "small", "c": 1, "lg": -0.0644, "ly": null}}
+{"qid": "20262487", "O": {"pred": "yes", "c": 1, "lg": -0.0494, "ly": null}}
+{"qid": "201185896", "O": {"pred": "frisbee", "c": 1, "lg": -0.0285, "ly": null}}
+{"qid": "201185893", "O": {"pred": "yes", "c": 1, "lg": -0.0138, "ly": null}}
+{"qid": "201935929", "O": {"pred": "yes", "c": 1, "lg": -0.4332, "ly": null}}
+{"qid": "20246006", "O": {"pred": "no", "c": 1, "lg": -0.0129, "ly": null}}
+{"qid": "201735422", "O": {"pred": "desk", "c": 1, "lg": -0.1467, "ly": null}}
+{"qid": "201982950", "O": {"pred": "brown", "c": 1, "lg": -0.0018, "ly": null}}
+{"qid": "202023602", "O": {"pred": "metallic", "c": 0, "lg": -0.2106, "ly": null}}
+{"qid": "202156925", "O": {"pred": "elephant", "c": 0, "lg": -0.8544, "ly": null}}
+{"qid": "202156922", "O": {"pred": "elephant", "c": 0, "lg": -2.0341, "ly": null}}
+{"qid": "201676219", "O": {"pred": "computer mouse", "c": 0, "lg": -0.6743, "ly": null}}
+{"qid": "202156920", "O": {"pred": "elephant", "c": 0, "lg": -2.0302, "ly": null}}
+{"qid": "20785827", "O": {"pred": "gray", "c": 0, "lg": -3.4153, "ly": null}}
+{"qid": "201804660", "O": {"pred": "television set", "c": 0, "lg": -0.0482, "ly": null}}
+{"qid": "201804661", "O": {"pred": "television set", "c": 0, "lg": -0.04, "ly": null}}
+{"qid": "202244695", "O": {"pred": "no", "c": 1, "lg": -0.0357, "ly": null}}
+{"qid": "202179615", "O": {"pred": "no", "c": 1, "lg": -0.6516, "ly": null}}
+{"qid": "20827509", "O": {"pred": "left", "c": 1, "lg": -0.0747, "ly": null}}
+{"qid": "20734057", "O": {"pred": "left", "c": 1, "lg": -0.0365, "ly": null}}
+{"qid": "20783255", "O": {"pred": "laptop computer", "c": 0, "lg": -1.7644, "ly": null}}
+{"qid": "20929612", "O": {"pred": "yes", "c": 1, "lg": -0.0841, "ly": null}}
+{"qid": "20349965", "O": {"pred": "sleeveless", "c": 1, "lg": -0.0048, "ly": null}}
+{"qid": "20783250", "O": {"pred": "yes", "c": 1, "lg": -0.4105, "ly": null}}
+{"qid": "202012477", "O": {"pred": "shelf", "c": 0, "lg": -7.1083, "ly": null}}
+{"qid": "202012476", "O": {"pred": "woman", "c": 1, "lg": -0.6726, "ly": null}}
+{"qid": "20862758", "O": {"pred": "no", "c": 1, "lg": -0.1847, "ly": null}}
+{"qid": "20661463", "O": {"pred": "no", "c": 1, "lg": -0.2403, "ly": null}}
+{"qid": "20262625", "O": {"pred": "tall", "c": 1, "lg": -0.7139, "ly": null}}
+{"qid": "20661461", "O": {"pred": "signs", "c": 0, "lg": -4.5824, "ly": null}}
+{"qid": "201663548", "O": {"pred": "clean", "c": 1, "lg": -0.0933, "ly": null}}
+{"qid": "202223163", "O": {"pred": "boy", "c": 0, "lg": -1.6036, "ly": null}}
+{"qid": "201061187", "O": {"pred": "yes", "c": 0, "lg": -1.2393, "ly": null}}
+{"qid": "20226469", "O": {"pred": "shirt", "c": 1, "lg": -0.9801, "ly": null}}
+{"qid": "20518474", "O": {"pred": "no", "c": 1, "lg": -0.0297, "ly": null}}
+{"qid": "202023469", "O": {"pred": "chair", "c": 0, "lg": -1.7318, "ly": null}}
+{"qid": "202007027", "O": {"pred": "cabinets", "c": 0, "lg": -2.2041, "ly": null}}
+{"qid": "202007024", "O": {"pred": "tile", "c": 0, "lg": -5.0445, "ly": null}}
+{"qid": "202023467", "O": {"pred": "chair", "c": 0, "lg": -2.8147, "ly": null}}
+{"qid": "20511438", "O": {"pred": "heavy", "c": 1, "lg": -0.1368, "ly": null}}
+{"qid": "20511439", "O": {"pred": "helicopter", "c": 1, "lg": -0.0242, "ly": null}}
+{"qid": "201228219", "O": {"pred": "black", "c": 1, "lg": -0.205, "ly": null}}
+{"qid": "2075742", "O": {"pred": "wide", "c": 1, "lg": -0.21, "ly": null}}
+{"qid": "201447004", "O": {"pred": "yes", "c": 1, "lg": -0.0124, "ly": null}}
+{"qid": "20120446", "O": {"pred": "no", "c": 0, "lg": -1.9137, "ly": null}}
+{"qid": "202100662", "O": {"pred": "left", "c": 1, "lg": -0.0177, "ly": null}}
+{"qid": "20240980", "O": {"pred": "left", "c": 1, "lg": -0.0039, "ly": null}}
+{"qid": "201548696", "O": {"pred": "beer", "c": 0, "lg": -3.4661, "ly": null}}
+{"qid": "202081254", "O": {"pred": "yes", "c": 1, "lg": -0.1343, "ly": null}}
+{"qid": "201548698", "O": {"pred": "bottle", "c": 0, "lg": -8.9385, "ly": null}}
+{"qid": "20609189", "O": {"pred": "no", "c": 0, "lg": -1.7035, "ly": null}}
+{"qid": "201064814", "O": {"pred": "bench", "c": 0, "lg": -6.193, "ly": null}}
+{"qid": "201983709", "O": {"pred": "suitcase", "c": 0, "lg": -8.2187, "ly": null}}
+{"qid": "20887489", "O": {"pred": "large", "c": 1, "lg": -0.1578, "ly": null}}
+{"qid": "202003599", "O": {"pred": "office", "c": 1, "lg": -0.4423, "ly": null}}
+{"qid": "202285228", "O": {"pred": "sausage link", "c": 0, "lg": -0.686, "ly": null}}
+{"qid": "201480233", "O": {"pred": "yes", "c": 1, "lg": -0.1174, "ly": null}}
+{"qid": "201056036", "O": {"pred": "yes", "c": 1, "lg": -0.2291, "ly": null}}
+{"qid": "201068788", "O": {"pred": "jacket", "c": 0, "lg": -4.7114, "ly": null}}
+{"qid": "201068839", "O": {"pred": "jacket", "c": 0, "lg": -3.5578, "ly": null}}
+{"qid": "201068838", "O": {"pred": "jacket", "c": 0, "lg": -3.7988, "ly": null}}
+{"qid": "201752788", "O": {"pred": "no", "c": 1, "lg": -0.0582, "ly": null}}
