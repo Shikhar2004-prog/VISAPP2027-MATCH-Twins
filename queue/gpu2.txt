@@ -1,4 +1,4 @@
-bash sweep_dev.sh m2d5t5 2.0 0.5 0.5
+python 03_probe.py qwen25vl3b gqa_dev main
 python 04_match.py qwen25vl3b sft --steps 1500 --gc 1
 python 03_probe.py qwen25vl3b gqa_dev main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_sft --tag sft
 bash eval_adapter.sh qwen25vl3b sft ops

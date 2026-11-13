@@ -74,3 +74,12 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   288/749  8.5 min
   336/749  10.0 min
   384/749  12.1 min
+  432/749  16.5 min
+  480/749  21.0 min
+  528/749  25.3 min
+  576/749  30.0 min
+  624/749  33.9 min
+  672/749  38.3 min
+  720/749  42.7 min
+  749/749  45.0 min
+FINISHED qwen25vl3b+match_m2d25t1 gqa_dev main

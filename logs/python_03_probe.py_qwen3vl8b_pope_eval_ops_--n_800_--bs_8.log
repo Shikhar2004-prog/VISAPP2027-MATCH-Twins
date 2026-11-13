@@ -4,3 +4,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   64/800  3.8 min
   96/800  5.9 min
   128/800  8.5 min
+  160/800  15.3 min
+  192/800  22.8 min
+  224/800  30.2 min
+  256/800  37.3 min
