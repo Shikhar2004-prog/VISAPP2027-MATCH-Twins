@@ -138,3 +138,7 @@
 11-13 18:30 END(0) gpu6: python 03_probe.py smolvlm2b pope_eval self
 11-13 18:30 START gpu6: python 03_probe.py smolvlm2b gqa_eval self
 11-13 18:33 END(0) gpu4: python 03_probe.py internvl3_2b pope_eval self
+11-13 18:46 END(0) gpu5: python 03_probe.py smolvlm256m gqa_eval main
+11-13 18:46 START gpu5: bash sweep_dev.sh m1d25t1 1.0 0.25 1.0
+11-13 18:46 END(0) gpu5: python 03_probe.py smolvlm500m gqa_eval main
+11-13 18:46 START gpu5: python 03_probe.py qwen3vl4b pope_eval self

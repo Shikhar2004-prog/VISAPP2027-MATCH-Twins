@@ -1,1 +1,1 @@
-python 03_probe.py qwen3vl4b pope_eval self
+python 03_probe.py qwen3vl8b gqa_eval self --bs 8

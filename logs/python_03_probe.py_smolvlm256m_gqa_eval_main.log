@@ -61,3 +61,6 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   2832/3000  118.5 min
   2880/3000  120.8 min
   2928/3000  123.1 min
+  2976/3000  125.4 min
+  3000/3000  126.7 min
+FINISHED smolvlm256m gqa_eval main
