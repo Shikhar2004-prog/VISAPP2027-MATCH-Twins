@@ -19,3 +19,4 @@
 11-13 17:26 NEWGPU: GPU4 has 30 GB free -> started worker gpu4x1
 11-13 17:26 BALANCE: moved 'python 03_probe.py qwen3vl4b gqa_dev self' gpu3b -> gpu4x1
 11-13 17:28 BALANCE: moved 'python 03_probe.py internvl3_2b pope_eval self' gpu3b -> gpu4x1
+11-13 17:33 SYNC pushed d2a31a0
