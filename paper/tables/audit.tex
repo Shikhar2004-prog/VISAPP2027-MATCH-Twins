@@ -1,15 +1,15 @@
 \begin{table}[t]
 \centering\small\setlength{\tabcolsep}{4pt}
-\caption{GT-free grounding audit on GQA-Evidence: AUROC for detecting which \emph{correct} answers are grounded (label from the annotated twin test; selector fit on the development split). For error-based abstention the same features do not help (AURC, lower is better; SmolVLM2-2B: MSP 0.333 vs.\ +Twin 0.334; Qwen2-VL-2B: MSP 0.106 vs.\ +Twin 0.106; InternVL3-2B: MSP 0.113 vs.\ +Twin 0.114; Qwen2.5-VL-3B: MSP 0.105 vs.\ +Twin 0.106; Qwen3-VL-4B: MSP 0.095 vs.\ +Twin 0.106).}
+\caption{GT-free grounding audit on GQA-Evidence: AUROC for detecting which \emph{correct} answers are grounded (label from the annotated twin test; selector fit on the development split). For error-based abstention the same features do not help (AURC, lower is better; SmolVLM2-2B: MSP 0.316 vs.\ +Twin 0.317; Qwen2-VL-2B: MSP 0.106 vs.\ +Twin 0.106; InternVL3-2B: MSP 0.113 vs.\ +Twin 0.114; Qwen2.5-VL-3B: MSP 0.105 vs.\ +Twin 0.106; Qwen3-VL-4B: MSP 0.095 vs.\ +Twin 0.106).}
 \label{tab:audit}
 \begin{tabular}{lccccc}
 \toprule
 Signal & SmolVLM2-2B & Qwen2-VL-2B & InternVL3-2B & Qwen2.5-VL-3B & Qwen3-VL-4B \\
 \midrule
-MSP & 0.543 & 0.568 & 0.594 & 0.581 & 0.573 \\
-Blind agreement & 0.710 & 0.605 & 0.641 & 0.578 & 0.560 \\
-Naive self-drop & 0.800 & 0.832 & 0.855 & 0.827 & 0.828 \\
-Self-twin DiD (ours) & 0.805 & 0.824 & 0.854 & 0.831 & 0.828 \\
+MSP & 0.525 & 0.568 & 0.594 & 0.581 & 0.573 \\
+Blind agreement & 0.701 & 0.605 & 0.641 & 0.578 & 0.560 \\
+Naive self-drop & 0.810 & 0.832 & 0.855 & 0.827 & 0.828 \\
+Self-twin DiD (ours) & 0.815 & 0.824 & 0.854 & 0.831 & 0.828 \\
 \bottomrule
 \end{tabular}
 \end{table}
