@@ -1,6 +1,6 @@
-# Status (2026-11-13 09:16 UTC)
+# Status (2026-11-13 09:23 UTC)
 
-**Jobs:** 18 finished (0 failed), 5 running, 58 queued.
+**Jobs:** 18 finished (0 failed), 5 running, 64 queued.
 
 Running now:
 
@@ -14,8 +14,8 @@ Running now:
 
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
-| qwen25vl3b_cfunk (training) | 576 | 1.098 | nan | nan |
-| qwen25vl3b_match_m2d25t1 (training) | 576 | 1.273 | 1.164 | 2.18 |
+| qwen25vl3b_cfunk (training) | 651 | 0.994 | nan | nan |
+| qwen25vl3b_match_m2d25t1 (training) | 626 | 0.744 | 0.748 | 0.84 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
 | qwen25vl3b_sft_v0 (done) | 1500 | 1.371 | nan | nan |
 
@@ -26,10 +26,10 @@ Running now:
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
-| qwen25vl7b | gqa_eval | 646 | 0.686 | 0.314 | 0.333 | 0.023 | 0.279 | 0.005 |
+| qwen25vl7b | gqa_eval | 832 | 0.679 | 0.306 | 0.326 | 0.023 | 0.274 | 0.005 |
 | qwen25vl7b | pope_eval | 914 | 0.829 | 0.508 | 0.513 | 0.005 | 0.461 | -0.004 |
 | qwen2vl2b | pope_eval | 914 | 0.818 | 0.455 | 0.469 | 0.016 | 0.409 | 0.000 |
-| qwen3vl4b | pope_eval | 256 | 0.922 | 0.441 | 0.449 | 0.012 | 0.430 | -0.000 |
+| qwen3vl4b | pope_eval | 341 | 0.909 | 0.455 | 0.460 | 0.012 | 0.436 | 0.001 |
 | qwen3vl8b | pope_eval | 914 | 0.898 | 0.405 | 0.412 | 0.009 | 0.397 | -0.005 |
 | smolvlm2b | pope_eval | 914 | 0.674 | 0.411 | 0.491 | 0.088 | 0.272 | 0.067 |
 
@@ -41,7 +41,7 @@ Running now:
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |
 | qwen25vl7b | 0.619 | 0.008 | 0.012 |
 | qwen2vl2b | 0.574 | 0.024 | 0.017 |
-| qwen3vl4b | 0.487 | 0.014 | 0.016 |
+| qwen3vl4b | 0.506 | 0.015 | 0.015 |
 | qwen3vl8b | 0.459 | 0.010 | 0.013 |
 | smolvlm2b | 0.729 | 0.140 | 0.003 |
 

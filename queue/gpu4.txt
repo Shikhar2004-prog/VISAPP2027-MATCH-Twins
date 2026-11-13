@@ -1,4 +1,5 @@
 python 03_probe.py internvl3_8b pope_eval main --bs 8
+python 03_probe.py qwen3vl8b pope_eval ops --n 800 --bs 8
 python 03_probe.py llavaov7b gqa_eval main --bs 8
 python 03_probe.py internvl3_8b gqa_eval main --bs 8
 python 03_probe.py qwen3vl8b gqa_eval main --bs 8

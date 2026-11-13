@@ -10,6 +10,8 @@ from transformers import AutoProcessor, AutoModelForImageTextToText
 
 MODELS = {
     # short name : (hf id, family)
+    "smolvlm256m": ("HuggingFaceTB/SmolVLM-256M-Instruct", "smol"),
+    "smolvlm500m": ("HuggingFaceTB/SmolVLM-500M-Instruct", "smol"),
     "smolvlm2b": ("HuggingFaceTB/SmolVLM2-2.2B-Instruct", "smol"),
     "qwen2vl2b": ("Qwen/Qwen2-VL-2B-Instruct", "qwen"),
     "internvl3_2b": ("OpenGVLab/InternVL3-2B-hf", "intern"),

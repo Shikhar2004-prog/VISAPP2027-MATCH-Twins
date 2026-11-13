@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  13 NOV 2026 09:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  13 NOV 2026 09:23
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -866,19 +866,18 @@ File: figs/decomp.pdf Graphic file (type pdf)
 <use figs/decomp.pdf>
 Package pdftex.def Info: figs/decomp.pdf  used on input line 25.
 (pdftex.def)             Requested size: 413.62303pt x 159.31921pt.
- (./tables/ops.tex
+ [6 <./figs/bytype.pdf>] (./tables/ops.tex
 Underfull \hbox (badness 1509) in paragraph at lines 3--3
 []\OT1/ptm/m/n/9 Table 2: |Op-er-a-tor study, Qwen2.5-VL-3B on POPE-
  []
 
 )
-<figs/ops.pdf, id=83, 241.1575pt x 162.55606pt>
+<figs/ops.pdf, id=103, 241.1575pt x 162.55606pt>
 File: figs/ops.pdf Graphic file (type pdf)
 <use figs/ops.pdf>
-Package pdftex.def Info: figs/ops.pdf  used on input line 42.
+Package pdftex.def Info: figs/ops.pdf  used on input line 44.
 (pdftex.def)             Requested size: 213.41443pt x 143.85341pt.
-) (./sec_conclusion.tex [6 <./figs/bytype.pdf>]) (./main.bbl [7 <./figs/decomp.
-pdf> <./figs/ops.pdf>]
+) (./sec_conclusion.tex [7 <./figs/decomp.pdf> <./figs/ops.pdf>]) (./main.bbl
 Underfull \hbox (badness 1052) in paragraph at lines 57--61
 []\OT1/ptm/m/n/9 Dai, Y., Huang, B., Zhang, H., and Xie, H. (2026).
  []
@@ -931,7 +930,9 @@ Underfull \hbox (badness 1062) in paragraph at lines 315--320
 int
  []
 
-) [9] (./main.aux)
+[9]) [10
+
+] (./main.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -957,10 +958,10 @@ pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share
 /texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-
 dist/fonts/type1/urw/times/utmri8a.pfb></usr/share/texlive/texmf-dist/fonts/typ
 e1/urw/zapfchan/uzcmi8a.pfb>
-Output written on main.pdf (9 pages, 901878 bytes).
+Output written on main.pdf (10 pages, 903544 bytes).
 PDF statistics:
- 218 PDF objects out of 1000 (max. 8388607)
- 124 compressed objects within 2 object streams
+ 221 PDF objects out of 1000 (max. 8388607)
+ 126 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 500000)
  48 words of extra memory for PDF output out of 10000 (max. 10000000)
 
