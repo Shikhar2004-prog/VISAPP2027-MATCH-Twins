@@ -4,15 +4,15 @@
 \label{tab:ops}
 \begin{tabular}{lcccccccccc}
 \toprule
- & \multicolumn{3}{c}{SmolVLM2-2B} & \multicolumn{3}{c}{Qwen2.5-VL-3B} & \multicolumn{3}{c}{Qwen3-VL-8B} & \\
+ & \multicolumn{3}{c}{SmolVLM2-2B} & \multicolumn{3}{c}{Qwen2.5-VL-3B} & \multicolumn{3}{c}{Qwen2.5-VL-7B} & \\
 \cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
 Op. & $D$ & $\hat\Delta$ & flip$_T$ & $D$ & $\hat\Delta$ & flip$_T$ & $D$ & $\hat\Delta$ & flip$_T$ & prior \\
 \midrule
-\textsc{gray} & 0.89 & 0.76 & .134 & 1.32 & 1.37 & .009 & 2.46 & 2.49 & .009 & .178 \\
-\textsc{black} & 0.77 & 0.62 & .157 & 1.01 & 1.04 & .014 & 2.00 & 2.05 & .006 & .152 \\
-\textsc{blur} & 0.74 & 0.69 & .056 & 1.21 & 1.23 & .014 & 2.05 & 2.07 & .008 & .262 \\
-\textsc{noise} & 0.90 & 0.78 & .113 & 1.20 & 1.22 & .020 & 2.53 & 2.58 & .011 & .072 \\
-\textsc{inpaint} & 0.87 & 0.85 & .037 & 1.64 & 1.65 & .016 & 3.11 & 3.13 & .007 & .629 \\
+\textsc{gray} & 0.89 & 0.76 & .134 & 1.32 & 1.37 & .009 & 1.75 & 1.77 & .000 & .178 \\
+\textsc{black} & 0.77 & 0.62 & .157 & 1.01 & 1.04 & .014 & 1.46 & 1.49 & .007 & .152 \\
+\textsc{blur} & 0.74 & 0.69 & .056 & 1.21 & 1.23 & .014 & 1.84 & 1.87 & .000 & .262 \\
+\textsc{noise} & 0.90 & 0.78 & .113 & 1.20 & 1.22 & .020 & 1.35 & 1.38 & .000 & .072 \\
+\textsc{inpaint} & 0.87 & 0.85 & .037 & 1.64 & 1.65 & .016 & 2.00 & 2.01 & .007 & .629 \\
 \bottomrule
 \end{tabular}
 \end{table}
