@@ -1,23 +1,49 @@
 \section{\uppercase{Results}}
 \label{sec:results}
 
-\noindent\colorbox{yellow!40}{\parbox{\columnwidth}{\small\textbf{Draft status:} this section is generated from the runs finished so far. GQA, MATCH training and selective-prediction results are still running and will be added; all numbers below may change.}}
+\noindent\colorbox{yellow!40}{\parbox{\columnwidth}{\small\textbf{Draft status (auto-generated tables):} runs marked $\dagger$ are partial; InternVL3, the remaining GQA runs, MATCH training and selective prediction are still running. Numbers may change.}}
 
-\subsection{Are VLMs Disturbed by the Mask Itself?}
+\input{tables/main}
+
+\subsection{Accuracy Is Not Evidence Use}
+\label{sec:acc}
+\noindent Table~\ref{tab:main} and Figure~\ref{fig:decomp} separate how often a model is right from how often it is right \emph{because of the evidence}. On GQA, Qwen2.5-VL-3B answers 67.2\% of evidence-necessary questions correctly, but only 27.6\% are evidence-contingent: 41\% of its correct answers fail when the referenced objects are removed and survive when an identical mask is placed elsewhere. The rest survive evidence removal, so they come from context or the language prior. On POPE, where the evidence is a single object category, the share of grounded correct answers ranges from 45\% to 61\%.
+
+Accuracy and grounding do not rank models the same way. The newest models are the most accurate on POPE (Qwen3-VL-8B .898, Qwen3-VL-4B .916), but they also hold on to ``yes'' most often after the object is gone: they lose only 46--48\% of their correct answers under evidence removal, against 62\% for Qwen2.5-VL-7B. Their ECA is correspondingly lower (.405 vs .508). A higher benchmark score therefore does not imply more use of the evidence.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/bytype.pdf}
+\caption{Qwen2.5-VL-3B on GQA-Evidence. (a) The gap between accuracy and ECA is largest for \emph{choose} questions (two options are named in the question). (b) Grounding rises with evidence size, while accuracy is flat; the band is a 95\% bootstrap interval.}
+\label{fig:bytype}
+\end{figure}
+
+Figure~\ref{fig:bytype} locates the gap. \emph{Choose} questions (``Is the cup red or blue?'') reach 86\% accuracy but only a quarter of those answers depend on the evidence, while open \emph{query} questions are less accurate but twice as often grounded. Grounding also increases monotonically with the evidence area, from .20 for objects under 4\% of the image to .37 above 20\%, whereas accuracy stays flat. Small objects are answered as often, but more often without looking.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figs/decomp.pdf}
+\caption{Telescoping decomposition (\ref{eq:tele}) of the mean probability of the gold answer on evidence-necessary items. Gray: support that survives evidence removal; blue: evidence effect (twin DiD); orange: mask artifact. The label gives the evidence share. Only SmolVLM2-2B shows a visible artifact.}
+\label{fig:decomp}
+\end{figure*}
+
+\subsection{Mask Artifacts Are Model-Dependent}
 \label{sec:artifact}
-\noindent Table~\ref{tab:pope} contrasts flips caused by removing the queried object (flip$_E$) with flips caused by an identical mask elsewhere (flip$_T$). For the Qwen and LLaVA models a twin flips at most about 2\% of correct answers, so the naive estimate and ECA agree to within one point. SmolVLM2-2B is the exception: twins alone flip 14\% of its correct answers, and the naive estimate overstates grounded accuracy by about eight points. Mask artifacts are therefore not a universal confound. They depend on the model, and the twin control is what tells the two cases apart.
-
-\input{tables/pope}
+\noindent For six of the seven models evaluated so far, a twin flips at most 2.4\% of correct POPE answers, and the artifact term in Figure~\ref{fig:decomp} is within $\pm$0.02. For these models the naive estimate and ECA agree to within two points, and the twin control \emph{certifies} that a standard masking analysis is valid. SmolVLM2-2B is different: a twin alone removes 14\% of its correct answers, the artifact accounts for 0.067 of its gold-answer probability, and the naive estimate overstates its grounded accuracy by eight points (.491 vs .411). Whether the mask confound matters is thus an empirical, per-model question, and the twin answers it at the cost of $K$ extra forward passes.
 
 \subsection{Operators Disagree Because They Erase Differently}
 \label{sec:ops}
-\noindent Corollary~\ref{cor:inv} predicts that the twin DiD is operator-invariant if artifacts are the only operator-specific effect. Table~\ref{tab:ops} rejects this for Qwen2.5-VL-3B. The artifact column is near zero for every operator, yet both the naive drop and the twin DiD range from about 1.0 nats (\textsc{black}) to 1.65 (\textsc{inpaint}). The operator therefore changes $\tau$ itself: operators differ in how completely they erase the evidence (a dark silhouette or blurred remnant still carries information). The ``language prior'' measured with a fully masked image is equally unstable: $p(\text{yes})$ ranges from .056 (\textsc{black}) to .823 (\textsc{inpaint}). Blank-image baselines, used widely to measure prior reliance, are an operator choice rather than a property of the model.
+\noindent Table~\ref{tab:ops} applies the five operators to the same items. The twin artifact is close to zero for every operator ($|A^o|\le0.05$ nats), yet the naive drop and the twin DiD both vary from about 1.0 nats (\textsc{black}) to 1.65 (\textsc{inpaint}). By Corollary~\ref{cor:inv}(i) this spread is not an artifact effect: the operators differ in erasure efficiency $\eta_o$. A black or gray silhouette still tells the model that \emph{something} with the object's outline was there, while inpainting removes the shape as well. The ``language prior'' measured on a fully masked image is even less stable: $p(\text{yes})$ ranges from .056 (\textsc{black}) to .823 (\textsc{inpaint}). Blank-image baselines, widely used to quantify prior reliance, measure the operator as much as the model. The ranking test of Corollary~\ref{cor:inv}(ii) requires the multi-model operator runs that are in progress.
 
 \input{tables/ops}
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{figs/ops.pdf}
-\caption{Naive drop versus twin DiD for five masking operators (preliminary).}
+\caption{Naive drop versus twin DiD for five masking operators. They nearly coincide (artifact $\approx0$), but both depend on the operator: leakage, not artifact, drives the spread.}
 \label{fig:ops}
 \end{figure}
+
+\subsection{MATCH Training and Self-Grounded Abstention}
+\label{sec:training}
+\noindent \emph{In progress.} All training variants are being retrained on a yes/no-balanced training split, with the MATCH hyper-parameters selected on the development split only. Results will be reported here together with the selective-prediction study.

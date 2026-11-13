@@ -10,13 +10,13 @@ Every masking study since occlusion sensitivity \cite{zeiler2014} reads the \emp
 \begin{assumption}[Additive effects]\label{as:add}
 For any region $S$,
 \begin{equation}
- s\big(M_o(x,S)\big)= s(x) - \tau(S\cap R) - \alpha_o(S) + \varepsilon_S ,
+ s\big(M_o(x,S)\big)= s(x) - \eta_o\,\tau(S\cap R) - \alpha_o(S) + \varepsilon_S ,
  \label{eq:model}
 \end{equation}
-where $\tau(\cdot)\ge 0$ with $\tau(\emptyset)=0$ is the \emph{evidence effect}, $\alpha_o(S)$ is the \emph{artifact effect} of applying $o$ on $S$, and $\varepsilon_S$ is zero-mean noise.
+where $\tau(\cdot)\ge 0$ with $\tau(\emptyset)=0$ is the \emph{evidence effect}, $\eta_o\in(0,1]$ is the \emph{erasure efficiency} of $o$ (the fraction of the evidence it actually removes; a blurred or dark silhouette still leaks some), $\alpha_o(S)$ is the \emph{artifact effect} of applying $o$ on $S$, and $\varepsilon_S$ is zero-mean noise.
 \end{assumption}
 
-\noindent Under (\ref{eq:model}), $\mathbb{E}[D]=\tau(R)+\alpha_o(R)$: the naive drop is biased by exactly the artifact. Because $\alpha_o$ depends on the operator, two masking studies on the same model can disagree about how much it ``uses'' the evidence --- a prediction we confirm in Section~\ref{sec:ops}.
+\noindent Under (\ref{eq:model}), $\mathbb{E}[D]=\eta_o\tau(R)+\alpha_o(R)$. The naive drop mixes two operator-dependent nuisances: \emph{leakage} ($\eta_o<1$) and \emph{artifact} ($\alpha_o\neq0$). Two masking studies on the same model can therefore disagree for either reason, and a naive drop cannot tell which.
 
 \subsection{The Twin Estimator}
 \noindent A \emph{twin} of $R$ is a translate $R'=R+\delta$ that keeps the exact shape and area of $R$, lies fully inside the image and overlaps the forbidden set $F$ (the evidence plus every same-category object, dilated by 4\,px) by at most 10\% of $|R|$. We draw $K$ distinct twins $R'_1,\dots,R'_K$ by rejection sampling.
@@ -33,14 +33,19 @@ Artifacts are exchangeable under admissible translations: $\mathbb{E}[\alpha_o(R
 It is the two-period, two-group DiD of econometrics \cite{card1994,angrist2009}, with ``treatment'' = removing the evidence and the twin as the parallel-trend control.
 
 \begin{proposition}[Identification]\label{prop:unb}
-Under Assumptions~\ref{as:add}--\ref{as:exch}, $\mathbb{E}[\hat\Delta_K]=\tau(R)$ for every operator $o$ and every $K\ge1$, whereas $\mathbb{E}[D]-\tau(R)=\mathbb{E}[\alpha_o(R)]$.
+Under Assumptions~\ref{as:add}--\ref{as:exch}, $\mathbb{E}[\hat\Delta^o_K]=\eta_o\tau(R)$ for every $K\ge1$, and the twin artifact $A^o=s(x)-\frac1K\sum_k s(M_o(x,R'_k))$ satisfies $\mathbb{E}[A^o]=\mathbb{E}[\alpha_o(R)]$. Hence $\mathbb{E}[D^o]=\mathbb{E}[\hat\Delta^o_K]+\mathbb{E}[A^o]$ splits the naive drop into an artifact-free evidence term and an \emph{observable} artifact term.
 \end{proposition}
 \begin{proof}
-Substituting (\ref{eq:model}) into (\ref{eq:did}), $s(x)$ cancels, $\tau(R'_k\cap R)=0$, and $\hat\Delta_K=\tau(R)+\alpha_o(R)-\frac1K\sum_k\alpha_o(R'_k)+\bar\varepsilon$. Taking expectations and using Assumption~\ref{as:exch} gives $\tau(R)$. The statement for $D$ follows directly from (\ref{eq:model}).
+Substituting (\ref{eq:model}) into (\ref{eq:did}), $s(x)$ cancels, $\tau(R'_k\cap R)=0$, and $\hat\Delta_K=\eta_o\tau(R)+\alpha_o(R)-\frac1K\sum_k\alpha_o(R'_k)+\bar\varepsilon$. Taking expectations and using Assumption~\ref{as:exch} gives $\eta_o\tau(R)$. The same substitution gives $A^o=\frac1K\sum_k\alpha_o(R'_k)-\bar\varepsilon_T$, whose expectation is $\mathbb{E}[\alpha_o(R)]$ by exchangeability.
 \end{proof}
 
-\begin{corollary}[Operator invariance]\label{cor:inv}
-For two operators $o,o'$, $\mathbb{E}[\hat\Delta^{o}_K]-\mathbb{E}[\hat\Delta^{o'}_K]=0$ while $\mathbb{E}[D^{o}]-\mathbb{E}[D^{o'}]=\mathbb{E}[\alpha_o(R)-\alpha_{o'}(R)]$. The spread of an estimator across operators is therefore an \emph{observable} lower bound on its artifact bias, which we use as a falsification test.
+\begin{corollary}[What twins can and cannot fix]\label{cor:inv}
+(i) If $\eta_o=1$ for all operators, the twin DiD is operator-invariant, so any remaining spread across operators measures leakage. (ii) If $\eta_o$ depends on the operator but not on the model $f$, then for any two models $f,g$ and operators $o,o'$,
+\begin{equation}
+\frac{\mathbb{E}[\hat\Delta^{o}_f]}{\mathbb{E}[\hat\Delta^{o'}_f]}=\frac{\eta_o}{\eta_{o'}}=\frac{\mathbb{E}[\hat\Delta^{o}_g]}{\mathbb{E}[\hat\Delta^{o'}_g]},
+\label{eq:ratio}
+\end{equation}
+so the \emph{ranking} of models by twin DiD is the same for every operator, while the ranking by naive drop can change through $\alpha_o$. Both are falsifiable and tested in Section~\ref{sec:ops}.
 \end{corollary}
 
 \begin{proposition}[Variance]\label{prop:var}

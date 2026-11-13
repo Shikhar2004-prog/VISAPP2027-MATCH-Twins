@@ -50,6 +50,31 @@ def ops_table():
     open(f"{T}/ops.tex", "w").write(s)
 
 
+def main_table():
+    """one row per model: GQA (acc, ECA, share) | POPE (acc, ECA, flip_E, flip_T)"""
+    E, P = J("eca"), J("pope")
+    rows = []
+    for m in NAMES:
+        g = E.get(f"{m}|gqa_eval|nec"); p = E.get(f"{m}|pope_eval|nec"); pp = P.get(m)
+        if not (g or p):
+            continue
+        cell = lambda d, k: f3(d[k][0]) if d else "--"
+        gs = f"{d_:.0f}\\%" if False else (f"{g['eca_share'] * 100:.0f}\\%" if g else "--")
+        ps = f"{p['eca_share'] * 100:.0f}\\%" if p else "--"
+        star = lambda d: "" if (d is None or d["n"] >= 0.95 * {"g": 2418, "p": 914}["g" if d is g else "p"]) else "$^\\dagger$"
+        rows.append(f"{NAMES[m]} & {cell(g, 'acc')} & {cell(g, 'eca')}{star(g)} & {gs} & {cell(p, 'acc')} & {cell(p, 'eca')}{star(p)} & {ps} & "
+                    f"{f3(pp['flip_evid'][0]) if pp else '--'} & {f3(pp['flip_twin'][0]) if pp else '--'} \\\\")
+    s = ("\\begin{table*}[t]\n\\centering\\small\\setlength{\\tabcolsep}{5pt}\n"
+         "\\caption{Accuracy versus evidence use on evidence-necessary items (\\textsc{gray} masks). ECA counts answers that are correct, survive the twin "
+         "and fail without the evidence; share = ECA/accuracy. flip$_E$/flip$_T$: fraction of correct POPE \\emph{yes} answers lost when the "
+         "evidence / a twin is masked. $^\\dagger$ partial run.}\n\\label{tab:main}\n"
+         "\\begin{tabular}{l ccc ccc cc}\n\\toprule\n"
+         " & \\multicolumn{3}{c}{GQA-Evidence} & \\multicolumn{5}{c}{POPE-Evidence} \\\\\n\\cmidrule(lr){2-4}\\cmidrule(lr){5-9}\n"
+         "Model & Acc & ECA & share & Acc & ECA & share & flip$_E$ & flip$_T$ \\\\\n\\midrule\n"
+         + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table*}\n")
+    open(f"{T}/main.tex", "w").write(s)
+
+
 if __name__ == "__main__":
-    pope_table(); ops_table()
+    pope_table(); ops_table(); main_table()
     print("tables ->", os.listdir(T))

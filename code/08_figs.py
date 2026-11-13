@@ -27,36 +27,73 @@ def J(n):
 
 def fig_decomp():
     D = J("decomp")
-    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.35), sharey=True)
-    parts = [("prior", "prior $p_B$", C["yellow"], ""), ("context", "context $p_E{-}p_B$", C["aqua"], ""),
-             ("evidence", "evidence (twin DiD)", C["blue"], ""), ("artifact", "artifact $p_O{-}\\bar p_T$", C["orange"], "////")]
-    for ax, ds, title in [(axes[0], "gqa_eval", "GQA-Evidence"), (axes[1], "pope_eval", "POPE-Evidence (yes)")]:
+    dss = [(d, t) for d, t in [("gqa_eval", "GQA-Evidence"), ("pope_eval", "POPE-Evidence (yes items)")]
+           if any(k.endswith(f"|{d}|nec") and "+" not in k for k in D)]
+    fig, axes = plt.subplots(1, len(dss), figsize=(3.45 * len(dss), 2.45), squeeze=False)
+    parts = [("free", "evidence-free support $p_E$", "#c9c7bf", ""), ("evidence", "evidence (twin DiD)", C["blue"], ""),
+             ("artifact", "mask artifact", C["orange"], "////")]
+    for ax, (ds, title) in zip(axes[0], dss):
         ms = [m for m in ORDER if f"{m}|{ds}|nec" in D]
-        y = np.arange(len(ms))
         for i, m in enumerate(ms):
             d = D[f"{m}|{ds}|nec"]
-            left_pos, left_neg = 0.0, 0.0
+            vals = {"free": d["prior"][0] + d["context"][0], "evidence": d["evidence"][0], "artifact": d["artifact"][0]}
+            lp, ln = 0.0, 0.0
             for k, lab, col, h in parts:
-                v = d[k][0]
-                if v >= 0:
-                    ax.barh(i, v, left=left_pos, color=col, height=0.62, edgecolor="white", linewidth=0.8, hatch=h,
-                            label=lab if i == 0 else None)
-                    left_pos += v
-                else:
-                    ax.barh(i, v, left=left_neg, color=col, height=0.62, edgecolor="white", linewidth=0.8, hatch=h,
-                            label=lab if i == 0 else None)
-                    left_neg += v
-            ax.plot([d["pO"][0]], [i], marker="|", color=C["ink"], ms=9, mew=1.4)
-        ax.set_yticks(y); ax.set_yticklabels([NAMES[m] for m in ms])
+                v = vals[k]
+                left = lp if v >= 0 else ln
+                ax.barh(i, v, left=left, color=col, height=0.62, edgecolor="white", linewidth=0.8, hatch=h, label=lab if i == 0 else None)
+                if v >= 0: lp += v
+                else: ln += v
+            ax.text(lp + 0.015, i, f"{d['evidence'][0] / d['pO'][0] * 100:.0f}%", va="center", fontsize=6.6, color=C["ink2"])
+        ax.set_yticks(range(len(ms))); ax.set_yticklabels([NAMES[m] for m in ms], fontsize=7.2)
         ax.axvline(0, color=C["ink2"], lw=0.6)
-        ax.set_xlabel("mean probability of the gold answer")
-        ax.set_title(title, fontsize=8.5)
+        ax.set_xlim(min(-0.02, ax.get_xlim()[0]), 1.08)
+        ax.set_xlabel("mean $p$(gold answer); label = evidence share", fontsize=7.2)
+        ax.set_title(title, fontsize=8.3, loc="left", fontweight="bold")
         ax.grid(axis="x", color=C["grid"], lw=0.5); ax.set_axisbelow(True)
         ax.invert_yaxis()
-    h, l = axes[0].get_legend_handles_labels()
-    fig.legend(h, l, loc="upper center", ncol=4, bbox_to_anchor=(0.55, 1.06), fontsize=7.5)
-    fig.tight_layout(rect=(0, 0, 1, 0.93))
+    h, l = axes[0][0].get_legend_handles_labels()
+    fig.legend(h, l, loc="upper center", ncol=3, bbox_to_anchor=(0.5, 1.07), fontsize=7.2, frameon=False)
+    fig.tight_layout(rect=(0, 0, 1, 0.95))
     fig.savefig(f"{FIG}/decomp.pdf", bbox_inches="tight"); plt.close(fig)
+
+
+def fig_bytype(model="qwen25vl3b"):
+    B = J("bytype")
+    if not any(k.startswith(model + "|") for k in B):
+        return
+    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.1), gridspec_kw=dict(width_ratios=[1.25, 1]))
+    ax = axes[0]
+    types = [t for t in ["choose", "verify", "logical", "compare", "query"] if f"{model}|structural|{t}" in B]
+    x = np.arange(len(types))
+    acc = [B[f"{model}|structural|{t}"]["hard"]["acc"][0] for t in types]
+    eca = [B[f"{model}|structural|{t}"]["hard"]["eca"][0] for t in types]
+    ax.bar(x - 0.19, acc, 0.36, color="#c9c7bf", label="accuracy", edgecolor="white")
+    ax.bar(x + 0.19, eca, 0.36, color=C["blue"], label="evidence-contingent acc. (ECA)", edgecolor="white")
+    for xi, a_, e_ in zip(x, acc, eca):
+        ax.text(xi + 0.19, e_ + 0.015, f"{e_ / a_ * 100:.0f}%", ha="center", fontsize=6.4, color=C["ink2"])
+    ax.set_xticks(x); ax.set_xticklabels(types); ax.set_ylim(0, 1)
+    ax.set_title("(a) by GQA question type (label = grounded share)", fontsize=8.0, loc="left", fontweight="bold")
+    ax.grid(axis="y", color=C["grid"], lw=0.5); ax.set_axisbelow(True)
+    ax.legend(loc="upper right", fontsize=6.8, frameon=False)
+    ax = axes[1]
+    bins = [k for k in B if k.startswith(f"{model}|area|")]
+    bins = sorted(bins, key=lambda k: float(k.split("|")[2].split("-")[0]))
+    lab = [k.split("|")[2] for k in bins]
+    lab = [f"{float(a) * 100:.0f}-{float(b) * 100:.0f}%" for a, b in (l_.split("-") for l_ in lab)]
+    acc = [B[k]["hard"]["acc"][0] for k in bins]; eca = [B[k]["hard"]["eca"][0] for k in bins]
+    lo = [B[k]["hard"]["eca"][1] for k in bins]; hi = [B[k]["hard"]["eca"][2] for k in bins]
+    xx = np.arange(len(bins))
+    ax.plot(xx, acc, "-o", color="#a3a198", ms=4, lw=1.4, label="accuracy")
+    ax.plot(xx, eca, "-s", color=C["blue"], ms=4, lw=1.6, label="ECA")
+    ax.fill_between(xx, lo, hi, color=C["blue"], alpha=0.15, lw=0)
+    ax.set_xticks(xx); ax.set_xticklabels(lab, fontsize=7); ax.set_ylim(0, 1)
+    ax.set_xlabel("evidence area (% of image)", fontsize=7.2)
+    ax.set_title("(b) by evidence size", fontsize=8.0, loc="left", fontweight="bold")
+    ax.grid(axis="y", color=C["grid"], lw=0.5); ax.set_axisbelow(True)
+    ax.legend(loc="center right", fontsize=6.8, frameon=False)
+    fig.tight_layout()
+    fig.savefig(f"{FIG}/bytype.pdf", bbox_inches="tight"); plt.close(fig)
 
 
 def fig_ops():
@@ -91,4 +128,5 @@ def fig_ops():
 if __name__ == "__main__":
     fig_decomp()
     fig_ops()
+    fig_bytype()
     print("figs ->", FIG, os.listdir(FIG))
