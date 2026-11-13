@@ -83,3 +83,15 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   2592/3000  70.4 min
   2624/3000  71.2 min
   2656/3000  72.0 min
+  2688/3000  72.8 min
+  2720/3000  73.5 min
+  2752/3000  74.3 min
+  2784/3000  75.1 min
+  2816/3000  76.0 min
+  2848/3000  76.7 min
+  2880/3000  77.6 min
+  2912/3000  78.4 min
+  2944/3000  79.2 min
+  2976/3000  80.0 min
+  3000/3000  80.6 min
+FINISHED qwen25vl7b gqa_eval main
