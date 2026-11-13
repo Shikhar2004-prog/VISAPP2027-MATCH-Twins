@@ -57,3 +57,5 @@
 11-13 11:06 START gpu5: python 03_probe.py qwen25vl3b pope_full plain --bs 16
 11-13 11:39 END(0) gpu2: bash sweep_dev.sh m2d25t1 2.0 0.25 1.0
 11-13 11:39 START gpu2: bash sweep_dev.sh m2d5t5 2.0 0.5 0.5
+11-13 11:48 END(0) gpu5: python 03_probe.py smolvlm2b pope_eval ops --n 800
+11-13 11:48 START gpu5: python 03_probe.py qwen25vl3b gqa_testdev plain --bs 16
