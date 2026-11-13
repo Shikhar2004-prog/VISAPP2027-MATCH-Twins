@@ -1,0 +1,73 @@
+\begin{figure*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[
+  font=\sffamily\small, >=Latex,
+  box/.style={draw, rounded corners=3pt, minimum height=0.9cm, align=center, inner sep=4pt},
+  img/.style={draw, minimum width=1.55cm, minimum height=1.15cm, inner sep=0pt},
+  lbl/.style={font=\sffamily\scriptsize, align=center},
+  loss/.style={box, fill=red!8, draw=red!60!black},
+  vlm/.style={box, fill=blue!7, draw=blue!60!black, minimum height=3.6cm, minimum width=2.3cm},
+  op/.style={box, fill=gray!12},
+]
+% ---------- training row --------------------------------------------------
+\node[lbl] at (-0.4,2.25) {\textbf{(a) Training: MATCH}};
+\node[img, fill=green!5] (x) at (0.6,1.2) {};
+\node[lbl] at (0.6,1.2) {image $x$\\question $q$};
+\fill[orange!55] (0.25,0.75) rectangle (0.65,1.0);
+\node[lbl, below=1pt of x] {evidence $R$};
+
+\node[op] (twin) at (2.75,1.2) {twin sampler\\[-1pt]{\scriptsize $R'=R+\delta$, same shape}\\[-1pt]{\scriptsize $|R'\cap F|\le 0.1|R|$}};
+\node[op] (mop) at (2.75,-0.25) {shared operator\\[-1pt]{\scriptsize $o\sim\{$gray, black, blur, noise$\}$}};
+
+% three views
+\node[img, fill=green!5] (v0) at (5.3,1.95) {}; \node[lbl] at (5.3,1.95) {$x$};
+\node[img, fill=green!5] (vT) at (5.3,0.55) {}; \node[lbl] at (5.45,0.7) {$x_T$};
+\fill[gray!60] (5.05,0.05) rectangle (5.45,0.3);
+\node[img, fill=green!5] (vE) at (5.3,-0.85) {}; \node[lbl] at (5.45,-0.65) {$x_E$};
+\fill[gray!60] (4.65,-1.3) rectangle (5.05,-1.05);
+\node[lbl, left=1pt of v0] {orig.};
+\node[lbl, left=1pt of vT] {twin\\masked};
+\node[lbl, left=1pt of vE] {evidence\\masked};
+
+\draw[->] (x.east) -- (twin.west);
+\draw[->] (twin.east) -- ++(0.3,0) |- (vT.west);
+\draw[->] (x.south) |- (mop.west);
+\draw[->] (mop.east) -- ++(0.3,0) |- (vE.west);
+\draw[->] (mop.east) -- ++(0.3,0) |- ($(vT.west)+(0,-0.15)$);
+\draw[->] (x.north) |- (v0.west);
+
+\node[vlm] (f) at (7.9,0.55) {VLM $f_\theta$\\[2pt]{\scriptsize frozen vision}\\{\scriptsize encoder +}\\{\scriptsize LoRA on LLM}\\[2pt]{\scriptsize (one fused}\\{\scriptsize forward)}};
+\draw[->] (v0.east) -- (f.west |- v0.east);
+\draw[->] (vT.east) -- (f.west |- vT.east);
+\draw[->] (vE.east) -- (f.west |- vE.east);
+
+\node[box] (l0) at (10.6,1.95) {$\ell(x)$};
+\node[box] (lT) at (10.6,0.55) {$\ell(x_T)$};
+\node[box] (lE) at (10.6,-0.85) {$\ell(x_E)$};
+\draw[->] (f.east |- l0) -- (l0);
+\draw[->] (f.east |- lT) -- (lT);
+\draw[->] (f.east |- lE) -- (lE);
+
+\node[loss] (c0) at (13.3,1.95) {answer CE\\[-1pt]{\scriptsize $-\ell(x)$}};
+\node[loss] (cT) at (13.3,0.55) {twin invariance\\[-1pt]{\scriptsize $-\lambda_T\,\ell(x_T)$ \;($\alpha_o\!\to\!0$)}};
+\node[loss] (cD) at (13.3,-0.85) {DiD margin\\[-1pt]{\scriptsize $\lambda_D\,\mathrm{softplus}(m-[\ell(x_T)-\ell(x_E)])$}};
+\draw[->] (l0) -- (c0);
+\draw[->] (lT) -- (cT);
+\draw[->] (lT.east) ++(0,-0.1) -- ++(0.35,0) |- ($(cD.west)+(0,0.15)$);
+\draw[->] (lE) -- (cD);
+
+% ---------- inference row -------------------------------------------------
+\node[lbl] at (-0.4,-2.15) {\textbf{(b) Test time: self-grounded twin test}};
+\node[img, fill=green!5] (xi) at (0.6,-3.2) {}; \node[lbl] at (0.6,-3.2) {$x$, $q$};
+\node[box, fill=yellow!10] (g) at (2.75,-3.2) {grounder $g$\\[-1pt]{\scriptsize box regions needed}\\[-1pt]{\scriptsize (no answer)}};
+\node[op] (tw2) at (5.3,-3.2) {$\hat R$, twins $\hat R'_{1..K}$\\[-1pt]{\scriptsize from $\hat R$ only}};
+\node[box, fill=blue!7, draw=blue!60!black] (f2) at (7.9,-3.2) {$f$: $\hat y$ and\\[-1pt]{\scriptsize $s(x),\,s(x\!\setminus\!\hat R'_k),\,s(x\!\setminus\!\hat R)$}};
+\node[box] (feat) at (10.6,-3.2) {$\hat\Delta^{\text{self}}$,\\[-1pt]{\scriptsize self-artifact, $s(x)$}};
+\node[loss, fill=green!8, draw=green!50!black] (sel) at (13.3,-3.2) {logistic selector\\[-1pt]{\scriptsize answer / abstain}};
+\draw[->] (xi) -- (g); \draw[->] (g) -- (tw2); \draw[->] (tw2) -- (f2); \draw[->] (f2) -- (feat); \draw[->] (feat) -- (sel);
+\draw[dashed, gray] (-1.2,-1.75) -- (14.9,-1.75);
+\end{tikzpicture}}
+\caption{\textbf{Overview.} (a) MATCH builds a twin $R'$ with the exact shape of the evidence $R$ and applies the \emph{same} operator to both, so $x_T$ and $x_E$ differ only in what lies under the mask. A twin-invariance term removes the artifact effect $\alpha_o$, and a DiD margin makes the answer depend on the evidence content. (b) At test time a grounder proposes $\hat R$, and the self-twin DiD of the model's own answer drives abstention without any annotation.}
+\label{fig:arch}
+\end{figure*}

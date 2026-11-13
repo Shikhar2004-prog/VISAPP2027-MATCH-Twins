@@ -1,0 +1,20 @@
+[qwen25vl3b] pope_eval/ops: 800 todo, 0 done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  48/800  2.7 min
+  96/800  5.3 min
+  144/800  7.9 min
+  192/800  10.6 min
+  240/800  13.2 min
+  288/800  15.8 min
+  336/800  18.3 min
+  384/800  21.1 min
+  432/800  23.8 min
+  480/800  26.4 min
+  528/800  29.2 min
+  576/800  31.9 min
+  624/800  34.7 min
+  672/800  37.2 min
+  720/800  39.9 min
+  768/800  42.7 min
+  800/800  44.5 min
+FINISHED qwen25vl3b pope_eval ops

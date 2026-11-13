@@ -1,0 +1,31 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating test split:   0%|          | 0/9000 [00:00<?, ? examples/s]Generating test split:   4%|▍         | 400/9000 [00:00<00:03, 2768.79 examples/s]Generating test split:  13%|█▎        | 1200/9000 [00:00<00:01, 4880.30 examples/s]Generating test split:  23%|██▎       | 2100/9000 [00:00<00:01, 6027.43 examples/s]Generating test split:  34%|███▍      | 3100/9000 [00:00<00:00, 6240.30 examples/s]Generating test split:  46%|████▌     | 4100/9000 [00:00<00:00, 7159.32 examples/s]Generating test split:  56%|█████▌    | 5000/9000 [00:00<00:00, 7444.35 examples/s]Generating test split:  66%|██████▌   | 5900/9000 [00:00<00:00, 7535.05 examples/s]Generating test split:  74%|███████▍  | 6700/9000 [00:00<00:00, 7177.82 examples/s]Generating test split:  86%|████████▌ | 7700/9000 [00:01<00:00, 5949.08 examples/s]Generating test split:  93%|█████████▎| 8400/9000 [00:01<00:00, 6022.02 examples/s]Generating test split: 100%|██████████| 9000/9000 [00:01<00:00, 6427.94 examples/s]
+DatasetDict({
+    test: Dataset({
+        features: ['id', 'question_id', 'question', 'answer', 'image_source', 'image', 'category'],
+        num_rows: 9000
+    })
+})
+Saving the dataset (0/3 shards):   0%|          | 0/9000 [00:00<?, ? examples/s]Saving the dataset (0/3 shards):  11%|█         | 1000/9000 [00:00<00:03, 2261.05 examples/s]Saving the dataset (0/3 shards):  22%|██▏       | 2000/9000 [00:00<00:03, 2264.26 examples/s]Saving the dataset (0/3 shards):  33%|███▎      | 3000/9000 [00:01<00:02, 2385.37 examples/s]Saving the dataset (1/3 shards):  33%|███▎      | 3000/9000 [00:01<00:02, 2385.37 examples/s]Saving the dataset (1/3 shards):  44%|████▍     | 4000/9000 [00:01<00:02, 2392.80 examples/s]Saving the dataset (1/3 shards):  56%|█████▌    | 5000/9000 [00:02<00:01, 2339.76 examples/s]Saving the dataset (1/3 shards):  67%|██████▋   | 6000/9000 [00:02<00:01, 2388.29 examples/s]Saving the dataset (2/3 shards):  67%|██████▋   | 6000/9000 [00:02<00:01, 2388.29 examples/s]Saving the dataset (2/3 shards):  78%|███████▊  | 7000/9000 [00:02<00:00, 2396.02 examples/s]Saving the dataset (2/3 shards):  89%|████████▉ | 8000/9000 [00:03<00:00, 2354.16 examples/s]Saving the dataset (2/3 shards): 100%|██████████| 9000/9000 [00:03<00:00, 2418.38 examples/s]Saving the dataset (3/3 shards): 100%|██████████| 9000/9000 [00:03<00:00, 2418.38 examples/s]Saving the dataset (3/3 shards): 100%|██████████| 9000/9000 [00:03<00:00, 2379.43 examples/s]
+A new version of huggingface_hub (2.4.0) is available! You are using version 1.3.5.
+To update, run: pip install -U huggingface_hub
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/home/shikhar/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/snapshots/ebb281ec70b05090aa6165b016eac8ec08e71b17
+got Qwen/Qwen3-VL-4B-Instruct
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/home/shikhar/.cache/huggingface/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+got Qwen/Qwen3-VL-8B-Instruct
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/home/shikhar/.cache/huggingface/hub/models--OpenGVLab--InternVL3-2B-hf/snapshots/cb57a075cb75a2e6d1b668b128d48bb00ae321d2
+got OpenGVLab/InternVL3-2B-hf
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/home/shikhar/.cache/huggingface/hub/models--OpenGVLab--InternVL3-8B-hf/snapshots/259a3b64a14623c0ec91a045cb43f7c5af5fa6af
+got OpenGVLab/InternVL3-8B-hf
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/home/shikhar/.cache/huggingface/hub/models--llava-hf--llava-onevision-qwen2-7b-ov-hf/snapshots/0d50680527681998e456c7b78950205bedd8a068
+got llava-hf/llava-onevision-qwen2-7b-ov-hf
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/home/shikhar/.cache/huggingface/hub/models--HuggingFaceTB--SmolVLM2-2.2B-Instruct/snapshots/be92141c8d0ceb98596a923c308ac2bbb4a7c466
+got HuggingFaceTB/SmolVLM2-2.2B-Instruct
+ALLDONE

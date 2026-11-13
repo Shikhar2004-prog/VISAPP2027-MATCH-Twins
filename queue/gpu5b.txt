@@ -1,0 +1,10 @@
+python 03_probe.py qwen25vl7b gqa_dev main --bs 8
+python 03_probe.py llavaov7b gqa_dev main --bs 8
+python 03_probe.py internvl3_8b gqa_dev main --bs 8
+python 03_probe.py qwen3vl8b gqa_dev main --bs 8
+python 03_probe.py internvl3_8b gqa_eval ops --n 600 --bs 8
+python 03_probe.py qwen25vl7b gqa_dev self --bs 8
+python 03_probe.py qwen25vl7b pope_eval self --bs 8
+python 03_probe.py internvl3_8b gqa_eval self --bs 8
+python 03_probe.py qwen3vl8b gqa_dev self --bs 8
+python 03_probe.py qwen3vl8b pope_eval self --bs 8

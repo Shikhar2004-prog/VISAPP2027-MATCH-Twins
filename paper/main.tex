@@ -1,0 +1,59 @@
+\documentclass[a4paper,twoside]{article}
+
+\usepackage{epsfig}
+\usepackage{subcaption}
+\usepackage{calc}
+\usepackage{amssymb}
+\usepackage{amstext}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{multicol}
+\usepackage{pslatex}
+\usepackage{apalike}
+\usepackage[bottom]{footmisc}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{bm}
+% algorithm2e is not installed on the build server; stub the macros SCITEPRESS.sty configures
+% (on Overleaf, \usepackage{algorithm2e} can be used instead).
+\providecommand{\AlCapFnt}{}\providecommand{\SetAlCapHSkip}[1]{}\providecommand{\SetAlCapNameFnt}[1]{}
+\usepackage{SCITEPRESS}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\newtheorem{assumption}{Assumption}
+\newcommand{\gain}[1]{\textcolor{green!45!black}{#1}}
+\newcommand{\loss}[1]{\textcolor{red!65!black}{#1}}
+\input{numbers}
+
+\begin{document}
+
+\title{Right Answer, Wrong Pixels? Matched-Twin Counterfactuals for Measuring and Training Evidence Use in Vision-Language Models}
+
+\author{\authorname{Anonymous Submission}
+\affiliation{}
+\email{}
+}
+
+\keywords{Vision-Language Models, Visual Question Answering, Visual Grounding, Counterfactual Evaluation, Difference-in-Differences, Faithfulness, Selective Prediction.}
+
+\abstract{\input{abstract}}
+
+\onecolumn \maketitle \normalsize \setcounter{footnote}{0} \vfill
+
+\input{sec_intro}
+\input{sec_related}
+\input{sec_method}
+\input{sec_setup}
+\input{sec_results}
+\input{sec_conclusion}
+
+\bibliographystyle{apalike}
+{\small
+\bibliography{refs}}
+
+\end{document}

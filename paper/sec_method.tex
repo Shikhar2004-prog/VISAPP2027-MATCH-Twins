@@ -1,0 +1,76 @@
+\section{\uppercase{Matched-Twin Counterfactuals}}
+\label{sec:method}
+
+\subsection{Setting and the Masking Confound}
+\noindent A VLM $f$ maps an image $x\in\mathcal{X}$ and a question $q$ to a distribution over answers, and we write $s(x)=\log p_f(y\mid x,q)$ for the log-likelihood of a fixed answer $y$ (the gold answer for evaluation, the model's own answer $\hat y$ for test-time use). An item carries an \emph{evidence region} $R\subset\Omega$ of the pixel grid $\Omega$: the union of all objects the question refers to (GQA scene-graph boxes) or all instances of the queried category (COCO masks). A \emph{masking operator} $M_o(x,S)$ removes the pixels in $S\subset\Omega$ by an operator $o\in\{\textsc{gray},\textsc{black},\textsc{blur},\textsc{noise},\textsc{inpaint}\}$.
+
+Every masking study since occlusion sensitivity \cite{zeiler2014} reads the \emph{naive drop} $D(x)=s(x)-s(M_o(x,R))$ as the causal contribution of $R$. Recent VLM audits do the same with black boxes, segment masks and evidence erasure \cite{seeingwithout2026,defacto2025,csgr2026}. But $M_o(x,R)$ changes two things at once: it removes the content of $R$, and it inserts an out-of-distribution pattern of the shape of $R$ \cite{hase2021,road2022}. We model both explicitly.
+
+\begin{assumption}[Additive effects]\label{as:add}
+For any region $S$,
+\begin{equation}
+ s\big(M_o(x,S)\big)= s(x) - \tau(S\cap R) - \alpha_o(S) + \varepsilon_S ,
+ \label{eq:model}
+\end{equation}
+where $\tau(\cdot)\ge 0$ with $\tau(\emptyset)=0$ is the \emph{evidence effect}, $\alpha_o(S)$ is the \emph{artifact effect} of applying $o$ on $S$, and $\varepsilon_S$ is zero-mean noise.
+\end{assumption}
+
+\noindent Under (\ref{eq:model}), $\mathbb{E}[D]=\tau(R)+\alpha_o(R)$: the naive drop is biased by exactly the artifact. Because $\alpha_o$ depends on the operator, two masking studies on the same model can disagree about how much it ``uses'' the evidence --- a prediction we confirm in Section~\ref{sec:ops}.
+
+\subsection{The Twin Estimator}
+\noindent A \emph{twin} of $R$ is a translate $R'=R+\delta$ that keeps the exact shape and area of $R$, lies fully inside the image and overlaps the forbidden set $F$ (the evidence plus every same-category object, dilated by 4\,px) by at most 10\% of $|R|$. We draw $K$ distinct twins $R'_1,\dots,R'_K$ by rejection sampling.
+
+\begin{assumption}[Twin exchangeability]\label{as:exch}
+Artifacts are exchangeable under admissible translations: $\mathbb{E}[\alpha_o(R'_k)\mid R]=\mathbb{E}[\alpha_o(R)\mid R]$, and $\tau(R'_k\cap R)=0$.
+\end{assumption}
+
+\noindent The \emph{twin difference-in-differences} contrasts the two removals that differ only in \emph{where} the same mask is placed:
+\begin{equation}
+ \hat\Delta_K(x)=\frac1K\sum_{k=1}^{K}s\big(M_o(x,R'_k)\big)-s\big(M_o(x,R)\big).
+ \label{eq:did}
+\end{equation}
+It is the two-period, two-group DiD of econometrics \cite{card1994,angrist2009}, with ``treatment'' = removing the evidence and the twin as the parallel-trend control.
+
+\begin{proposition}[Identification]\label{prop:unb}
+Under Assumptions~\ref{as:add}--\ref{as:exch}, $\mathbb{E}[\hat\Delta_K]=\tau(R)$ for every operator $o$ and every $K\ge1$, whereas $\mathbb{E}[D]-\tau(R)=\mathbb{E}[\alpha_o(R)]$.
+\end{proposition}
+\begin{proof}
+Substituting (\ref{eq:model}) into (\ref{eq:did}), $s(x)$ cancels, $\tau(R'_k\cap R)=0$, and $\hat\Delta_K=\tau(R)+\alpha_o(R)-\frac1K\sum_k\alpha_o(R'_k)+\bar\varepsilon$. Taking expectations and using Assumption~\ref{as:exch} gives $\tau(R)$. The statement for $D$ follows directly from (\ref{eq:model}).
+\end{proof}
+
+\begin{corollary}[Operator invariance]\label{cor:inv}
+For two operators $o,o'$, $\mathbb{E}[\hat\Delta^{o}_K]-\mathbb{E}[\hat\Delta^{o'}_K]=0$ while $\mathbb{E}[D^{o}]-\mathbb{E}[D^{o'}]=\mathbb{E}[\alpha_o(R)-\alpha_{o'}(R)]$. The spread of an estimator across operators is therefore an \emph{observable} lower bound on its artifact bias, which we use as a falsification test.
+\end{corollary}
+
+\begin{proposition}[Variance]\label{prop:var}
+If $\varepsilon_R$ and the $\varepsilon_{R'_k}$ are independent with variances $\sigma_E^2$ and $\sigma_T^2$, and the artifact residual $\alpha_o(R)-\alpha_o(R'_k)$ has variance $\sigma_\alpha^2$, then $\mathrm{Var}(\hat\Delta_K)=\sigma_E^2+(\sigma_T^2+\sigma_\alpha^2)/K$. Most of the gain comes from the first few twins; we use $K=3$.
+\end{proposition}
+
+\subsection{Telescoping Decomposition of Accuracy}
+\noindent With $p(\cdot)=\exp s(\cdot)$, let $p_O=p(x)$, $p_B=p(M_o(x,\Omega))$ (fully blanked image: the language prior expressed in the same input format), $p_E=p(M_o(x,R))$ and $\bar p_T=\frac1K\sum_k p(M_o(x,R'_k))$. The identity
+\begin{equation}
+ p_O=\underbrace{p_B}_{\text{prior}}+\underbrace{(p_E-p_B)}_{\text{context}}+\underbrace{(\bar p_T-p_E)}_{\text{evidence}}+\underbrace{(p_O-\bar p_T)}_{\text{artifact}}
+ \label{eq:tele}
+\end{equation}
+holds exactly for every item, so averaging over a dataset splits the (soft) accuracy into four additive parts. The \emph{evidence} term is the twin DiD in probability space, and the \emph{artifact} term measures how much the model is disturbed by a mask that hides nothing relevant. A naive analysis merges the last two.
+
+\noindent\textbf{Evidence-contingent accuracy (ECA).} For a hard, per-item view we use greedy correctness $c_\cdot\in\{0,1\}$ and the twin majority $\bar c_T=\mathbb{1}[\frac1K\sum_k c_{T_k}\ge\frac12]$. Restricted to \emph{evidence-necessary} items (gold answer is not ``no'', so removing the evidence must remove support for it), every item falls into exactly one of four cells:
+\begin{equation}
+\underbrace{c_O\bar c_T(1-c_E)}_{\text{grounded}}+\underbrace{c_O\bar c_T c_E}_{\text{shortcut}}+\underbrace{c_O(1-\bar c_T)}_{\text{fragile}}+\underbrace{(1-c_O)}_{\text{wrong}}=1 .
+\end{equation}
+ECA is the mean of the first cell. The naive version $c_O(1-c_E)$ also credits \emph{fragile} items, which fail for any mask, as ``grounded''.
+
+\subsection{MATCH: Matched-Twin Counterfactual Training}
+\label{sec:match}
+\noindent The same construction gives a training signal that cannot be satisfied by detecting masks. For a training triple $(x,q,y)$ with evidence $R$, MATCH draws an operator $o\sim\mathcal{U}\{\textsc{gray},\textsc{black},\textsc{blur},\textsc{noise}\}$ and a twin $R'$, and forms $x_E=M_o(x,R)$ and $x_T=M_o(x,R')$. With $\ell(\cdot)=\log p_\theta(y\mid\cdot,q)$,
+\begin{equation}
+\begin{split}
+\mathcal{L}_{\textsc{match}}= & -\ell(x)\;-\;\lambda_T\,\ell(x_T)\\
+ & +\lambda_D\,\pi(y)\,\mathrm{softplus}\big(m-[\ell(x_T)-\ell(x_E)]\big),
+\end{split}
+\label{eq:match}
+\end{equation}
+where $\pi(y)=\mathbb{1}[y\neq\text{no}]$ restricts the counterfactual term to evidence-necessary items and $m$ is a margin in nats. The \emph{twin term} makes the answer invariant to a mask of the same shape placed elsewhere, so $\alpha_o\to0$. The \emph{DiD margin} asks that the answer be at least $e^{m}$ times less likely when the evidence itself is removed, so the empirical $\hat\Delta$ grows. The two terms see \emph{the same} mask shape and operator, so the only feature that separates $x_T$ from $x_E$ is the content under the mask. The model cannot lower the loss by learning ``a gray box means uncertain'', which is the shortcut available to counterfactual training with unmatched controls (Section~\ref{sec:training}).
+
+\subsection{Self-Grounded Twin Test (GT-free)}
+\noindent At test time no evidence annotation exists. A grounder $g$ (we use Qwen3-VL-8B, prompted to box every region needed to answer $q$ \emph{without} answering it) predicts $\hat R$, and twins $\hat R'_k$ are drawn using $\hat R$ alone. For the model's own answer $\hat y$ we compute the self-twin DiD $\hat\Delta^{\text{self}}$ and the self-artifact term $s(x)-\frac1K\sum_k s(M(x,\hat R'_k))$. Together with $s(x)$, these form a three-feature logistic selector fitted on a small development split. An answer that does not depend on the region the question is about, or that collapses under any mask, is a candidate for abstention.

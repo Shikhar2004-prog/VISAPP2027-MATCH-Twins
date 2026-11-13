@@ -1,0 +1,21 @@
+11-13 03:30 START gpu4: python 03_probe.py qwen25vl7b pope_eval main --bs 8
+11-13 03:30 START gpu5: python 03_probe.py qwen25vl3b pope_eval main
+11-13 03:32 START gpu3: python 05_ground.py pope_eval
+11-13 03:55 END(0) gpu3: python 05_ground.py pope_eval
+11-13 03:56 START gpu2: python 04_match.py qwen25vl3b match --steps 1500 --gc 1
+11-13 03:56 START gpu3: python 05_ground.py gqa_eval
+11-13 04:07 END(0) gpu5: python 03_probe.py qwen25vl3b pope_eval main
+11-13 04:07 START gpu5: python 03_probe.py qwen2vl2b pope_eval main
+11-13 04:21 END(0) gpu4: python 03_probe.py qwen25vl7b pope_eval main --bs 8
+11-13 04:21 START gpu4: python 03_probe.py llavaov7b pope_eval main --bs 8
+11-13 04:31 END(0) gpu5: python 03_probe.py qwen2vl2b pope_eval main
+11-13 04:31 START gpu5: python 03_probe.py qwen25vl3b pope_eval ops --n 800
+11-13 04:33 END(0) gpu3: python 05_ground.py gqa_eval
+11-13 04:33 START gpu3: python 05_ground.py gqa_dev
+11-13 04:42 END(0) gpu3: python 05_ground.py gqa_dev
+11-13 04:42 START gpu3: python 04_match.py qwen25vl3b sft --steps 1500 --gc 1
+11-13 05:16 END(0) gpu5: python 03_probe.py qwen25vl3b pope_eval ops --n 800
+11-13 05:16 START gpu5: python 03_probe.py smolvlm2b pope_eval main
+11-13 05:39 END(0) gpu3: python 04_match.py qwen25vl3b sft --steps 1500 --gc 1
+11-13 05:39 START gpu3: bash eval_adapter.sh qwen25vl3b sft ops
+11-13 05:47 START gpu5: python 03_probe.py qwen3vl8b pope_eval main --bs 8

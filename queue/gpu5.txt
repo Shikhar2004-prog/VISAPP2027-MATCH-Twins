@@ -1,0 +1,30 @@
+python 03_probe.py qwen25vl3b gqa_eval main
+python 03_probe.py internvl3_2b pope_eval main
+python 03_probe.py qwen3vl4b pope_eval main
+python 03_probe.py qwen25vl3b gqa_dev main
+python 03_probe.py qwen2vl2b gqa_eval main
+python 03_probe.py qwen2vl2b gqa_dev main
+python 03_probe.py internvl3_2b gqa_eval main
+python 03_probe.py internvl3_2b gqa_dev main
+python 03_probe.py smolvlm2b gqa_eval main
+python 03_probe.py smolvlm2b gqa_dev main
+python 03_probe.py qwen3vl4b gqa_eval main
+python 03_probe.py qwen3vl4b gqa_dev main
+python 03_probe.py qwen25vl3b gqa_testdev plain --bs 16
+python 03_probe.py qwen25vl3b pope_full plain --bs 16
+python 03_probe.py qwen25vl3b gqa_eval ops --n 600
+python 03_probe.py qwen25vl3b gqa_dev self
+python 03_probe.py qwen25vl3b gqa_eval self
+python 03_probe.py qwen25vl3b pope_eval self
+python 03_probe.py qwen2vl2b gqa_dev self
+python 03_probe.py qwen2vl2b gqa_eval self
+python 03_probe.py qwen2vl2b pope_eval self
+python 03_probe.py internvl3_2b gqa_dev self
+python 03_probe.py internvl3_2b gqa_eval self
+python 03_probe.py internvl3_2b pope_eval self
+python 03_probe.py smolvlm2b gqa_dev self
+python 03_probe.py smolvlm2b gqa_eval self
+python 03_probe.py smolvlm2b pope_eval self
+python 03_probe.py qwen3vl4b gqa_dev self
+python 03_probe.py qwen3vl4b gqa_eval self
+python 03_probe.py qwen3vl4b pope_eval self
