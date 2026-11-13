@@ -1,4 +1,4 @@
-# Status (2026-11-13 20:02 UTC)
+# Status (2026-11-13 21:03 UTC)
 
 **Jobs:** 69 finished (0 failed), 7 running, 13 queued.
 
@@ -17,11 +17,11 @@ Running now:
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
 | qwen25vl3b_cfunk (done) | 1500 | 0.483 | nan | nan |
-| qwen25vl3b_match_m1d25t1 (training) | 326 | 0.684 | 0.789 | 0.54 |
+| qwen25vl3b_match_m1d25t1 (training) | 601 | 0.570 | 0.546 | 0.98 |
 | qwen25vl3b_match_m2d25t1 (done) | 1500 | 0.462 | 0.459 | 1.40 |
 | qwen25vl3b_match_m2d5t5 (done) | 1500 | 0.434 | 1.231 | 3.55 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
-| qwen25vl3b_naive (training) | 1101 | 0.611 | nan | 14.14 |
+| qwen25vl3b_naive (training) | 1476 | 0.993 | nan | 12.14 |
 | qwen25vl3b_sft (done) | 1500 | 0.465 | nan | nan |
 | qwen25vl3b_sft_v0 (done) | 1500 | 1.371 | nan | nan |
 
@@ -36,8 +36,9 @@ Running now:
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b+cfunk | gqa_eval | 2418 | 0.653 | 0.377 | 0.579 | 0.213 | 0.322 | 0.194 |
 | qwen25vl3b+cfunk | pope_eval | 914 | 0.941 | 0.367 | 0.828 | 0.514 | 0.243 | 0.430 |
-| qwen25vl3b+match_m2d5t5 | gqa_eval | 2147 | 0.659 | 0.442 | 0.494 | 0.057 | 0.410 | 0.052 |
-| qwen25vl3b+sft | gqa_eval | 723 | 0.651 | 0.216 | 0.232 | 0.017 | 0.212 | 0.002 |
+| qwen25vl3b+match_m2d5t5 | gqa_eval | 2418 | 0.681 | 0.452 | 0.511 | 0.063 | 0.420 | 0.056 |
+| qwen25vl3b+match_m2d5t5 | pope_eval | 401 | 0.913 | 0.671 | 0.743 | 0.077 | 0.580 | 0.069 |
+| qwen25vl3b+sft | gqa_eval | 2403 | 0.672 | 0.214 | 0.230 | 0.020 | 0.188 | 0.003 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | gqa_eval | 2418 | 0.670 | 0.294 | 0.310 | 0.020 | 0.257 | 0.006 |
@@ -63,6 +64,7 @@ Running now:
 | llavaov7b | 0.472 | 0.006 | 0.011 |
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |
 | qwen25vl3b+cfunk | 0.037 | 0.002 | 0.012 |
+| qwen25vl3b+match_m2d5t5 | 0.814 | 0.102 | 0.015 |
 | qwen25vl7b | 0.619 | 0.008 | 0.012 |
 | qwen2vl2b | 0.574 | 0.024 | 0.017 |
 | qwen3vl4b | 0.484 | 0.012 | 0.012 |
@@ -90,16 +92,21 @@ Running now:
 | qwen25vl3b|pope_eval | blur | 1.212 | 1.226 | -0.014 |
 | qwen25vl3b|pope_eval | noise | 1.199 | 1.218 | -0.019 |
 | qwen25vl3b|pope_eval | inpaint | 1.645 | 1.651 | -0.006 |
-| qwen25vl3b+cfunk|gqa_eval | gray | 3.310 | 2.641 | 0.670 |
-| qwen25vl3b+cfunk|gqa_eval | black | 3.662 | 2.677 | 0.986 |
-| qwen25vl3b+cfunk|gqa_eval | blur | 3.043 | 2.607 | 0.436 |
-| qwen25vl3b+cfunk|gqa_eval | noise | 3.997 | 2.979 | 1.018 |
-| qwen25vl3b+cfunk|gqa_eval | inpaint | 2.202 | 1.900 | 0.302 |
-| qwen25vl7b|gqa_eval | gray | 1.599 | 1.576 | 0.024 |
-| qwen25vl7b|gqa_eval | black | 1.522 | 1.521 | 0.001 |
-| qwen25vl7b|gqa_eval | blur | 1.417 | 1.412 | 0.005 |
-| qwen25vl7b|gqa_eval | noise | 1.443 | 1.439 | 0.005 |
-| qwen25vl7b|gqa_eval | inpaint | 1.611 | 1.591 | 0.020 |
+| qwen25vl3b+cfunk|gqa_eval | gray | 3.226 | 2.514 | 0.712 |
+| qwen25vl3b+cfunk|gqa_eval | black | 3.530 | 2.581 | 0.949 |
+| qwen25vl3b+cfunk|gqa_eval | blur | 2.932 | 2.513 | 0.419 |
+| qwen25vl3b+cfunk|gqa_eval | noise | 3.860 | 2.870 | 0.989 |
+| qwen25vl3b+cfunk|gqa_eval | inpaint | 2.211 | 1.930 | 0.281 |
+| qwen25vl3b+cfunk|pope_eval | gray | 2.220 | 1.041 | 1.179 |
+| qwen25vl3b+cfunk|pope_eval | black | 2.022 | 0.648 | 1.374 |
+| qwen25vl3b+cfunk|pope_eval | blur | 1.548 | 1.175 | 0.373 |
+| qwen25vl3b+cfunk|pope_eval | noise | 2.827 | 1.334 | 1.493 |
+| qwen25vl3b+cfunk|pope_eval | inpaint | 1.231 | 1.064 | 0.168 |
+| qwen25vl7b|gqa_eval | gray | 1.522 | 1.497 | 0.025 |
+| qwen25vl7b|gqa_eval | black | 1.492 | 1.481 | 0.011 |
+| qwen25vl7b|gqa_eval | blur | 1.331 | 1.325 | 0.006 |
+| qwen25vl7b|gqa_eval | noise | 1.374 | 1.364 | 0.010 |
+| qwen25vl7b|gqa_eval | inpaint | 1.478 | 1.458 | 0.021 |
 | qwen3vl8b|pope_eval | gray | 2.462 | 2.489 | -0.027 |
 | qwen3vl8b|pope_eval | black | 1.999 | 2.047 | -0.048 |
 | qwen3vl8b|pope_eval | blur | 2.053 | 2.070 | -0.017 |

@@ -1,3 +1,34 @@
 [qwen3vl8b] gqa_eval/self: 2644 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
   32/2644  1.9 min
+  64/2644  3.9 min
+  96/2644  6.0 min
+  128/2644  7.9 min
+  160/2644  9.8 min
+  192/2644  11.7 min
+  224/2644  13.6 min
+  256/2644  15.6 min
+  288/2644  17.6 min
+  320/2644  19.5 min
+  352/2644  21.7 min
+  384/2644  23.5 min
+  416/2644  25.6 min
+  448/2644  27.5 min
+  480/2644  29.3 min
+  512/2644  31.3 min
+  544/2644  33.1 min
+  576/2644  35.2 min
+  608/2644  37.2 min
+  640/2644  39.1 min
+  672/2644  41.1 min
+  704/2644  43.2 min
+  736/2644  45.1 min
+  768/2644  47.0 min
+  800/2644  49.0 min
+  832/2644  50.9 min
+  864/2644  53.0 min
+  896/2644  55.0 min
+  928/2644  57.1 min
+  960/2644  59.3 min
+  992/2644  61.2 min
+  1024/2644  63.2 min
