@@ -125,3 +125,9 @@
 11-13 17:37 END(0) gpu5: python 03_probe.py smolvlm2b gqa_dev main
 11-13 17:37 START gpu5: python 03_probe.py smolvlm2b gqa_dev self
 11-13 17:43 START gpu6: python 03_probe.py smolvlm2b pope_eval self
+11-13 17:45 END(0) gpu3: python 03_probe.py qwen25vl3b gqa_dev main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_cfunk --tag cfunk
+11-13 17:45 START gpu3: python 03_probe.py internvl3_2b gqa_dev self
+11-13 17:51 END(0) gpu4: python 03_probe.py qwen3vl4b gqa_dev self
+11-13 17:51 START gpu4: python 03_probe.py internvl3_2b pope_eval self
+11-13 17:52 END(0) gpu5: python 03_probe.py smolvlm2b gqa_dev self
+11-13 17:52 START gpu5: python 04_match.py qwen25vl3b naive --steps 1500 --gc 1

@@ -1,0 +1,1 @@
+python 03_probe.py smolvlm2b gqa_eval self

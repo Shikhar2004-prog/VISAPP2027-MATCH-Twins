@@ -22,3 +22,8 @@
 11-13 17:33 SYNC pushed d2a31a0
 11-13 17:43 NEWGPU: GPU6 has 29 GB free -> started worker gpu6x1
 11-13 17:43 BALANCE: moved 'python 03_probe.py smolvlm2b pope_eval self' gpu5 -> gpu6x1
+11-13 17:44 SYNC pushed 049e07f
+11-13 17:46 NEWGPU: GPU7 has 28 GB free -> started worker gpu7x1
+11-13 17:46 BALANCE: moved 'python 03_probe.py smolvlm2b gqa_eval self' gpu5 -> gpu6x1
+11-13 17:50 NEWGPU: GPU7 has 28 GB free -> started worker gpu7x2
+11-13 17:54 NEWGPU: GPU7 has 28 GB free -> started worker gpu7x3

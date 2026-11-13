@@ -1,2 +1,1 @@
-python 03_probe.py internvl3_2b gqa_dev self
 python 03_probe.py internvl3_2b gqa_eval self
