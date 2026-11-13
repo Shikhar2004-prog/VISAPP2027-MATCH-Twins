@@ -1,2 +1,6 @@
 [internvl3_8b] pope_eval/main: 2189 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  32/2189  6.4 min
+  64/2189  11.3 min
+  96/2189  17.2 min
+  128/2189  24.1 min
