@@ -79,3 +79,11 @@ Figure~\ref{fig:shortcut} shows the shortcut on a single item, and Table~\ref{ta
 \input{tables/train}
 
 MATCH is designed to remove this shortcut: because its counterfactual and control share mask shape and operator, a mask detector cannot lower the DiD margin. Its first configuration ($\lambda_D{=}0.25$) indeed shows no artifact ($-$.000) and halves the fragile share on the development split, but its evidence term is too weak to raise ECA. Stronger configurations, the matched SFT and Mask-Aug controls, standard GQA test-dev and POPE accuracy, and the selective-prediction study are still running. For reference, the base model reaches 60.4\% on GQA test-dev and 86.6\% on the full POPE benchmark.
+
+\subsection{GT-Free Grounding Audit}
+\label{sec:audit}
+\noindent At deployment no evidence annotation exists. Table~\ref{tab:audit} asks whether the self-grounded test, which uses only Qwen3-VL-8B's predicted boxes, can tell \emph{which correct answers are grounded}. The target label is the annotated twin test of Section~\ref{sec:method}. Model confidence is nearly blind to grounding (AUROC .58): a confident answer is not a grounded one. The self-grounded test reaches .82--.83 for both models. For these artifact-free models the naive and twin variants are equivalent, as Section~\ref{sec:artifact} predicts; the twin is needed where artifacts exist (CF-Unknown, SmolVLM2; runs in progress).
+
+The same features do \emph{not} improve error-based abstention: risk--coverage (AURC) is unchanged relative to confidence alone, and even the annotated-evidence oracle does not help. This negative result is consistent with the rest of the paper. Many correct answers are ungrounded and many grounded answers are wrong, so evidence use and correctness are distinct axes, and an evidence signal should be used to audit \emph{why} a model answers, not to predict \emph{whether} it is right.
+
+\input{tables/audit}

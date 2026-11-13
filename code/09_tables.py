@@ -119,6 +119,33 @@ def train_table():
     open(f"{T}/train.tex", "w").write(s)
 
 
+def audit_table():
+    A, S = J("ground_audit"), J("selective")
+    ms = [m for m in NAMES if m in A]
+    if not ms:
+        open(f"{T}/audit.tex", "w").write(""); return
+    feats = ["MSP", "Blind agreement", "Naive self-drop", "Self-twin DiD (ours)"]
+    rows = []
+    for f_ in feats:
+        cells = []
+        for m in ms:
+            v = A[m][f_]
+            cells.append(f"{v[0]:.3f}")
+        rows.append(f"{f_} & " + " & ".join(cells) + " \\\\")
+    sel = []
+    for m in ms:
+        if m in S:
+            sel.append(f"{NAMES[m]}: MSP {S[m]['MSP']['aurc']:.3f} vs.\\ +Twin {S[m]['+Twin']['aurc']:.3f}")
+    s = ("\\begin{table}[t]\n\\centering\\small\\setlength{\\tabcolsep}{4pt}\n"
+         "\\caption{GT-free grounding audit on GQA-Evidence: AUROC for detecting which \\emph{correct} answers are grounded "
+         "(label from the annotated twin test; selector fit on the development split). For error-based abstention the same features "
+         "do not help (AURC, lower is better; " + "; ".join(sel) + ").}\n\\label{tab:audit}\n"
+         "\\begin{tabular}{l" + "c" * len(ms) + "}\n\\toprule\n"
+         "Signal & " + " & ".join(NAMES[m] for m in ms) + " \\\\\n\\midrule\n"
+         + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
+    open(f"{T}/audit.tex", "w").write(s)
+
+
 if __name__ == "__main__":
-    pope_table(); ops_table(); main_table(); train_table()
+    pope_table(); ops_table(); main_table(); train_table(); audit_table()
     print("tables ->", os.listdir(T))

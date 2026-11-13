@@ -5,7 +5,7 @@
 set -e
 cd /storage/shikhar/visapp_pos
 MSG=${1:-"Sync research folder"}
-(cd code && python 06_analyze.py > /dev/null 2>&1 || true; python 11_twin_robust.py > /dev/null 2>&1 || true; python 08_figs.py > /dev/null 2>&1 || true)
+(cd code && python 06_analyze.py > /dev/null 2>&1 || true; python 11_twin_robust.py > /dev/null 2>&1 || true; python 07_selective.py > /dev/null 2>&1 || true; python 14_ground_audit.py > /dev/null 2>&1 || true; python 08_figs.py > /dev/null 2>&1 || true)
 bash paper/build.sh > logs/build.log 2>&1 || true
 python code/status.py > STATUS.md
 git add -A

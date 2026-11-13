@@ -1,4 +1,4 @@
-"""GT-free selective prediction with the self-grounded twin test.
+r"""GT-free selective prediction with the self-grounded twin test.
 
 Selectors (logistic regression fit on gqa_dev, evaluated on gqa_eval and transferred to pope_eval):
   MSP       : log p(y_O|x)
