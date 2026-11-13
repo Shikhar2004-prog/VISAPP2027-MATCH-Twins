@@ -103,3 +103,5 @@
 11-13 16:19 START gpu5: python 03_probe.py qwen25vl3b gqa_dev self
 11-13 16:19 END(0) gpu3: python 03_probe.py qwen3vl4b gqa_eval main
 11-13 16:19 START gpu3: python 03_probe.py qwen3vl4b gqa_dev main
+11-13 16:39 END(0) gpu5: python 03_probe.py qwen25vl3b gqa_eval self
+11-13 16:39 START gpu5: python 03_probe.py smolvlm256m gqa_eval main

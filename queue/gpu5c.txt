@@ -1,1 +1,1 @@
-python 03_probe.py smolvlm256m gqa_eval main
+bash sweep_dev.sh m1d25t1 1.0 0.25 1.0
