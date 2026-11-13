@@ -2,72 +2,99 @@
 \centering
 \resizebox{\textwidth}{!}{%
 \begin{tikzpicture}[
-  font=\sffamily\small, >=Latex,
-  box/.style={draw, rounded corners=3pt, minimum height=0.9cm, align=center, inner sep=4pt},
-  img/.style={draw, minimum width=1.55cm, minimum height=1.15cm, inner sep=0pt},
-  lbl/.style={font=\sffamily\scriptsize, align=center},
-  loss/.style={box, fill=red!8, draw=red!60!black},
-  vlm/.style={box, fill=blue!7, draw=blue!60!black, minimum height=3.6cm, minimum width=2.3cm},
-  op/.style={box, fill=gray!12},
+  font=\sffamily\small, >={Latex[length=2.2mm,width=1.6mm]},
+  line width=0.6pt,
+  box/.style={draw=#1!65!black, fill=#1!7, rounded corners=3pt, align=center, inner sep=3.5pt,
+              minimum height=0.95cm, minimum width=2.75cm},
+  box/.default=gray,
+  small/.style={font=\sffamily\scriptsize},
+  thumb/.style={inner sep=0pt, draw=black!25, line width=0.5pt},
+  lnode/.style={draw=black!55, fill=white, rounded corners=2pt, minimum width=1.25cm, minimum height=0.62cm, inner sep=2pt},
+  arr/.style={->, draw=black!70},
+  sec/.style={font=\sffamily\bfseries\small, anchor=west},
 ]
-% ---------- training row --------------------------------------------------
-\node[lbl] at (-0.4,2.25) {\textbf{(a) Training: MATCH}};
-\node[img, fill=green!5] (x) at (0.6,1.2) {};
-\node[lbl] at (0.6,1.2) {image $x$\\question $q$};
-\fill[orange!55] (0.25,0.75) rectangle (0.65,1.0);
-\node[lbl, below=1pt of x] {evidence $R$};
+\def\rA{4.4} \def\rB{2.2} \def\rC{0}
+% ======================================================== (a) training
+\node[sec] at (-1.35,5.75) {(a) Training: MATCH};
 
-\node[op] (twin) at (2.75,1.2) {twin sampler\\[-1pt]{\scriptsize $R'=R+\delta$, same shape}\\[-1pt]{\scriptsize $|R'\cap F|\le 0.1|R|$}};
-\node[op] (mop) at (2.75,-0.25) {shared operator\\[-1pt]{\scriptsize $o\sim\{$gray, black, blur, noise$\}$}};
+% input
+\node[thumb] (in) at (0,\rB) {\includegraphics[width=2.3cm]{figs/arch_O.png}};
+\node[small, align=center, below=2pt of in] {image $x$, question $q$\\[-1pt]evidence $R$ (boxes / masks)};
+% routing bus
+\coordinate (bus) at (1.75,\rB);
+\draw[draw=black!70] (in.east) -- (bus);
+\draw[draw=black!70] (1.75,\rA) -- (1.75,\rC);
+\fill[black!70] (bus) circle (1.4pt);
 
-% three views
-\node[img, fill=green!5] (v0) at (5.3,1.95) {}; \node[lbl] at (5.3,1.95) {$x$};
-\node[img, fill=green!5] (vT) at (5.3,0.55) {}; \node[lbl] at (5.45,0.7) {$x_T$};
-\fill[gray!60] (5.05,0.05) rectangle (5.45,0.3);
-\node[img, fill=green!5] (vE) at (5.3,-0.85) {}; \node[lbl] at (5.45,-0.65) {$x_E$};
-\fill[gray!60] (4.65,-1.3) rectangle (5.05,-1.05);
-\node[lbl, left=1pt of v0] {orig.};
-\node[lbl, left=1pt of vT] {twin\\masked};
-\node[lbl, left=1pt of vE] {evidence\\masked};
+% row A: original
+\node[thumb] (vO) at (7.4,\rA) {\includegraphics[width=1.9cm]{figs/arch_O.png}};
+\node[small, above=1pt of vO] {$x$ (original)};
+\draw[arr] (1.75,\rA) -- (vO.west);
 
-\draw[->] (x.east) -- (twin.west);
-\draw[->] (twin.east) -- ++(0.3,0) |- (vT.west);
-\draw[->] (x.south) |- (mop.west);
-\draw[->] (mop.east) -- ++(0.3,0) |- (vE.west);
-\draw[->] (mop.east) -- ++(0.3,0) |- ($(vT.west)+(0,-0.15)$);
-\draw[->] (x.north) |- (v0.west);
+% row B: twin
+\node[box=blue] (tw) at (3.85,\rB) {\textbf{twin sampler}\\[-1pt]{\scriptsize $R'=R+\delta$, same shape,}\\[-2pt]{\scriptsize off relevant objects}};
+\node[thumb] (vT) at (7.4,\rB) {\includegraphics[width=1.9cm]{figs/arch_T.png}};
+\node[small, above=1pt of vT] {$x_T=M_o(x,R')$};
+\draw[arr] (1.75,\rB) -- (tw.west);
+\draw[arr] (tw.east) -- node[small, above=1pt] {$M_o$} (vT.west);
 
-\node[vlm] (f) at (7.9,0.55) {VLM $f_\theta$\\[2pt]{\scriptsize frozen vision}\\{\scriptsize encoder +}\\{\scriptsize LoRA on LLM}\\[2pt]{\scriptsize (one fused}\\{\scriptsize forward)}};
-\draw[->] (v0.east) -- (f.west |- v0.east);
-\draw[->] (vT.east) -- (f.west |- vT.east);
-\draw[->] (vE.east) -- (f.west |- vE.east);
+% row C: evidence
+\node[box=orange] (ev) at (3.85,\rC) {\textbf{evidence mask}\\[-1pt]{\scriptsize the region $R$ itself}};
+\node[thumb] (vE) at (7.4,\rC) {\includegraphics[width=1.9cm]{figs/arch_E.png}};
+\node[small, above=1pt of vE] {$x_E=M_o(x,R)$};
+\draw[arr] (1.75,\rC) -- (ev.west);
+\draw[arr] (ev.east) -- node[small, above=1pt] {$M_o$} (vE.west);
+\node[small, align=center, text=black!70, below=3pt of vE] {\emph{one} operator $o\sim\{$gray, black, blur, noise$\}$\\[-1pt]shared by $x_T$ and $x_E$};
 
-\node[box] (l0) at (10.6,1.95) {$\ell(x)$};
-\node[box] (lT) at (10.6,0.55) {$\ell(x_T)$};
-\node[box] (lE) at (10.6,-0.85) {$\ell(x_E)$};
-\draw[->] (f.east |- l0) -- (l0);
-\draw[->] (f.east |- lT) -- (lT);
-\draw[->] (f.east |- lE) -- (lE);
+% VLM
+\node[draw=violet!70!black, fill=violet!6, rounded corners=4pt, minimum width=2.3cm, minimum height=5.9cm,
+      align=center] (f) at (10.55,\rB) {\textbf{VLM} $f_\theta$\\[6pt]{\scriptsize frozen vision}\\[-1pt]{\scriptsize encoder}\\[4pt]{\scriptsize LoRA on}\\[-1pt]{\scriptsize language model}\\[6pt]{\scriptsize one fused}\\[-1pt]{\scriptsize forward pass}};
+\draw[arr] (vO.east) -- (f.west |- vO.east);
+\draw[arr] (vT.east) -- (f.west |- vT.east);
+\draw[arr] (vE.east) -- (f.west |- vE.east);
 
-\node[loss] (c0) at (13.3,1.95) {answer CE\\[-1pt]{\scriptsize $-\ell(x)$}};
-\node[loss] (cT) at (13.3,0.55) {twin invariance\\[-1pt]{\scriptsize $-\lambda_T\,\ell(x_T)$ \;($\alpha_o\!\to\!0$)}};
-\node[loss] (cD) at (13.3,-0.85) {DiD margin\\[-1pt]{\scriptsize $\lambda_D\,\mathrm{softplus}(m-[\ell(x_T)-\ell(x_E)])$}};
-\draw[->] (l0) -- (c0);
-\draw[->] (lT) -- (cT);
-\draw[->] (lT.east) ++(0,-0.1) -- ++(0.35,0) |- ($(cD.west)+(0,0.15)$);
-\draw[->] (lE) -- (cD);
+% log-likelihoods
+\node[lnode] (lO) at (13.25,\rA) {$\ell(x)$};
+\node[lnode] (lT) at (13.25,\rB) {$\ell(x_T)$};
+\node[lnode] (lE) at (13.25,\rC) {$\ell(x_E)$};
+\draw[arr] (f.east |- lO) -- (lO.west);
+\draw[arr] (f.east |- lT) -- (lT.west);
+\draw[arr] (f.east |- lE) -- (lE.west);
+\node[small, text=black!60, above=1pt of lO] {$\ell(\cdot)=\log p_\theta(y\mid\cdot,q)$};
 
-% ---------- inference row -------------------------------------------------
-\node[lbl] at (-0.4,-2.15) {\textbf{(b) Test time: self-grounded twin test}};
-\node[img, fill=green!5] (xi) at (0.6,-3.2) {}; \node[lbl] at (0.6,-3.2) {$x$, $q$};
-\node[box, fill=yellow!10] (g) at (2.75,-3.2) {grounder $g$\\[-1pt]{\scriptsize box regions needed}\\[-1pt]{\scriptsize (no answer)}};
-\node[op] (tw2) at (5.3,-3.2) {$\hat R$, twins $\hat R'_{1..K}$\\[-1pt]{\scriptsize from $\hat R$ only}};
-\node[box, fill=blue!7, draw=blue!60!black] (f2) at (7.9,-3.2) {$f$: $\hat y$ and\\[-1pt]{\scriptsize $s(x),\,s(x\!\setminus\!\hat R'_k),\,s(x\!\setminus\!\hat R)$}};
-\node[box] (feat) at (10.6,-3.2) {$\hat\Delta^{\text{self}}$,\\[-1pt]{\scriptsize self-artifact, $s(x)$}};
-\node[loss, fill=green!8, draw=green!50!black] (sel) at (13.3,-3.2) {logistic selector\\[-1pt]{\scriptsize answer / abstain}};
-\draw[->] (xi) -- (g); \draw[->] (g) -- (tw2); \draw[->] (tw2) -- (f2); \draw[->] (f2) -- (feat); \draw[->] (feat) -- (sel);
-\draw[dashed, gray] (-1.2,-1.75) -- (14.9,-1.75);
+% DiD node + losses
+\node[draw=black!60, circle, fill=white, inner sep=1pt, minimum size=0.55cm] (dd) at (14.75,0.75) {$-$};
+\node[box=red, minimum width=3.45cm] (cO) at (17.6,\rA) {\textbf{answer loss}\\[-1pt]{\scriptsize $-\ell(x)$}};
+\node[box=blue, minimum width=3.45cm] (cT) at (17.6,\rB) {\textbf{twin invariance}\\[-1pt]{\scriptsize $-\lambda_T\,\ell(x_T)$ \;(artifact$\,\to0$)}};
+\node[box=orange, minimum width=3.45cm] (cD) at (17.6,0.75) {\textbf{DiD margin}\\[-1pt]{\scriptsize $\lambda_D\,\mathrm{softplus}(m-\hat\Delta)$}};
+\coordinate (jT) at (14.75,\rB);
+\draw[arr] (lO.east) -- (cO.west);
+\draw[arr] (lT.east) -- (cT.west);
+\fill[black!70] (jT) circle (1.4pt);
+\draw[arr] (jT) -- (dd.north);
+\draw[arr] (lE.east) -| (dd.south);
+\draw[arr] (dd.east) -- node[small, above=0pt] {$\hat\Delta$} (cD.west);
+\node[small, text=black!60, anchor=north] at (17.6,0.12) {$\hat\Delta=\ell(x_T)-\ell(x_E)$};
+
+% separator
+\draw[dashed, black!30] (-1.4,-1.75) -- (19.5,-1.75);
+
+% ======================================================== (b) inference
+\node[sec] at (-1.35,-2.25) {(b) Test time: self-grounded twin test (no annotation)};
+\def\rD{-3.55}
+\node[thumb] (xi) at (0,\rD) {\includegraphics[width=1.9cm]{figs/arch_O.png}};
+\node[small, below=2pt of xi] {$x$, $q$};
+\node[box=yellow] (g) at (3.85,\rD) {\textbf{grounder} $g$\\[-1pt]{\scriptsize boxes what $q$ needs}\\[-2pt]{\scriptsize (gives no answer)}};
+\node[box=blue] (st) at (7.4,\rD) {\textbf{predicted} $\hat R$\\[-1pt]{\scriptsize and twins $\hat R'_{1..K}$}};
+\node[box=violet] (f2) at (10.55,\rD) {\textbf{same VLM} $f$\\[-1pt]{\scriptsize scores its answer $\hat y$}\\[-2pt]{\scriptsize in every view}};
+\node[box=gray] (ft) at (14.0,\rD) {\textbf{self-twin features}\\[-1pt]{\scriptsize $\hat\Delta^{\mathrm{self}}$, artifact, $s(x)$}};
+\node[box=green, minimum width=3.45cm] (sel) at (17.6,\rD) {\textbf{selector}\\[-1pt]{\scriptsize answer or abstain}};
+\draw[arr] (xi.east) -- (g.west);
+\draw[arr] (g.east) -- (st.west);
+\draw[arr] (st.east) -- (f2.west);
+\draw[arr] (f2.east) -- (ft.west);
+\draw[arr] (ft.east) -- (sel.west);
 \end{tikzpicture}}
-\caption{\textbf{Overview.} (a) MATCH builds a twin $R'$ with the exact shape of the evidence $R$ and applies the \emph{same} operator to both, so $x_T$ and $x_E$ differ only in what lies under the mask. A twin-invariance term removes the artifact effect $\alpha_o$, and a DiD margin makes the answer depend on the evidence content. (b) At test time a grounder proposes $\hat R$, and the self-twin DiD of the model's own answer drives abstention without any annotation.}
+\caption{\textbf{Method overview.} (a) MATCH builds a twin $R'$ with the exact shape of the evidence $R$ and applies \emph{one} masking operator to both, so $x_T$ and $x_E$ differ only in \emph{what} lies under the mask. The twin-invariance loss drives the artifact effect to zero, and the DiD margin requires the answer to depend on the evidence content. (b) At test time a grounder proposes $\hat R$, and the self-twin DiD of the model's own answer drives abstention without any evidence annotation.}
 \label{fig:arch}
 \end{figure*}

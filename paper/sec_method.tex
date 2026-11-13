@@ -1,6 +1,7 @@
 \section{\uppercase{Matched-Twin Counterfactuals}}
 \label{sec:method}
 
+\input{fig_arch}
 \subsection{Setting and the Masking Confound}
 \noindent A VLM $f$ maps an image $x\in\mathcal{X}$ and a question $q$ to a distribution over answers, and we write $s(x)=\log p_f(y\mid x,q)$ for the log-likelihood of a fixed answer $y$ (the gold answer for evaluation, the model's own answer $\hat y$ for test-time use). An item carries an \emph{evidence region} $R\subset\Omega$ of the pixel grid $\Omega$: the union of all objects the question refers to (GQA scene-graph boxes) or all instances of the queried category (COCO masks). A \emph{masking operator} $M_o(x,S)$ removes the pixels in $S\subset\Omega$ by an operator $o\in\{\textsc{gray},\textsc{black},\textsc{blur},\textsc{noise},\textsc{inpaint}\}$.
 

@@ -5,7 +5,14 @@
 
 The natural test is counterfactual. Remove the evidence and see whether the answer survives. Recent audits do this with black boxes, segment masks, generative erasure and inpainting \cite{seeingwithout2026,defacto2025,csgr2026}. Removing pixels, however, also \emph{adds} something: a gray rectangle, a blur, a patch of noise, an inpainted smear. If the answer changes, was it the missing evidence or the new mask? Attribution research calls this the out-of-distribution problem \cite{hase2021,road2022,roar2019}. For VLMs it has not been measured.
 
-We propose a simple control. A \emph{twin} of the evidence mask has the same shape and the same operator, but is placed on pixels the question does not depend on. Comparing evidence-masked and twin-masked images is a difference-in-differences \cite{card1994}, so the mask's own effect cancels. Figure~\ref{fig:arch} summarises how the construction is used to measure, to train and to abstain.
+We propose a simple control. A \emph{twin} of the evidence mask has the same shape and the same operator, but is placed on pixels the question does not depend on. Comparing evidence-masked and twin-masked images is a difference-in-differences \cite{card1994}, so the mask's own effect cancels. Figure~\ref{fig:teaser} shows why this matters: for two models the naive drop says both rely on the frisbee, but for the smaller model 40\% of that drop is caused by the mask itself. Figure~\ref{fig:arch} summarises how the same construction is used to measure, to train and to abstain.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/teaser.pdf}
+\caption{\textbf{Motivation.} Removing the frisbee (b) makes both models answer ``no'', so a standard masking test credits both with using the evidence. Masking an identical region on the grass (c), the \emph{twin}, leaves Qwen2.5-VL-3B unchanged but already flips SmolVLM2-2B. The twin difference-in-differences (d) separates the evidence effect (blue) from the mask artifact (orange). Real model outputs, POPE item with COCO instance mask; (d) averages $K{=}3$ twins.}
+\label{fig:teaser}
+\end{figure*}
 
 \noindent\textbf{Contributions.}
 \begin{itemize}
@@ -15,4 +22,3 @@ We propose a simple control. A \emph{twin} of the evidence mask has the same sha
 \item \textbf{Evidence.} A study of nine open VLMs (2B--8B, five families) on GQA and POPE with five operators. Artifacts are small for most models but not for all. Operators disagree because they erase differently, not only because they add artifacts. Blank-image priors are not a well-defined baseline.
 \end{itemize}
 
-\input{fig_arch}
