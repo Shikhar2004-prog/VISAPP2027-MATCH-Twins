@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  13 NOV 2026 14:03
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  13 NOV 2026 14:08
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -715,11 +715,11 @@ Underfull \hbox (badness 10000) in paragraph at lines 46--46
  []
 
 (./abstract.tex) (./sec_intro.tex
-<figs/teaser.pdf, id=4, 509.50351pt x 148.8762pt>
+<figs/teaser.pdf, id=4, 509.50351pt x 174.8934pt>
 File: figs/teaser.pdf Graphic file (type pdf)
 <use figs/teaser.pdf>
 Package pdftex.def Info: figs/teaser.pdf  used on input line 12.
-(pdftex.def)             Requested size: 449.59116pt x 131.37038pt.
+(pdftex.def)             Requested size: 449.59116pt x 154.32831pt.
 LaTeX Font Info:    Trying to load font information for OT1+ptmcm on input line
  13.
 
@@ -799,50 +799,60 @@ Underfull \hbox (badness 1210) in paragraph at lines 12--1
 
 (./fig_arch.tex
 LaTeX Font Info:    Font shape `OT1/phv/m/n' will be
-(Font)              scaled to size 8.99994pt on input line 97.
+(Font)              scaled to size 8.99994pt on input line 117.
 LaTeX Font Info:    Font shape `OT1/phv/b/n' will be
-(Font)              scaled to size 8.99994pt on input line 97.
+(Font)              scaled to size 8.99994pt on input line 117.
 LaTeX Font Info:    Font shape `OT1/phv/b/n' will be
-(Font)              scaled to size 8.09995pt on input line 97.
+(Font)              scaled to size 8.09995pt on input line 117.
 LaTeX Font Info:    Font shape `OT1/phv/m/n' will be
-(Font)              scaled to size 8.09995pt on input line 97.
-<figs/arch_O.png, id=60, 301.125pt x 200.75pt>
+(Font)              scaled to size 6.29996pt on input line 117.
+LaTeX Font Info:    Font shape `OT1/phv/m/sc' will be
+(Font)              scaled to size 6.29996pt on input line 117.
+LaTeX Font Info:    Font shape `OT1/phv/m/n' will be
+(Font)              scaled to size 4.49997pt on input line 117.
+LaTeX Font Info:    Font shape `OT1/phv/m/n' will be
+(Font)              scaled to size 8.09995pt on input line 117.
+<figs/arch_O.png, id=74, 301.125pt x 200.75pt>
 File: figs/arch_O.png Graphic file (type png)
 <use figs/arch_O.png>
-Package pdftex.def Info: figs/arch_O.png  used on input line 97.
-(pdftex.def)             Requested size: 65.44142pt x 43.626pt.
-LaTeX Font Info:    Font shape `OT1/phv/m/n' will be
-(Font)              scaled to size 6.29996pt on input line 97.
+Package pdftex.def Info: figs/arch_O.png  used on input line 117.
+(pdftex.def)             Requested size: 68.28644pt x 45.52519pt.
+LaTeX Font Info:    Font shape `OT1/phv/b/n' will be
+(Font)              scaled to size 6.29996pt on input line 117.
 File: figs/arch_O.png Graphic file (type png)
 <use figs/arch_O.png>
-Package pdftex.def Info: figs/arch_O.png  used on input line 97.
-(pdftex.def)             Requested size: 54.06006pt x 36.03847pt.
-<figs/arch_T.png, id=61, 301.125pt x 200.75pt>
+Package pdftex.def Info: figs/arch_O.png  used on input line 117.
+(pdftex.def)             Requested size: 56.9055pt x 37.93459pt.
+<figs/arch_T.png, id=75, 301.125pt x 200.75pt>
 File: figs/arch_T.png Graphic file (type png)
 <use figs/arch_T.png>
-Package pdftex.def Info: figs/arch_T.png  used on input line 97.
-(pdftex.def)             Requested size: 54.06006pt x 36.03847pt.
-<figs/arch_E.png, id=62, 301.125pt x 200.75pt>
+Package pdftex.def Info: figs/arch_T.png  used on input line 117.
+(pdftex.def)             Requested size: 56.9055pt x 37.93459pt.
+<figs/arch_E.png, id=76, 301.125pt x 200.75pt>
 File: figs/arch_E.png Graphic file (type png)
 <use figs/arch_E.png>
-Package pdftex.def Info: figs/arch_E.png  used on input line 97.
-(pdftex.def)             Requested size: 54.06006pt x 36.03847pt.
-LaTeX Font Info:    Font shape `OT1/phv/m/it' in size <7> not available
-(Font)              Font shape `OT1/phv/m/sl' tried instead on input line 97.
-LaTeX Font Info:    Font shape `OT1/phv/m/sl' will be
-(Font)              scaled to size 6.29996pt on input line 97.
+Package pdftex.def Info: figs/arch_E.png  used on input line 117.
+(pdftex.def)             Requested size: 56.9055pt x 37.93459pt.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 117.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7.4> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 117.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 117.
+LaTeX Font Info:    Font shape `OT1/phv/m/n' will be
+(Font)              scaled to size 5.39996pt on input line 117.
+LaTeX Font Info:    Font shape `OT1/phv/b/n' will be
+(Font)              scaled to size 5.39996pt on input line 117.
 File: figs/arch_O.png Graphic file (type png)
 <use figs/arch_O.png>
-Package pdftex.def Info: figs/arch_O.png  used on input line 97.
-(pdftex.def)             Requested size: 54.06006pt x 36.03847pt.
+Package pdftex.def Info: figs/arch_O.png  used on input line 117.
+(pdftex.def)             Requested size: 56.9055pt x 37.93459pt.
+<figs/arch_P.png, id=77, 301.125pt x 200.75pt>
+File: figs/arch_P.png Graphic file (type png)
+<use figs/arch_P.png>
+Package pdftex.def Info: figs/arch_P.png  used on input line 117.
+(pdftex.def)             Requested size: 56.9055pt x 37.93459pt.
 )
-LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 6.
-LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7.4> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 6.
-LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
-(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 6.
-
 Underfull \hbox (badness 3333) in paragraph at lines 25--26
 []\OT1/ptm/b/n/10 Assumption 2 \OT1/ptm/m/n/10 (Twin ex-change-abil-ity)\OT1/pt
 m/b/n/10 . []\OT1/ptm/m/it/10 Ar-ti-facts
@@ -860,7 +870,7 @@ n/10 . []\OT1/ptm/m/it/10 Un-der As-sump-
  []
 
 [3] [4 <./figs/arch_O.png (PNG copy)> <./figs/arch_T.png (PNG copy)> <./figs/ar
-ch_E.png (PNG copy)>]) (./sec_setup.tex
+ch_E.png (PNG copy)> <./figs/arch_P.png (PNG copy)>]) (./sec_setup.tex
 Underfull \hbox (badness 1565) in paragraph at lines 82--1
 \OT1/ptm/m/n/10 At test time no ev-i-dence an-no-ta-tion ex-ists. A
  []
@@ -871,12 +881,12 @@ Overfull \hbox (6.0pt too wide) in paragraph at lines 4--5
  []
 
 (./tables/main.tex)
-<figs/bytype.pdf, id=81, 500.42279pt x 148.30162pt>
+<figs/bytype.pdf, id=95, 500.42279pt x 148.30162pt>
 File: figs/bytype.pdf Graphic file (type pdf)
 <use figs/bytype.pdf>
 Package pdftex.def Info: figs/bytype.pdf  used on input line 16.
 (pdftex.def)             Requested size: 213.41443pt x 63.24571pt.
-<figs/decomp.pdf, id=82, 496.42526pt x 191.20923pt>
+<figs/decomp.pdf, id=96, 496.42526pt x 191.20923pt>
 File: figs/decomp.pdf Graphic file (type pdf)
 <use figs/decomp.pdf>
 Package pdftex.def Info: figs/decomp.pdf  used on input line 25.
@@ -892,23 +902,28 @@ Overfull \hbox (37.33795pt too wide) in paragraph at lines 5--18
  []
 
 )
-<figs/ops.pdf, id=103, 502.0058pt x 159.03918pt>
+<figs/ops.pdf, id=117, 502.0058pt x 159.03918pt>
 File: figs/ops.pdf Graphic file (type pdf)
 <use figs/ops.pdf>
 Package pdftex.def Info: figs/ops.pdf  used on input line 50.
 (pdftex.def)             Requested size: 213.41443pt x 67.61137pt.
  [7 <./figs/decomp.pdf>]
-<figs/shortcut.pdf, id=131, 249.3315pt x 124.3044pt>
+<figs/qual.pdf, id=145, 509.50351pt x 234.1548pt>
+File: figs/qual.pdf Graphic file (type pdf)
+<use figs/qual.pdf>
+Package pdftex.def Info: figs/qual.pdf  used on input line 61.
+(pdftex.def)             Requested size: 449.59116pt x 206.62137pt.
+<figs/shortcut.pdf, id=146, 249.3315pt x 124.3044pt>
 File: figs/shortcut.pdf Graphic file (type pdf)
 <use figs/shortcut.pdf>
-Package pdftex.def Info: figs/shortcut.pdf  used on input line 63.
+Package pdftex.def Info: figs/shortcut.pdf  used on input line 74.
 (pdftex.def)             Requested size: 213.41443pt x 106.39894pt.
  (./tables/train.tex)) (./sec_conclusion.tex
-Underfull \hbox (badness 1102) in paragraph at lines 70--1
+Underfull \hbox (badness 1102) in paragraph at lines 81--1
 []\OT1/ptm/m/n/10 MATCH is de-signed to re-move this short-cut:
  []
 
-) (./main.bbl [8 <./figs/ops.pdf> <./figs/shortcut.pdf>]
+) (./main.bbl [8 <./figs/ops.pdf>]
 Underfull \hbox (badness 1052) in paragraph at lines 57--61
 []\OT1/ptm/m/n/9 Dai, Y., Huang, B., Zhang, H., and Xie, H. (2026).
  []
@@ -919,7 +934,7 @@ Underfull \hbox (badness 2073) in paragraph at lines 57--61
 t
  []
 
-[9]
+[9 <./figs/qual.pdf> <./figs/shortcut.pdf>]
 Underfull \hbox (badness 2846) in paragraph at lines 200--203
 []\OT1/ptm/m/n/9 Marafioti, A., Zo-har, O., Farr[]e, M., et al. (2025).
  []
@@ -944,7 +959,7 @@ Underfull \hbox (badness 3884) in paragraph at lines 256--260
 \OT1/ptm/m/n/9 phrasing-controlled bench-mark.  \OT1/ptm/m/it/9 arXiv preprint
  []
 
-
+[10]
 Underfull \hbox (badness 1354) in paragraph at lines 302--306
 []\OT1/ptm/m/n/9 Wang, P., Bai, S., Tan, S., et al. (2024).  Qwen2-
  []
@@ -961,36 +976,37 @@ Underfull \hbox (badness 1062) in paragraph at lines 315--320
 int
  []
 
-) [10] (./main.aux)
+) [11
+
+] (./main.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 16563 strings out of 476182
- 327705 string characters out of 5795596
- 1960975 words of memory out of 5000000
- 38188 multiletter control sequences out of 15000+600000
- 628238 words of font info for 160 fonts, out of 8000000 for 9000
+ 16624 strings out of 476182
+ 328702 string characters out of 5795596
+ 1964975 words of memory out of 5000000
+ 38241 multiletter control sequences out of 15000+600000
+ 636634 words of font info for 173 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 84i,19n,87p,1368b,945s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,19n,87p,1368b,1464s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texli
 ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/tex
 mf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texm
 f-dist/fonts/type1/urw/helvetic/uhvb8a.pfb></usr/share/texlive/texmf-dist/fonts
-/type1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/h
-elvetic/uhvro8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/symbol/usyr.
-pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share
-/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-
-dist/fonts/type1/urw/times/utmri8a.pfb></usr/share/texlive/texmf-dist/fonts/typ
-e1/urw/zapfchan/uzcmi8a.pfb>
-Output written on main.pdf (10 pages, 1039466 bytes).
+/type1/urw/helvetic/uhvr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/s
+ymbol/usyr.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb>
+</usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/tex
+live/texmf-dist/fonts/type1/urw/times/utmri8a.pfb></usr/share/texlive/texmf-dis
+t/fonts/type1/urw/zapfchan/uzcmi8a.pfb>
+Output written on main.pdf (11 pages, 1413675 bytes).
 PDF statistics:
- 251 PDF objects out of 1000 (max. 8388607)
- 142 compressed objects within 2 object streams
+ 332 PDF objects out of 1000 (max. 8388607)
+ 186 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 500000)
- 53 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 63 words of extra memory for PDF output out of 10000 (max. 10000000)
 

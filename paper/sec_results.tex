@@ -52,6 +52,17 @@ Figure~\ref{fig:bytype} locates the gap. \emph{Choose} questions (``Is the cup r
 \label{fig:ops}
 \end{figure}
 
+\subsection{Qualitative Analysis}
+\label{sec:qual}
+\noindent Figure~\ref{fig:qual} shows real Qwen2.5-VL-3B outputs for the four cells of the ECA decomposition. In the \emph{grounded} case, masking the laptop turns the answer into ``phone'' (the model's no-image guess), while a twin over the wall leaves it intact. In the \emph{shortcut} case the dog is masked, but the sofa context and the silhouette keep the answer at ``dog''. The \emph{fragile} case is the one a naive analysis misreads: the answer flips from ``black'' to ``red'' when the door is masked, which looks like evidence use, but it flips identically when an equal-sized region of the rider's leg is masked. Here the mask, not the missing door, changes the answer. Finally, the \emph{prior} case is answered correctly even without any image. Only the first case should count as visual understanding, and only the twin separates it from the third.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/qual.pdf}
+\caption{\textbf{Qualitative analysis}: the four ways a correct answer can arise, with real Qwen2.5-VL-3B outputs on GQA-Evidence (green: correct, red: wrong). Orange outline: annotated evidence; blue outline: its twin. Only \textsc{grounded} answers count towards ECA; a naive masking analysis would also count the \textsc{fragile} one.}
+\label{fig:qual}
+\end{figure*}
+
 \subsection{Counterfactual Training Creates Mask Shortcuts}
 \label{sec:training}
 \noindent Training on counterfactuals is the natural remedy for ungrounded answers, and the twin shows that it can backfire. We fine-tune Qwen2.5-VL-3B with the CF-Unknown objective: evidence-masked images are labelled ``unanswerable'' and randomly placed rectangles of arbitrary size serve as controls, in the style of DeFacto \cite{defacto2025}. On GQA-Evidence (preliminary, 2{,}304 of 3{,}000 items) the naive analysis reports that grounded accuracy almost doubles, from .299 to .554. The twin tells a different story. The trained model has learned that \emph{a mask} means ``unanswerable'': 20.2\% of its correct answers now fail under a twin that hides nothing relevant (base model: 2.9\%), and the artifact term rises from .010 to .178. The artifact-corrected ECA improves only from .276 to .362, while accuracy drops from .672 to .623. Without a matched control, more than half of the apparent gain would be credited to grounding although it is a mask detector.
