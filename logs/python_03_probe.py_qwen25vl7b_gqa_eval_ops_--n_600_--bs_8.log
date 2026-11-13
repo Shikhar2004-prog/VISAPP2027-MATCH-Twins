@@ -1,0 +1,3 @@
+[qwen25vl7b] gqa_eval/ops: 600 todo, 0 done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  32/600  5.7 min
