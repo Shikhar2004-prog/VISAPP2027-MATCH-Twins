@@ -1,21 +1,21 @@
-# Status (2026-11-13 08:16 UTC)
+# Status (2026-11-13 08:27 UTC)
 
-**Jobs:** 15 finished (0 failed), 5 running, 59 queued.
+**Jobs:** 16 finished (0 failed), 5 running, 58 queued.
 
 Running now:
 
-- `python 03_probe.py llavaov7b pope_eval main --bs 8`
 - `python 03_probe.py llavaov7b gqa_dev main --bs 8`
 - `python 03_probe.py internvl3_2b pope_eval main`
 - `python 04_match.py qwen25vl3b cfunk --steps 1500 --gc 1`
 - `bash sweep_dev.sh m2d25t1 2.0 0.25 1.0`
+- `python 03_probe.py internvl3_8b pope_eval main --bs 8`
 
 ## Training (Qwen2.5-VL-3B, LoRA)
 
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
-| qwen25vl3b_cfunk (training) | 1 | 0.589 | nan | nan |
-| qwen25vl3b_match_m2d25t1 (training) | 1 | 0.555 | 0.517 | 2.20 |
+| qwen25vl3b_cfunk (training) | 101 | 1.186 | nan | nan |
+| qwen25vl3b_match_m2d25t1 (training) | 101 | 0.536 | 0.548 | 0.92 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
 | qwen25vl3b_sft_v0 (done) | 1500 | 1.371 | nan | nan |
 
@@ -23,7 +23,8 @@ Running now:
 
 | model | dataset | n | acc | ECA (twin) | naive ECA | fragile | evidence share of p(gold) | artifact |
 |---|---|---|---|---|---|---|---|---|
-| llavaov7b | pope_eval | 842 | 0.887 | 0.418 | 0.420 | 0.002 | 0.385 | -0.000 |
+| internvl3_2b | pope_eval | 21 | 0.905 | 0.381 | 0.381 | 0.000 | 0.394 | 0.003 |
+| llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | pope_eval | 914 | 0.829 | 0.508 | 0.513 | 0.005 | 0.461 | -0.004 |
@@ -35,7 +36,8 @@ Running now:
 
 | model | flip when evidence masked | flip when twin masked | twin-induced false 'yes' on no-items |
 |---|---|---|---|
-| llavaov7b | 0.474 | 0.006 | 0.011 |
+| internvl3_2b | 0.421 | 0.000 | 0.000 |
+| llavaov7b | 0.472 | 0.006 | 0.011 |
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |
 | qwen25vl7b | 0.619 | 0.008 | 0.012 |
 | qwen2vl2b | 0.574 | 0.024 | 0.017 |

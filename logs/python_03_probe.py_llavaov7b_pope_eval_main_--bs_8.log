@@ -64,3 +64,9 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   1984/2189  222.6 min
   2016/2189  227.1 min
   2048/2189  231.7 min
+  2080/2189  234.8 min
+  2112/2189  238.0 min
+  2144/2189  241.3 min
+  2176/2189  244.5 min
+  2189/2189  245.9 min
+FINISHED llavaov7b pope_eval main
