@@ -1,18 +1,18 @@
-# Status (2026-11-13 17:01 UTC)
+# Status (2026-11-13 17:09 UTC)
 
-**Jobs:** 48 finished (0 failed), 9 running, 32 queued.
+**Jobs:** 49 finished (0 failed), 9 running, 31 queued.
 
 Running now:
 
 - `bash eval_adapter.sh qwen25vl3b cfunk ops`
 - `bash sweep_dev.sh m2d5t5 2.0 0.5 0.5`
-- `python 03_probe.py qwen2vl2b gqa_eval self`
 - `python 03_probe.py smolvlm2b gqa_eval main`
 - `python 03_probe.py qwen25vl7b pope_eval self --bs 8`
 - `python 03_probe.py smolvlm256m gqa_eval main`
 - `python 03_probe.py smolvlm500m gqa_eval main`
 - `python 03_probe.py qwen25vl3b gqa_dev main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_cfunk --tag cfunk`
 - `python 03_probe.py qwen25vl3b gqa_dev self --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_cfunk --tag cfunk`
+- `python 03_probe.py qwen2vl2b pope_eval self`
 
 ## Training (Qwen2.5-VL-3B, LoRA)
 
@@ -34,7 +34,7 @@ Running now:
 | internvl3_8b | pope_eval | 914 | 0.949 | 0.329 | 0.334 | 0.004 | 0.324 | -0.001 |
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b+cfunk | gqa_eval | 2418 | 0.653 | 0.377 | 0.579 | 0.213 | 0.322 | 0.194 |
-| qwen25vl3b+cfunk | pope_eval | 870 | 0.939 | 0.364 | 0.825 | 0.516 | 0.240 | 0.431 |
+| qwen25vl3b+cfunk | pope_eval | 914 | 0.941 | 0.367 | 0.828 | 0.514 | 0.243 | 0.430 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | gqa_eval | 2418 | 0.670 | 0.294 | 0.310 | 0.020 | 0.257 | 0.006 |
@@ -44,11 +44,11 @@ Running now:
 | qwen3vl4b | gqa_eval | 2418 | 0.703 | 0.283 | 0.297 | 0.016 | 0.268 | 0.001 |
 | qwen3vl4b | pope_eval | 914 | 0.902 | 0.432 | 0.437 | 0.008 | 0.423 | -0.003 |
 | qwen3vl8b | pope_eval | 914 | 0.898 | 0.405 | 0.412 | 0.009 | 0.397 | -0.005 |
-| smolvlm256m | gqa_eval | 438 | 0.395 | 0.123 | 0.162 | 0.059 | 0.092 | 0.020 |
+| smolvlm256m | gqa_eval | 602 | 0.385 | 0.121 | 0.166 | 0.063 | 0.093 | 0.019 |
 | smolvlm256m | pope_eval | 914 | 0.563 | 0.317 | 0.357 | 0.053 | 0.264 | 0.017 |
-| smolvlm2b | gqa_eval | 2014 | 0.396 | 0.128 | 0.153 | 0.035 | 0.084 | 0.011 |
+| smolvlm2b | gqa_eval | 2249 | 0.413 | 0.132 | 0.158 | 0.035 | 0.085 | 0.012 |
 | smolvlm2b | pope_eval | 914 | 0.674 | 0.411 | 0.491 | 0.088 | 0.272 | 0.067 |
-| smolvlm500m | gqa_eval | 284 | 0.465 | 0.158 | 0.194 | 0.042 | 0.134 | 0.008 |
+| smolvlm500m | gqa_eval | 438 | 0.441 | 0.162 | 0.196 | 0.050 | 0.128 | 0.005 |
 | smolvlm500m | pope_eval | 914 | 0.720 | 0.388 | 0.412 | 0.026 | 0.340 | 0.006 |
 
 ## POPE yes-items: answer flips among originally-correct items
@@ -59,7 +59,7 @@ Running now:
 | internvl3_8b | 0.352 | 0.005 | 0.022 |
 | llavaov7b | 0.472 | 0.006 | 0.011 |
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |
-| qwen25vl3b+cfunk | 0.038 | 0.002 | 0.012 |
+| qwen25vl3b+cfunk | 0.037 | 0.002 | 0.012 |
 | qwen25vl7b | 0.619 | 0.008 | 0.012 |
 | qwen2vl2b | 0.574 | 0.024 | 0.017 |
 | qwen3vl4b | 0.484 | 0.012 | 0.012 |
