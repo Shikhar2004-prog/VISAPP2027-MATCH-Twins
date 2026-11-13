@@ -3,7 +3,6 @@ data/proc/pope_img/
 ckpt/
 paper/template/*.zip
 paper/*.aux
-paper/*.log
 paper/*.out
 paper/*.blg
 __pycache__/

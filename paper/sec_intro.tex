@@ -1,2 +1,18 @@
-% placeholder
+\section{\uppercase{Introduction}}
+\label{sec:intro}
+
+\noindent Vision-language models (VLMs) now reach high accuracy on visual question answering. Accuracy alone does not show that an answer was \emph{read from the image}. A model may answer ``yes'' to \emph{``Is there a car?''} because cars are frequent in street scenes, or name the colour of a bus from the word ``bus''. Benchmarks partly solvable without the image \cite{mmstar2024,cambrian2024,visipbench2026} and attention that lands on the evidence while the answer ignores it \cite{seeingbutnot2025,vlmbiased2025} both say the same thing: correct answers and grounded answers are different things.
+
+The natural test is counterfactual. Remove the evidence and see whether the answer survives. Recent audits do this with black boxes, segment masks, generative erasure and inpainting \cite{seeingwithout2026,defacto2025,csgr2026}. Removing pixels, however, also \emph{adds} something: a gray rectangle, a blur, a patch of noise, an inpainted smear. If the answer changes, was it the missing evidence or the new mask? Attribution research calls this the out-of-distribution problem \cite{hase2021,road2022,roar2019}. For VLMs it has not been measured.
+
+We propose a simple control. A \emph{twin} of the evidence mask has the same shape and the same operator, but is placed on pixels the question does not depend on. Comparing evidence-masked and twin-masked images is a difference-in-differences \cite{card1994}, so the mask's own effect cancels. Figure~\ref{fig:arch} summarises how the construction is used to measure, to train and to abstain.
+
+\noindent\textbf{Contributions.}
+\begin{itemize}
+\item \textbf{Measurement.} The twin DiD estimator with identification, operator and variance results (Props.~\ref{prop:unb}--\ref{prop:var}). An exact telescoping decomposition of accuracy into prior, context, evidence and artifact, and an evidence-contingent accuracy (ECA) that never credits answers broken by any mask.
+\item \textbf{Training.} MATCH, a LoRA objective in which counterfactual and control share mask shape and operator, so it cannot be satisfied by recognising masks. It is compared with SFT, mask augmentation, a DeFacto-style ``unanswerable'' objective, a naive margin, and an ablation without the twin term.
+\item \textbf{Test-time use.} A self-grounded twin test that needs no evidence annotation and feeds a selective-answering rule.
+\item \textbf{Evidence.} A study of nine open VLMs (2B--8B, five families) on GQA and POPE with five operators. Artifacts are small for most models but not for all. Operators disagree because they erase differently, not only because they add artifacts. Blank-image priors are not a well-defined baseline.
+\end{itemize}
+
 \input{fig_arch}

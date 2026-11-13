@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{POPE-Evidence, \textsc{gray} masks (yes items). Flip rates are among originally correct items. \textbf{Preliminary: some runs are partial.}}
+\label{tab:pope}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & $n$ & Acc & flip$_E$ & flip$_T$ & naive & ECA & frag. \\
+\midrule
+SmolVLM2-2B & 773 & .660 & .737 & .142 & .486 & .408 & .085 \\
+Qwen2-VL-2B & 914 & .818 & .574 & .024 & .469 & .455 & .016 \\
+Qwen2.5-VL-3B & 914 & .836 & .575 & .017 & .480 & .472 & .011 \\
+Qwen2.5-VL-7B & 914 & .829 & .619 & .008 & .513 & .508 & .005 \\
+LLaVA-OV-7B & 362 & .903 & .492 & .009 & .445 & .439 & .006 \\
+Qwen3-VL-8B & 262 & .901 & .428 & .011 & .385 & .374 & .011 \\
+\bottomrule
+\end{tabular}
+\end{table}
