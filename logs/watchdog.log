@@ -15,3 +15,7 @@
 11-13 17:09 BALANCE: moved 'bash eval_adapter.sh qwen25vl3b maskaug' gpu2 -> gpu2b
 11-13 17:09 BALANCE: moved 'python 03_probe.py qwen3vl4b gqa_eval self' gpu3b -> gpu2b
 11-13 17:12 SYNC pushed 5dc6115
+11-13 17:22 SYNC pushed d4794fd
+11-13 17:26 NEWGPU: GPU4 has 30 GB free -> started worker gpu4x1
+11-13 17:26 BALANCE: moved 'python 03_probe.py qwen3vl4b gqa_dev self' gpu3b -> gpu4x1
+11-13 17:28 BALANCE: moved 'python 03_probe.py internvl3_2b pope_eval self' gpu3b -> gpu4x1

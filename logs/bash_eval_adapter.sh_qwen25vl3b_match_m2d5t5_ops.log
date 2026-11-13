@@ -1,0 +1,4 @@
+[qwen25vl3b+match_m2d5t5] gqa_eval/main: 3000 todo, 0 done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  48/3000  2.1 min
+  96/3000  4.9 min

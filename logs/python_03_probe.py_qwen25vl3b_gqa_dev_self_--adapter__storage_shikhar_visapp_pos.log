@@ -12,3 +12,6 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   480/629  19.7 min
   528/629  21.4 min
   576/629  23.3 min
+  624/629  24.8 min
+  629/629  24.9 min
+FINISHED qwen25vl3b+cfunk gqa_dev self

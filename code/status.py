@@ -6,7 +6,12 @@ out = [f"# Status ({datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M}
 wl = open(f"{R}/logs/worker.log").read().splitlines() if os.path.exists(f"{R}/logs/worker.log") else []
 started = {l.split(": ", 1)[1]: l for l in wl if " START " in l}
 ended = {l.split(": ", 1)[1]: l for l in wl if " END(" in l}
-running = [c for c in started if c not in ended]
+# a command is running if its last START comes after its last END (commands can be re-run)
+last = {}
+for i, l in enumerate(wl):
+    if " START " in l or " END(" in l:
+        last[l.split(": ", 1)[1]] = "S" if " START " in l else "E"
+running = [c for c, v in last.items() if v == "S"]
 fails = [l for l in ended.values() if "END(0)" not in l]
 import re as _re
 for c in ended:

@@ -1,4 +1,3 @@
-bash eval_adapter.sh qwen25vl3b match_m2d5t5 ops
 python 03_probe.py qwen3vl8b gqa_dev self --bs 8
 python 03_probe.py llavaov7b gqa_eval main --bs 8
 python 03_probe.py qwen3vl8b gqa_eval main --bs 8
