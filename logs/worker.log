@@ -45,3 +45,5 @@
 11-13 10:16 START gpu4: python 03_probe.py internvl3_8b pope_eval main --bs 8
 11-13 10:24 END(0) gpu5: python 03_probe.py llavaov7b gqa_dev main --bs 8
 11-13 10:24 START gpu5: python 03_probe.py smolvlm2b pope_eval ops --n 800
+11-13 10:52 END(0) gpu3: python 04_match.py qwen25vl3b cfunk --steps 1500 --gc 1
+11-13 10:52 START gpu3: bash eval_adapter.sh qwen25vl3b cfunk ops

@@ -1,2 +1,7 @@
 [smolvlm2b] pope_eval/ops: 800 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  48/800  4.9 min
+  96/800  10.4 min
+  144/800  14.6 min
+  192/800  19.3 min
+  240/800  24.2 min
