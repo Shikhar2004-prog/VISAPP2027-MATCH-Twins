@@ -1,14 +1,14 @@
-# Status (2026-11-13 07:57 UTC)
+# Status (2026-11-13 08:14 UTC)
 
-**Jobs:** 12 finished (0 failed), 5 running, 60 queued.
+**Jobs:** 13 finished (0 failed), 5 running, 59 queued.
 
 Running now:
 
 - `python 03_probe.py llavaov7b pope_eval main --bs 8`
 - `bash eval_adapter.sh qwen25vl3b sft ops`
-- `python 03_probe.py qwen25vl3b gqa_eval main`
 - `bash eval_adapter.sh qwen25vl3b match ops`
 - `python 03_probe.py llavaov7b gqa_dev main --bs 8`
+- `python 03_probe.py internvl3_2b pope_eval main`
 
 ## Training (Qwen2.5-VL-3B, LoRA)
 
@@ -21,11 +21,12 @@ Running now:
 
 | model | dataset | n | acc | ECA (twin) | naive ECA | fragile | evidence share of p(gold) | artifact |
 |---|---|---|---|---|---|---|---|---|
-| llavaov7b | pope_eval | 779 | 0.890 | 0.418 | 0.421 | 0.003 | 0.387 | 0.000 |
-| qwen25vl3b+match | gqa_eval | 2182 | 0.581 | 0.403 | 0.457 | 0.060 | 0.442 | 0.046 |
+| llavaov7b | pope_eval | 842 | 0.887 | 0.418 | 0.420 | 0.002 | 0.385 | -0.000 |
+| qwen25vl3b+match | gqa_eval | 2418 | 0.596 | 0.413 | 0.468 | 0.062 | 0.451 | 0.047 |
+| qwen25vl3b+match | pope_eval | 143 | 0.874 | 0.629 | 0.748 | 0.133 | 0.571 | 0.119 |
 | qwen25vl3b+sft | gqa_eval | 2418 | 0.653 | 0.211 | 0.225 | 0.020 | 0.191 | 0.004 |
-| qwen25vl3b+sft | pope_eval | 629 | 0.994 | 0.014 | 0.014 | 0.000 | 0.035 | -0.004 |
-| qwen25vl3b | gqa_eval | 2147 | 0.662 | 0.281 | 0.303 | 0.027 | 0.229 | 0.008 |
+| qwen25vl3b+sft | pope_eval | 889 | 0.994 | 0.016 | 0.016 | 0.000 | 0.035 | -0.003 |
+| qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | pope_eval | 914 | 0.829 | 0.508 | 0.513 | 0.005 | 0.461 | -0.004 |
 | qwen2vl2b | pope_eval | 914 | 0.818 | 0.455 | 0.469 | 0.016 | 0.409 | 0.000 |
@@ -36,9 +37,10 @@ Running now:
 
 | model | flip when evidence masked | flip when twin masked | twin-induced false 'yes' on no-items |
 |---|---|---|---|
-| llavaov7b | 0.473 | 0.006 | 0.010 |
+| llavaov7b | 0.474 | 0.006 | 0.011 |
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |
-| qwen25vl3b+sft | 0.014 | 0.000 | 0.397 |
+| qwen25vl3b+match | 0.856 | 0.165 | 0.018 |
+| qwen25vl3b+sft | 0.016 | 0.000 | 0.421 |
 | qwen25vl7b | 0.619 | 0.008 | 0.012 |
 | qwen2vl2b | 0.574 | 0.024 | 0.017 |
 | qwen3vl8b | 0.459 | 0.010 | 0.013 |
