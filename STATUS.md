@@ -1,4 +1,4 @@
-# Status (2026-11-13 19:01 UTC)
+# Status (2026-11-13 19:05 UTC)
 
 **Jobs:** 64 finished (0 failed), 9 running, 16 queued.
 
@@ -19,11 +19,11 @@ Running now:
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
 | qwen25vl3b_cfunk (done) | 1500 | 0.483 | nan | nan |
-| qwen25vl3b_match_m1d25t1 (training) | 51 | 0.834 | 0.935 | 0.18 |
+| qwen25vl3b_match_m1d25t1 (training) | 76 | 0.690 | 0.691 | 0.15 |
 | qwen25vl3b_match_m2d25t1 (done) | 1500 | 0.462 | 0.459 | 1.40 |
 | qwen25vl3b_match_m2d5t5 (done) | 1500 | 0.434 | 1.231 | 3.55 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
-| qwen25vl3b_naive (training) | 701 | 0.379 | nan | 11.54 |
+| qwen25vl3b_naive (training) | 726 | 0.415 | nan | 15.73 |
 | qwen25vl3b_sft (done) | 1500 | 0.465 | nan | nan |
 | qwen25vl3b_sft_v0 (done) | 1500 | 1.371 | nan | nan |
 
@@ -38,7 +38,7 @@ Running now:
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b+cfunk | gqa_eval | 2418 | 0.653 | 0.377 | 0.579 | 0.213 | 0.322 | 0.194 |
 | qwen25vl3b+cfunk | pope_eval | 914 | 0.941 | 0.367 | 0.828 | 0.514 | 0.243 | 0.430 |
-| qwen25vl3b+match_m2d5t5 | gqa_eval | 1165 | 0.649 | 0.441 | 0.490 | 0.053 | 0.412 | 0.052 |
+| qwen25vl3b+match_m2d5t5 | gqa_eval | 1207 | 0.645 | 0.437 | 0.486 | 0.052 | 0.408 | 0.051 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | gqa_eval | 2418 | 0.670 | 0.294 | 0.310 | 0.020 | 0.257 | 0.006 |
