@@ -1,2 +1,1 @@
-python 03_probe.py qwen25vl3b gqa_eval self
 python 03_probe.py smolvlm256m gqa_eval main
