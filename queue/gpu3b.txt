@@ -1,5 +1,3 @@
-python 03_probe.py internvl3_2b gqa_dev main
-python 03_probe.py qwen3vl4b gqa_eval main
 python 03_probe.py qwen3vl4b gqa_dev main
 python 03_probe.py internvl3_2b gqa_dev self
 python 03_probe.py internvl3_2b gqa_eval self

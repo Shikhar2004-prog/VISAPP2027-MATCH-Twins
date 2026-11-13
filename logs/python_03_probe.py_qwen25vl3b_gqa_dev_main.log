@@ -5,3 +5,15 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   144/749  14.0 min
   192/749  18.8 min
   240/749  22.8 min
+  288/749  25.7 min
+  336/749  28.7 min
+  384/749  31.8 min
+  432/749  35.5 min
+  480/749  39.5 min
+  528/749  42.6 min
+  576/749  46.0 min
+  624/749  49.0 min
+  672/749  52.2 min
+  720/749  55.4 min
+  749/749  57.1 min
+FINISHED qwen25vl3b gqa_dev main

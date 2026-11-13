@@ -28,3 +28,8 @@ A reviewer-style audit of the project after the first ~20 finished jobs. Each po
 - If cfunk-trained models show twin flips well above the base model while MATCH does not → **lead with training-induced artifacts** (strongest story).
 - If MATCH is not Pareto-better on dev → present MATCH as a diagnostic training probe, and make the measurement and leakage findings the main contribution.
 - If artifacts grow as model size shrinks (256M > 500M > 2B) → add a scaling plot to the "model-dependent artifacts" section.
+
+## Update 2026-11-13 14:00 UTC: go/no-go outcome
+- **Go: lead with training-induced artifacts.** CF-Unknown (DeFacto-style, unmatched random-box controls) on GQA (2304/3000): naive ECA .299 → .554, but twin-corrected ECA only .276 → .362; fragile 2.9% → 20.2%; artifact +.010 → +.178; accuracy .672 → .623. The twin exposes a learned mask detector.
+- MATCH m2/λD .25/λT 1: no artifact (−.000), fragile halved on dev, but ECA .255 vs base .279 on dev → too weak. Queued λD = 1.0 (m2d1t1) with priority; SFT (the fair same-budget control) next on GPU2.
+- Corollary 1(ii) ranking test, 3 models on POPE: cross-model SD of log operator ratios, DiD .049 vs naive .067 → supports leakage being an operator property.

@@ -43,3 +43,24 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   1968/3000  108.1 min
   2016/3000  110.5 min
   2064/3000  112.6 min
+  2112/3000  114.3 min
+  2160/3000  116.0 min
+  2208/3000  117.6 min
+  2256/3000  119.4 min
+  2304/3000  121.1 min
+  2352/3000  123.1 min
+  2400/3000  125.3 min
+  2448/3000  127.2 min
+  2496/3000  129.3 min
+  2544/3000  131.0 min
+  2592/3000  132.9 min
+  2640/3000  134.5 min
+  2688/3000  136.1 min
+  2736/3000  138.1 min
+  2784/3000  139.6 min
+  2832/3000  141.5 min
+  2880/3000  143.7 min
+  2928/3000  145.8 min
+  2976/3000  147.6 min
+  3000/3000  148.3 min
+FINISHED internvl3_2b gqa_eval main

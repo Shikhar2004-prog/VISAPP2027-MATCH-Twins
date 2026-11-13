@@ -68,3 +68,16 @@
 11-13 12:34 END(0) gpu5: python 03_probe.py qwen25vl3b pope_full plain --bs 16
 11-13 12:34 START gpu5: python 03_probe.py qwen25vl3b gqa_dev main
 11-13 12:56 END(0) gpu5: python 03_probe.py internvl3_2b pope_eval main
+11-13 13:06 END(0) gpu4: python 03_probe.py qwen25vl7b gqa_dev self --bs 8
+11-13 13:06 START gpu4: python 03_probe.py qwen3vl8b pope_eval self --bs 8
+11-13 13:32 END(0) gpu5: python 03_probe.py qwen25vl3b gqa_dev main
+11-13 13:32 START gpu5: python 03_probe.py smolvlm500m pope_eval main
+11-13 13:33 END(0) gpu4: python 03_probe.py qwen3vl8b pope_eval ops --n 800 --bs 8
+11-13 13:33 START gpu4: python 03_probe.py internvl3_8b gqa_dev main --bs 8
+11-13 13:33 END(0) gpu3: python 03_probe.py internvl3_2b gqa_eval main
+11-13 13:33 START gpu3: python 03_probe.py internvl3_2b gqa_dev main
+11-13 13:43 END(0) gpu5: python 03_probe.py qwen25vl3b gqa_testdev plain --bs 16
+11-13 13:43 START gpu5: python 03_probe.py qwen25vl3b pope_eval self
+11-13 13:53 END(0) gpu3: python 03_probe.py internvl3_2b gqa_dev main
+11-13 13:53 START gpu3: python 03_probe.py qwen3vl4b gqa_eval main
+11-13 13:55 START gpu5: python 03_probe.py internvl3_8b gqa_eval self --bs 8

@@ -1,28 +1,2 @@
-[internvl3_8b] gqa_eval/self: 2675 todo, 0 done
+[internvl3_8b] gqa_eval/self: 2548 todo, 96 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  32/2675  2.0 min
-  64/2675  4.0 min
-  96/2675  5.9 min
-Traceback (most recent call last):
-  File "/storage/shikhar/visapp_pos/code/03_probe.py", line 127, in <module>
-    imgs = list(pool.map(build, chunk))
-  File "/home/shikhar/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 619, in result_iterator
-    yield _result_or_cancel(fs.pop())
-          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 317, in _result_or_cancel
-    return fut.result(timeout)
-           ~~~~~~~~~~^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 449, in result
-    return self.__get_result()
-           ~~~~~~~~~~~~~~~~~^^
-  File "/home/shikhar/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
-    raise self._exception
-  File "/home/shikhar/miniconda3/lib/python3.13/concurrent/futures/thread.py", line 59, in run
-    result = self.fn(*self.args, **self.kwargs)
-  File "/storage/shikhar/visapp_pos/code/03_probe.py", line 94, in build
-    return {c: prep_image_safe(cond_image(r, img, c)) for c in CONDS}
-                               ~~~~~~~~~~^^^^^^^^^^^
-  File "/storage/shikhar/visapp_pos/code/03_probe.py", line 81, in cond_image
-    dx, dy = g["twins"][int(c[2:])]
-             ~~~~~~~~~~^^^^^^^^^^^^
-IndexError: list index out of range

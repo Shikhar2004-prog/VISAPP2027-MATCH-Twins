@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  13 NOV 2026 12:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  13 NOV 2026 13:56
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -882,7 +882,12 @@ File: figs/ops.pdf Graphic file (type pdf)
 <use figs/ops.pdf>
 Package pdftex.def Info: figs/ops.pdf  used on input line 50.
 (pdftex.def)             Requested size: 213.41443pt x 67.61137pt.
-) (./sec_conclusion.tex [7 <./figs/decomp.pdf> <./figs/ops.pdf>]) (./main.bbl
+ [7 <./figs/decomp.pdf> <./figs/ops.pdf>]) (./sec_conclusion.tex
+Underfull \hbox (badness 1102) in paragraph at lines 59--1
+[]\OT1/ptm/m/n/10 MATCH is de-signed to re-move this short-cut:
+ []
+
+) (./main.bbl
 Underfull \hbox (badness 1052) in paragraph at lines 57--61
 []\OT1/ptm/m/n/9 Dai, Y., Huang, B., Zhang, H., and Xie, H. (2026).
  []
@@ -918,7 +923,7 @@ Underfull \hbox (badness 3884) in paragraph at lines 256--260
 \OT1/ptm/m/n/9 phrasing-controlled bench-mark.  \OT1/ptm/m/it/9 arXiv preprint
  []
 
-
+[9]
 Underfull \hbox (badness 1354) in paragraph at lines 302--306
 []\OT1/ptm/m/n/9 Wang, P., Bai, S., Tan, S., et al. (2024).  Qwen2-
  []
@@ -929,7 +934,7 @@ Underfull \hbox (badness 1478) in paragraph at lines 302--306
 nt
  []
 
-[9]
+
 Underfull \hbox (badness 1062) in paragraph at lines 315--320
 \OT1/ptm/m/n/9 grounded and faith-ful rea-son-ing.  \OT1/ptm/m/it/9 arXiv prepr
 int
@@ -963,7 +968,7 @@ pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share
 /texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-
 dist/fonts/type1/urw/times/utmri8a.pfb></usr/share/texlive/texmf-dist/fonts/typ
 e1/urw/zapfchan/uzcmi8a.pfb>
-Output written on main.pdf (10 pages, 921586 bytes).
+Output written on main.pdf (10 pages, 922702 bytes).
 PDF statistics:
  215 PDF objects out of 1000 (max. 8388607)
  122 compressed objects within 2 object streams
