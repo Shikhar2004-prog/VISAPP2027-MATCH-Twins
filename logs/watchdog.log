@@ -43,3 +43,4 @@
 11-13 19:59 BALANCE: moved 'python 03_probe.py qwen25vl7b pope_eval ops --n 600 --bs 8' gpu4 -> gpu5b
 11-13 20:02 SYNC pushed 996d90f
 11-13 21:06 BALANCE: moved 'python 03_probe.py qwen3vl8b gqa_eval main --bs 8' gpu4 -> gpu5
+11-13 21:07 SYNC pushed a989081
