@@ -35,3 +35,7 @@ Orchestration: `code/worker.sh GPU [queue]` persistent GPU workers fed from `que
 
 ## Not on GitHub
 Raw datasets (`data/raw`, ~40 GB), COCO images (`data/proc/pope_img`) and LoRA checkpoints (`ckpt/`). All can be regenerated with the scripts above.
+
+## Automation
+- `code/worker.sh GPU QUEUE`: persistent GPU workers (9 of them on GPUs 2–5), fed from `queue/*.txt`.
+- `code/watchdog.py` (tmux window `watchdog`, every 2 min): retries crashed jobs once, then marks them NEEDS_FIX. Kills and requeues jobs with no log progress for 45 min. Refills empty queues from the longest compatible queue, keeping 7–8B models off the shared GPUs 2/3. Syncs GitHub after new completions. Actions are logged in `logs/watchdog.log`.
