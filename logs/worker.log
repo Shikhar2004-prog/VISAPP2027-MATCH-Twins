@@ -157,3 +157,5 @@
 11-13 21:05 START gpu5: bash eval_adapter.sh qwen25vl3b naive
 11-13 21:29 END(0) gpu4: python 03_probe.py qwen25vl7b gqa_eval ops --n 600 --bs 8
 11-13 21:29 START gpu4: python 03_probe.py qwen25vl7b gqa_eval self --bs 8
+11-13 21:41 END(0) gpu3: bash eval_adapter.sh qwen25vl3b cfunk ops
+11-13 21:41 START gpu3: bash sweep_dev.sh m2d1t1 2.0 1.0 1.0

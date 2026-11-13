@@ -485,3 +485,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   384/600  36.9 min
   432/600  41.6 min
   480/600  46.2 min
+  528/600  51.6 min
+  576/600  56.3 min
+  600/600  58.8 min
+FINISHED qwen25vl3b+cfunk pope_eval ops
