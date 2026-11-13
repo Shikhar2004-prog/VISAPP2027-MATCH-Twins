@@ -14,7 +14,7 @@ Running now:
 
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
-| qwen25vl3b_match (training) | 1101 | 1.029 | 1.003 | 7.57 |
+| qwen25vl3b_match (training) | 1126 | 0.698 | 1.027 | 6.95 |
 | qwen25vl3b_sft (done) | 1500 | 1.371 | nan | nan |
 
 ## Evidence-contingent accuracy (evidence-necessary items, gray masks; partial runs included)
@@ -22,12 +22,12 @@ Running now:
 | model | dataset | n | acc | ECA (twin) | naive ECA | fragile | evidence share of p(gold) | artifact |
 |---|---|---|---|---|---|---|---|---|
 | llavaov7b | pope_eval | 348 | 0.908 | 0.443 | 0.448 | 0.006 | 0.399 | 0.003 |
-| qwen25vl3b+sft | gqa_eval | 403 | 0.603 | 0.194 | 0.199 | 0.010 | 0.205 | -0.002 |
+| qwen25vl3b+sft | gqa_eval | 438 | 0.610 | 0.203 | 0.212 | 0.014 | 0.214 | -0.001 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | pope_eval | 914 | 0.829 | 0.508 | 0.513 | 0.005 | 0.461 | -0.004 |
 | qwen2vl2b | pope_eval | 914 | 0.818 | 0.455 | 0.469 | 0.016 | 0.409 | 0.000 |
-| qwen3vl8b | pope_eval | 136 | 0.882 | 0.346 | 0.353 | 0.007 | 0.361 | -0.005 |
-| smolvlm2b | pope_eval | 671 | 0.662 | 0.408 | 0.487 | 0.086 | 0.268 | 0.066 |
+| qwen3vl8b | pope_eval | 149 | 0.879 | 0.356 | 0.362 | 0.007 | 0.362 | -0.005 |
+| smolvlm2b | pope_eval | 689 | 0.663 | 0.409 | 0.488 | 0.086 | 0.269 | 0.066 |
 
 ## POPE yes-items: answer flips among originally-correct items
 
@@ -37,8 +37,8 @@ Running now:
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |
 | qwen25vl7b | 0.619 | 0.008 | 0.012 |
 | qwen2vl2b | 0.574 | 0.024 | 0.017 |
-| qwen3vl8b | 0.400 | 0.011 | 0.012 |
-| smolvlm2b | 0.736 | 0.142 | 0.003 |
+| qwen3vl8b | 0.412 | 0.010 | 0.012 |
+| smolvlm2b | 0.735 | 0.140 | 0.003 |
 
 ## Operator study (log-likelihood drop, nats)
 

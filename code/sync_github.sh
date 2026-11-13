@@ -11,5 +11,5 @@ git add -A
 git commit -q -m "$MSG
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" || echo "nothing to commit"
-git push -q origin HEAD:main
+git push -q origin HEAD:master
 echo "pushed $(git rev-parse --short HEAD)"
