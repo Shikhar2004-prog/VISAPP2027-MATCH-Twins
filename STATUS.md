@@ -1,6 +1,6 @@
-# Status (2026-11-13 09:57 UTC)
+# Status (2026-11-13 10:08 UTC)
 
-**Jobs:** 18 finished (0 failed), 5 running, 64 queued.
+**Jobs:** 19 finished (0 failed), 5 running, 63 queued.
 
 Running now:
 
@@ -8,14 +8,14 @@ Running now:
 - `python 04_match.py qwen25vl3b cfunk --steps 1500 --gc 1`
 - `bash sweep_dev.sh m2d25t1 2.0 0.25 1.0`
 - `python 03_probe.py qwen25vl7b gqa_eval main --bs 8`
-- `python 03_probe.py qwen3vl4b pope_eval main`
+- `python 03_probe.py qwen25vl3b gqa_eval ops --n 600`
 
 ## Training (Qwen2.5-VL-3B, LoRA)
 
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
-| qwen25vl3b_cfunk (training) | 976 | 4.226 | nan | nan |
-| qwen25vl3b_match_m2d25t1 (training) | 951 | 0.360 | 0.320 | 0.88 |
+| qwen25vl3b_cfunk (training) | 1076 | 0.543 | nan | nan |
+| qwen25vl3b_match_m2d25t1 (training) | 1051 | 0.551 | 0.482 | 1.96 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
 | qwen25vl3b_sft_v0 (done) | 1500 | 1.371 | nan | nan |
 
@@ -26,10 +26,10 @@ Running now:
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
-| qwen25vl7b | gqa_eval | 1882 | 0.652 | 0.290 | 0.307 | 0.021 | 0.258 | 0.006 |
+| qwen25vl7b | gqa_eval | 2190 | 0.663 | 0.294 | 0.311 | 0.020 | 0.261 | 0.006 |
 | qwen25vl7b | pope_eval | 914 | 0.829 | 0.508 | 0.513 | 0.005 | 0.461 | -0.004 |
 | qwen2vl2b | pope_eval | 914 | 0.818 | 0.455 | 0.469 | 0.016 | 0.409 | 0.000 |
-| qwen3vl4b | pope_eval | 773 | 0.902 | 0.442 | 0.446 | 0.008 | 0.434 | -0.003 |
+| qwen3vl4b | pope_eval | 914 | 0.902 | 0.432 | 0.437 | 0.008 | 0.423 | -0.003 |
 | qwen3vl8b | pope_eval | 914 | 0.898 | 0.405 | 0.412 | 0.009 | 0.397 | -0.005 |
 | smolvlm2b | pope_eval | 914 | 0.674 | 0.411 | 0.491 | 0.088 | 0.272 | 0.067 |
 
@@ -41,7 +41,7 @@ Running now:
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |
 | qwen25vl7b | 0.619 | 0.008 | 0.012 |
 | qwen2vl2b | 0.574 | 0.024 | 0.017 |
-| qwen3vl4b | 0.495 | 0.012 | 0.011 |
+| qwen3vl4b | 0.484 | 0.012 | 0.012 |
 | qwen3vl8b | 0.459 | 0.010 | 0.013 |
 | smolvlm2b | 0.729 | 0.140 | 0.003 |
 
