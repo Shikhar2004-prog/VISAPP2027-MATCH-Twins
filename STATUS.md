@@ -1,6 +1,6 @@
 # Status (2026-11-13 08:16 UTC)
 
-**Jobs:** 15 finished (0 failed), 5 running, 57 queued.
+**Jobs:** 15 finished (0 failed), 5 running, 59 queued.
 
 Running now:
 
@@ -15,6 +15,7 @@ Running now:
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
 | qwen25vl3b_cfunk (training) | 1 | 0.589 | nan | nan |
+| qwen25vl3b_match_m2d25t1 (training) | 1 | 0.555 | 0.517 | 2.20 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
 | qwen25vl3b_sft_v0 (done) | 1500 | 1.371 | nan | nan |
 
