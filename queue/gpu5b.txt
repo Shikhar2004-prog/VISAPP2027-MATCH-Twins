@@ -1,3 +1,2 @@
-python 03_probe.py smolvlm256m pope_eval main
 python 03_probe.py qwen25vl3b gqa_dev self
 python 03_probe.py smolvlm500m gqa_eval main

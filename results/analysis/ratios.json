@@ -1,4 +1,56 @@
 {
+ "gqa_eval": {
+  "naive": {
+   "per_model": {
+    "internvl3_8b": {
+     "black": 0.999,
+     "blur": 0.899,
+     "noise": 1.015,
+     "inpaint": 0.953
+    },
+    "qwen25vl3b": {
+     "black": 1.027,
+     "blur": 0.922,
+     "noise": 1.015,
+     "inpaint": 0.951
+    }
+   },
+   "mean_sd_logratio": 0.007011371714112378
+  },
+  "did": {
+   "per_model": {
+    "internvl3_8b": {
+     "black": 1.005,
+     "blur": 0.906,
+     "noise": 1.012,
+     "inpaint": 0.973
+    },
+    "qwen25vl3b": {
+     "black": 1.019,
+     "blur": 0.921,
+     "noise": 0.998,
+     "inpaint": 0.95
+    }
+   },
+   "mean_sd_logratio": 0.008485213481207256
+  },
+  "artifact": {
+   "internvl3_8b": {
+    "gray": 0.06217629233511585,
+    "black": 0.054729946524064176,
+    "blur": 0.045595543672014266,
+    "noise": 0.06799322638146164,
+    "inpaint": 0.030986096256684484
+   },
+   "qwen25vl3b": {
+    "gray": 0.0038059214903526217,
+    "black": 0.014186027944111768,
+    "blur": 0.004662075848303397,
+    "noise": 0.025498935462408518,
+    "inpaint": 0.003782834331337327
+   }
+  }
+ },
  "pope_eval": {
   "naive": {
    "per_model": {
