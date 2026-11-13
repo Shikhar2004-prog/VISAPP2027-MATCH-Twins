@@ -80,8 +80,9 @@ class VLM:
         has = [i is not None for i in ims]
         if all(has):
             if self.family in ("smol", "intern", "llava") :
+                kw = {"crop_to_patches": False} if self.family == "intern" else {}  # one 448px tile (setting the attribute is ignored)
                 enc = self.proc(text=texts, images=[[i] for i in ims] if self.family == "smol" else ims,
-                                return_tensors="pt", padding=True)
+                                return_tensors="pt", padding=True, **kw)
             else:
                 enc = self.proc(text=texts, images=ims, return_tensors="pt", padding=True)
         elif not any(has):
