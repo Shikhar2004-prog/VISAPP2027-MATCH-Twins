@@ -49,9 +49,13 @@ def queue_len(name):
     return len([l for l in open(p).read().splitlines() if l.strip()]) if os.path.exists(p) else 0
 
 
+def big_ok(n):
+    return n in BIG_OK or n in st.get("big_ok", [])
+
+
 def compatible(cmd):
     names = [n for n in qfiles()]
-    return [n for n in names if (not BIG.search(cmd)) or n in BIG_OK]
+    return [n for n in names if (not BIG.search(cmd)) or big_ok(n)]
 
 
 def push_front(cmd):
@@ -70,7 +74,52 @@ def running_cmds():
     return res
 
 
+ALLOWED_GPUS = [2, 3, 4, 5, 6, 7]   # never 0/1 (root vLLM)
+MIN_FREE_MB, BIG_FREE_MB, MAX_OURS = 24000, 30000, 3
+
+
+def gpu_free():
+    out = subprocess.run(["nvidia-smi", "--query-gpu=index,memory.used,memory.total", "--format=csv,noheader,nounits"],
+                         capture_output=True, text=True).stdout.splitlines()
+    return {int(a): int(c) - int(b) for a, b, c in (l.split(", ") for l in out)}
+
+
+def our_workers():
+    out = subprocess.run(["ps", "-eo", "args"], capture_output=True, text=True).stdout.splitlines()
+    cnt = {}
+    for l in out:
+        m = re.match(r"bash \S*worker(?:_v2)?\.sh (\d+)", l)
+        if m:
+            cnt[int(m.group(1))] = cnt.get(int(m.group(1)), 0) + 1
+    return cnt
+
+
+def claim_free_gpus():
+    free, ours = gpu_free(), our_workers()
+    cand = st.setdefault("free_seen", {})
+    for g in ALLOWED_GPUS:
+        f = free.get(g, 0)
+        if f >= MIN_FREE_MB and ours.get(g, 0) < MAX_OURS:
+            cand[str(g)] = cand.get(str(g), 0) + 1
+        else:
+            cand[str(g)] = 0
+    for g in ALLOWED_GPUS:
+        if cand[str(g)] >= 2:                       # free on two consecutive checks
+            k = len([n for n in qfiles() if n.startswith(f"gpu{g}x")]) + 1
+            name = f"gpu{g}x{k}"
+            open(f"{Q}/{name}.txt", "a").close()
+            if free[g] >= BIG_FREE_MB:
+                st.setdefault("big_ok", []).append(name)
+            subprocess.run(["tmux", "new-window", "-d", "-t", "pos", "-n", f"w{name}"])
+            subprocess.run(["tmux", "send-keys", "-t", f"pos:w{name}", f"bash {R}/code/worker_v2.sh {g} {name}", "Enter"])
+            cand[str(g)] = 0
+            log(f"NEWGPU: GPU{g} has {free[g] / 1000:.0f} GB free -> started worker {name}"
+                + (" (7-8B allowed)" if name in st.get("big_ok", []) else ""))
+            return                                   # at most one new worker per cycle
+
+
 def cycle():
+    claim_free_gpus()
     wl = open(f"{L}/worker.log").read().splitlines() if os.path.exists(f"{L}/worker.log") else []
     ends = [l for l in wl if " END(" in l]
     # ---- crashes
@@ -106,7 +155,7 @@ def cycle():
             moved = []
             def take(lines):
                 for i in range(len(lines) - 1, -1, -1):
-                    if (not BIG.search(lines[i])) or n in BIG_OK:
+                    if (not BIG.search(lines[i])) or big_ok(n):
                         moved.append(lines.pop(i)); return lines
                 return None
             with_lock(d, take)

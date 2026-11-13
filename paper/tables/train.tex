@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Fine-tuning Qwen2.5-VL-3B with different objectives (same data, steps and seed). Left: GQA-Evidence (evidence-necessary items, \textsc{gray}). Naive ECA counts any answer lost under evidence masking; ECA additionally requires survival under the twin. Fragile: correct answers lost under the twin. Right: standard accuracy (\%). $^\dagger$ partial run.}
+\label{tab:train}
+\begin{tabular}{l ccccc cc}
+\toprule
+ & \multicolumn{5}{c}{GQA-Evidence} & \multicolumn{2}{c}{standard} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}
+Objective & Acc & naive ECA & ECA & fragile & artifact & GQA test-dev & POPE \\
+\midrule
+Base (no fine-tuning) & .672 & .299 & \textbf{.276} & .029 & +0.010 & 60.4 & 86.6 \\
+CF-Unknown (DeFacto-style)$^\dagger$ & .625 & .555 & \textbf{.364} & .200 & +0.178 & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table*}

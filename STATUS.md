@@ -1,4 +1,4 @@
-# Status (2026-11-13 13:58 UTC)
+# Status (2026-11-13 14:03 UTC)
 
 **Jobs:** 34 finished (0 failed), 8 running, 44 queued.
 
@@ -19,7 +19,7 @@ Running now:
 |---|---|---|---|---|
 | qwen25vl3b_cfunk (done) | 1500 | 0.483 | nan | nan |
 | qwen25vl3b_match_m2d25t1 (done) | 1500 | 0.462 | 0.459 | 1.40 |
-| qwen25vl3b_match_m2d5t5 (training) | 726 | 0.337 | 0.395 | 4.48 |
+| qwen25vl3b_match_m2d5t5 (training) | 751 | 1.062 | 1.045 | 3.65 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
 | qwen25vl3b_sft_v0 (done) | 1500 | 1.371 | nan | nan |
 
@@ -31,18 +31,18 @@ Running now:
 | internvl3_2b | pope_eval | 914 | 0.899 | 0.384 | 0.392 | 0.011 | 0.381 | -0.002 |
 | internvl3_8b | pope_eval | 914 | 0.949 | 0.329 | 0.334 | 0.004 | 0.324 | -0.001 |
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
-| qwen25vl3b+cfunk | gqa_eval | 1976 | 0.623 | 0.361 | 0.553 | 0.202 | 0.314 | 0.179 |
+| qwen25vl3b+cfunk | gqa_eval | 2014 | 0.625 | 0.364 | 0.555 | 0.200 | 0.315 | 0.178 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | gqa_eval | 2418 | 0.670 | 0.294 | 0.310 | 0.020 | 0.257 | 0.006 |
 | qwen25vl7b | pope_eval | 914 | 0.829 | 0.508 | 0.513 | 0.005 | 0.461 | -0.004 |
-| qwen2vl2b | gqa_eval | 2082 | 0.655 | 0.268 | 0.281 | 0.021 | 0.218 | 0.004 |
+| qwen2vl2b | gqa_eval | 2109 | 0.658 | 0.268 | 0.282 | 0.021 | 0.218 | 0.004 |
 | qwen2vl2b | pope_eval | 914 | 0.818 | 0.455 | 0.469 | 0.016 | 0.409 | 0.000 |
-| qwen3vl4b | gqa_eval | 77 | 0.766 | 0.403 | 0.403 | 0.000 | 0.347 | 0.014 |
+| qwen3vl4b | gqa_eval | 119 | 0.748 | 0.353 | 0.361 | 0.008 | 0.327 | 0.007 |
 | qwen3vl4b | pope_eval | 914 | 0.902 | 0.432 | 0.437 | 0.008 | 0.423 | -0.003 |
 | qwen3vl8b | pope_eval | 914 | 0.898 | 0.405 | 0.412 | 0.009 | 0.397 | -0.005 |
 | smolvlm2b | pope_eval | 914 | 0.674 | 0.411 | 0.491 | 0.088 | 0.272 | 0.067 |
-| smolvlm500m | pope_eval | 279 | 0.771 | 0.470 | 0.473 | 0.007 | 0.385 | 0.001 |
+| smolvlm500m | pope_eval | 318 | 0.767 | 0.443 | 0.465 | 0.025 | 0.371 | 0.008 |
 
 ## POPE yes-items: answer flips among originally-correct items
 
@@ -57,7 +57,7 @@ Running now:
 | qwen3vl4b | 0.484 | 0.012 | 0.012 |
 | qwen3vl8b | 0.459 | 0.010 | 0.013 |
 | smolvlm2b | 0.729 | 0.140 | 0.003 |
-| smolvlm500m | 0.614 | 0.020 | 0.026 |
+| smolvlm500m | 0.607 | 0.037 | 0.025 |
 
 ## Operator study (log-likelihood drop, nats)
 

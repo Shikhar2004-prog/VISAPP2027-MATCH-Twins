@@ -83,6 +83,42 @@ def main_table():
     open(f"{T}/main.tex", "w").write(s)
 
 
+TRAIN = [("qwen25vl3b", "Base (no fine-tuning)"), ("qwen25vl3b+sft", "SFT"), ("qwen25vl3b+maskaug", "Mask-Aug"),
+         ("qwen25vl3b+cfunk", "CF-Unknown (DeFacto-style)"), ("qwen25vl3b+naive", "Naive margin"),
+         ("qwen25vl3b+match_nt", "MATCH w/o twin CE"), ("qwen25vl3b+match", "MATCH")]
+
+
+def train_table():
+    E, D = J("eca"), J("decomp")
+    import glob
+    rows = []
+    for key, name in TRAIN:
+        e = E.get(f"{key}|gqa_eval|nec"); d = D.get(f"{key}|gqa_eval|nec")
+        if not e:
+            continue
+        std = []
+        for ds in ["gqa_testdev", "pope_full"]:
+            p = f"{RES}/probe/{key}/{ds}.plain.jsonl"
+            if os.path.exists(p):
+                R = [json.loads(l) for l in open(p)]
+                std.append(f"{100 * sum(r['O']['c'] for r in R) / len(R):.1f}")
+            else:
+                std.append("--")
+        part = "" if e["n"] >= 2400 else "$^\\dagger$"
+        rows.append(f"{name}{part} & {f3(e['acc'][0])} & {f3(e['naive_eca'][0])} & \\textbf{{{f3(e['eca'][0])}}} & "
+                    f"{f3(e['fragile'][0])} & {d['artifact'][0]:+.3f} & {std[0]} & {std[1]} \\\\")
+    s = ("\\begin{table*}[t]\n\\centering\\small\\setlength{\\tabcolsep}{5pt}\n"
+         "\\caption{Fine-tuning Qwen2.5-VL-3B with different objectives (same data, steps and seed). Left: GQA-Evidence "
+         "(evidence-necessary items, \\textsc{gray}). Naive ECA counts any answer lost under evidence masking; ECA additionally "
+         "requires survival under the twin. Fragile: correct answers lost under the twin. Right: standard accuracy (\\%). "
+         "$^\\dagger$ partial run.}\n\\label{tab:train}\n"
+         "\\begin{tabular}{l ccccc cc}\n\\toprule\n"
+         " & \\multicolumn{5}{c}{GQA-Evidence} & \\multicolumn{2}{c}{standard} \\\\\n\\cmidrule(lr){2-6}\\cmidrule(lr){7-8}\n"
+         "Objective & Acc & naive ECA & ECA & fragile & artifact & GQA test-dev & POPE \\\\\n\\midrule\n"
+         + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table*}\n")
+    open(f"{T}/train.tex", "w").write(s)
+
+
 if __name__ == "__main__":
-    pope_table(); ops_table(); main_table()
+    pope_table(); ops_table(); main_table(); train_table()
     print("tables ->", os.listdir(T))

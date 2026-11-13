@@ -56,4 +56,15 @@ Figure~\ref{fig:bytype} locates the gap. \emph{Choose} questions (``Is the cup r
 \label{sec:training}
 \noindent Training on counterfactuals is the natural remedy for ungrounded answers, and the twin shows that it can backfire. We fine-tune Qwen2.5-VL-3B with the CF-Unknown objective: evidence-masked images are labelled ``unanswerable'' and randomly placed rectangles of arbitrary size serve as controls, in the style of DeFacto \cite{defacto2025}. On GQA-Evidence (preliminary, 2{,}304 of 3{,}000 items) the naive analysis reports that grounded accuracy almost doubles, from .299 to .554. The twin tells a different story. The trained model has learned that \emph{a mask} means ``unanswerable'': 20.2\% of its correct answers now fail under a twin that hides nothing relevant (base model: 2.9\%), and the artifact term rises from .010 to .178. The artifact-corrected ECA improves only from .276 to .362, while accuracy drops from .672 to .623. Without a matched control, more than half of the apparent gain would be credited to grounding although it is a mask detector.
 
+Figure~\ref{fig:shortcut} shows the shortcut on a single item, and Table~\ref{tab:train} collects all training objectives.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/shortcut.pdf}
+\caption{The mask shortcut. Masking the shrimp makes the base model answer ``chicken'' (a genuine evidence effect) but leaves it unaffected by a twin. After CF-Unknown fine-tuning the model answers ``unanswerable'' to \emph{both} masks: it has learned to detect masks, not to check the evidence.}
+\label{fig:shortcut}
+\end{figure}
+
+\input{tables/train}
+
 MATCH is designed to remove this shortcut: because its counterfactual and control share mask shape and operator, a mask detector cannot lower the DiD margin. Its first configuration ($\lambda_D{=}0.25$) indeed shows no artifact ($-$.000) and halves the fragile share on the development split, but its evidence term is too weak to raise ECA. Stronger configurations, the matched SFT and Mask-Aug controls, standard GQA test-dev and POPE accuracy, and the selective-prediction study are still running. For reference, the base model reaches 60.4\% on GQA test-dev and 86.6\% on the full POPE benchmark.

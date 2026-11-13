@@ -16,9 +16,9 @@ We propose a simple control. A \emph{twin} of the evidence mask has the same sha
 
 \noindent\textbf{Contributions.}
 \begin{itemize}
-\item \textbf{Measurement.} The twin DiD estimator with identification, operator and variance results (Props.~\ref{prop:unb}--\ref{prop:var}). An exact telescoping decomposition of accuracy into prior, context, evidence and artifact, and an evidence-contingent accuracy (ECA) that never credits answers broken by any mask.
-\item \textbf{Training.} MATCH, a LoRA objective in which counterfactual and control share mask shape and operator, so it cannot be satisfied by recognising masks. It is compared with SFT, mask augmentation, a DeFacto-style ``unanswerable'' objective, a naive margin, and an ablation without the twin term.
-\item \textbf{Test-time use.} A self-grounded twin test that needs no evidence annotation and feeds a selective-answering rule.
-\item \textbf{Evidence.} A study of nine open VLMs (2B--8B, five families) on GQA and POPE with five operators. Artifacts are small for most models but not for all. Operators disagree because they erase differently, not only because they add artifacts. Blank-image priors are not a well-defined baseline.
+\item \textbf{Measurement.} The twin difference-in-differences with identification, leakage and variance results (Props.~\ref{prop:unb}--\ref{prop:var}, Cor.~\ref{cor:inv}), an exact telescoping decomposition of accuracy into prior, context, evidence and artifact, and an evidence-contingent accuracy (ECA) that never credits answers broken by any mask. One twin, i.e.\ one extra forward pass, suffices in practice.
+\item \textbf{A failure mode of counterfactual training.} Fine-tuning with evidence-masked ``unanswerable'' targets and unmatched controls makes 20\% of a model's correct answers collapse under \emph{any} mask; a naive analysis credits this as grounding.
+\item \textbf{MATCH and a GT-free test.} A LoRA objective whose counterfactual and control share mask shape and operator, compared with SFT, mask augmentation, CF-Unknown, a naive margin and an ablation without the twin term; and a self-grounded twin test for selective answering that needs no evidence annotation.
+\item \textbf{An empirical study} of nine open VLMs (2B--8B, five families) on GQA and POPE with five operators: accuracy and grounding rank models differently, artifacts are model- and operator-specific, operators disagree mainly through leakage, and blank-image priors are not a well-defined baseline.
 \end{itemize}
 
