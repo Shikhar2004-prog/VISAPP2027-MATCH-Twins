@@ -1,6 +1,6 @@
-# Status (2026-11-13 07:22 UTC)
+# Status (2026-11-13 07:23 UTC)
 
-**Jobs:** 12 finished (0 failed), 5 running, 56 queued.
+**Jobs:** 12 finished (0 failed), 5 running, 60 queued.
 
 Running now:
 
@@ -22,10 +22,10 @@ Running now:
 | model | dataset | n | acc | ECA (twin) | naive ECA | fragile | evidence share of p(gold) | artifact |
 |---|---|---|---|---|---|---|---|---|
 | llavaov7b | pope_eval | 657 | 0.889 | 0.420 | 0.423 | 0.003 | 0.389 | 0.000 |
-| qwen25vl3b+match | gqa_eval | 1247 | 0.573 | 0.408 | 0.458 | 0.056 | 0.445 | 0.042 |
+| qwen25vl3b+match | gqa_eval | 1286 | 0.571 | 0.407 | 0.458 | 0.057 | 0.444 | 0.043 |
 | qwen25vl3b+sft | gqa_eval | 2418 | 0.653 | 0.211 | 0.225 | 0.020 | 0.191 | 0.004 |
 | qwen25vl3b+sft | pope_eval | 181 | 0.994 | 0.000 | 0.000 | 0.000 | 0.031 | -0.003 |
-| qwen25vl3b | gqa_eval | 1575 | 0.654 | 0.279 | 0.300 | 0.026 | 0.222 | 0.009 |
+| qwen25vl3b | gqa_eval | 1615 | 0.653 | 0.280 | 0.302 | 0.027 | 0.223 | 0.009 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | pope_eval | 914 | 0.829 | 0.508 | 0.513 | 0.005 | 0.461 | -0.004 |
 | qwen2vl2b | pope_eval | 914 | 0.818 | 0.455 | 0.469 | 0.016 | 0.409 | 0.000 |
