@@ -78,3 +78,6 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   2432/2548  101.6 min
   2464/2548  102.8 min
   2496/2548  104.1 min
+  2528/2548  105.5 min
+  2548/2548  106.2 min
+FINISHED internvl3_8b gqa_eval self

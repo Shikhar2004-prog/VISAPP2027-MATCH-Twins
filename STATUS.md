@@ -1,6 +1,6 @@
-# Status (2026-11-13 15:40 UTC)
+# Status (2026-11-13 15:50 UTC)
 
-**Jobs:** 41 finished (0 failed), 8 running, 37 queued.
+**Jobs:** 41 finished (0 failed), 9 running, 36 queued.
 
 Running now:
 
@@ -12,6 +12,7 @@ Running now:
 - `python 03_probe.py smolvlm256m pope_eval main`
 - `python 03_probe.py qwen25vl3b gqa_eval self`
 - `python 03_probe.py qwen2vl2b gqa_eval self`
+- `python 03_probe.py smolvlm2b gqa_eval main`
 
 ## Training (Qwen2.5-VL-3B, LoRA)
 
@@ -19,7 +20,7 @@ Running now:
 |---|---|---|---|---|
 | qwen25vl3b_cfunk (done) | 1500 | 0.483 | nan | nan |
 | qwen25vl3b_match_m2d25t1 (done) | 1500 | 0.462 | 0.459 | 1.40 |
-| qwen25vl3b_match_m2d5t5 (training) | 1226 | 0.199 | 0.210 | 3.37 |
+| qwen25vl3b_match_m2d5t5 (training) | 1276 | 0.647 | 0.722 | 2.70 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
 | qwen25vl3b_sft_v0 (done) | 1500 | 1.371 | nan | nan |
 
@@ -29,21 +30,22 @@ Running now:
 |---|---|---|---|---|---|---|---|---|
 | internvl3_2b | gqa_eval | 2418 | 0.686 | 0.250 | 0.266 | 0.027 | 0.208 | 0.006 |
 | internvl3_2b | pope_eval | 914 | 0.899 | 0.384 | 0.392 | 0.011 | 0.381 | -0.002 |
-| internvl3_8b | gqa_eval | 1038 | 0.738 | 0.289 | 0.313 | 0.034 | 0.244 | 0.010 |
+| internvl3_8b | gqa_eval | 1234 | 0.729 | 0.282 | 0.306 | 0.034 | 0.237 | 0.009 |
 | internvl3_8b | pope_eval | 914 | 0.949 | 0.329 | 0.334 | 0.004 | 0.324 | -0.001 |
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b+cfunk | gqa_eval | 2418 | 0.653 | 0.377 | 0.579 | 0.213 | 0.322 | 0.194 |
-| qwen25vl3b+cfunk | pope_eval | 318 | 0.940 | 0.387 | 0.821 | 0.484 | 0.261 | 0.412 |
+| qwen25vl3b+cfunk | pope_eval | 401 | 0.935 | 0.362 | 0.810 | 0.501 | 0.243 | 0.417 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
 | qwen25vl3b | pope_eval | 914 | 0.836 | 0.472 | 0.480 | 0.011 | 0.441 | -0.016 |
 | qwen25vl7b | gqa_eval | 2418 | 0.670 | 0.294 | 0.310 | 0.020 | 0.257 | 0.006 |
 | qwen25vl7b | pope_eval | 914 | 0.829 | 0.508 | 0.513 | 0.005 | 0.461 | -0.004 |
 | qwen2vl2b | gqa_eval | 2418 | 0.673 | 0.266 | 0.279 | 0.021 | 0.213 | 0.004 |
 | qwen2vl2b | pope_eval | 914 | 0.818 | 0.455 | 0.469 | 0.016 | 0.409 | 0.000 |
-| qwen3vl4b | gqa_eval | 1656 | 0.686 | 0.285 | 0.300 | 0.017 | 0.271 | 0.002 |
+| qwen3vl4b | gqa_eval | 1896 | 0.687 | 0.289 | 0.303 | 0.016 | 0.276 | 0.001 |
 | qwen3vl4b | pope_eval | 914 | 0.902 | 0.432 | 0.437 | 0.008 | 0.423 | -0.003 |
 | qwen3vl8b | pope_eval | 914 | 0.898 | 0.405 | 0.412 | 0.009 | 0.397 | -0.005 |
-| smolvlm256m | pope_eval | 457 | 0.545 | 0.317 | 0.350 | 0.042 | 0.264 | 0.016 |
+| smolvlm256m | pope_eval | 548 | 0.557 | 0.323 | 0.359 | 0.046 | 0.264 | 0.016 |
+| smolvlm2b | gqa_eval | 203 | 0.488 | 0.143 | 0.182 | 0.054 | 0.096 | 0.013 |
 | smolvlm2b | pope_eval | 914 | 0.674 | 0.411 | 0.491 | 0.088 | 0.272 | 0.067 |
 | smolvlm500m | pope_eval | 914 | 0.720 | 0.388 | 0.412 | 0.026 | 0.340 | 0.006 |
 
@@ -55,12 +57,12 @@ Running now:
 | internvl3_8b | 0.352 | 0.005 | 0.022 |
 | llavaov7b | 0.472 | 0.006 | 0.011 |
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |
-| qwen25vl3b+cfunk | 0.037 | 0.000 | 0.014 |
+| qwen25vl3b+cfunk | 0.043 | 0.000 | 0.012 |
 | qwen25vl7b | 0.619 | 0.008 | 0.012 |
 | qwen2vl2b | 0.574 | 0.024 | 0.017 |
 | qwen3vl4b | 0.484 | 0.012 | 0.012 |
 | qwen3vl8b | 0.459 | 0.010 | 0.013 |
-| smolvlm256m | 0.635 | 0.092 | 0.040 |
+| smolvlm256m | 0.639 | 0.096 | 0.036 |
 | smolvlm2b | 0.729 | 0.140 | 0.003 |
 | smolvlm500m | 0.573 | 0.040 | 0.025 |
 
@@ -68,11 +70,11 @@ Running now:
 
 | model/dataset | op | naive drop | twin DiD | artifact |
 |---|---|---|---|---|
-| internvl3_8b|gqa_eval | gray | 1.460 | 1.381 | 0.079 |
-| internvl3_8b|gqa_eval | black | 1.435 | 1.379 | 0.056 |
-| internvl3_8b|gqa_eval | blur | 1.304 | 1.270 | 0.033 |
-| internvl3_8b|gqa_eval | noise | 1.465 | 1.407 | 0.057 |
-| internvl3_8b|gqa_eval | inpaint | 1.328 | 1.304 | 0.025 |
+| internvl3_8b|gqa_eval | gray | 1.514 | 1.430 | 0.085 |
+| internvl3_8b|gqa_eval | black | 1.497 | 1.436 | 0.061 |
+| internvl3_8b|gqa_eval | blur | 1.357 | 1.312 | 0.045 |
+| internvl3_8b|gqa_eval | noise | 1.505 | 1.436 | 0.069 |
+| internvl3_8b|gqa_eval | inpaint | 1.390 | 1.357 | 0.033 |
 | qwen25vl3b|gqa_eval | gray | 1.280 | 1.276 | 0.004 |
 | qwen25vl3b|gqa_eval | black | 1.315 | 1.301 | 0.014 |
 | qwen25vl3b|gqa_eval | blur | 1.181 | 1.176 | 0.005 |
