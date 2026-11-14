@@ -70,9 +70,12 @@
   4480/10146  81.7 min
   4544/10146  82.5 min
   4608/10146  83.7 min
-kages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
-    return self._call_impl(*args, **kwargs)
-           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  4672/10146  84.5 min
+  4736/10146  85.3 min
+  4800/10146  86.4 min
+  4864/10146  87.6 min
+  4928/10146  88.6 min
+        ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
     return forward_call(*args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
@@ -141,12 +144,12 @@ kages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
   10624/12578  188.9 min
   10688/12578  190.3 min
   10752/12578  191.6 min
+  10816/12578  192.9 min
+  10880/12578  194.2 min
+  10944/12578  195.3 min
+  11008/12578  196.6 min
+  11072/12578  197.7 min
 
-  10880/12578  161.5 min
-  10944/12578  163.4 min
-  11008/12578  165.2 min
-  11072/12578  166.6 min
-  11136/12578  168.4 min
   11200/12578  170.0 min
   11264/12578  171.5 min
   11328/12578  173.3 min
