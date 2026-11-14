@@ -1,0 +1,56 @@
+[internvl3_8b] gqa_dev/self: 629 todo, 0 done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "/storage/shikhar/visapp_pos/code/03_probe.py", line 99, in <module>
+    m = VLM(args.model, adapter=args.adapter)
+  File "/storage/shikhar/visapp_pos/code/vlm.py", line 62, in __init__
+    self.model = AutoModelForImageTextToText.from_pretrained(
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        hf, dtype=dtype, device_map={"": device}, attn_implementation="sdpa")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/auto/auto_factory.py", line 372, in from_pretrained
+    return model_class.from_pretrained(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path, *model_args, config=config, **hub_kwargs, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/modeling_utils.py", line 4109, in from_pretrained
+    load_info = cls._load_pretrained_model(model, state_dict, checkpoint_files, load_config)
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/modeling_utils.py", line 4231, in _load_pretrained_model
+    convert_and_load_state_dict_in_model(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<4 lines>...
+        disk_offload_index=disk_offload_index,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/core_model_loading.py", line 1217, in convert_and_load_state_dict_in_model
+    realized_value, conversion_errors = mapping.convert(
+                                        ~~~~~~~~~~~~~~~^
+        first_param_name,
+        ^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        conversion_errors=conversion_errors,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/core_model_loading.py", line 696, in convert
+    collected_tensors = self.materialize_tensors()
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/core_model_loading.py", line 671, in materialize_tensors
+    tensors = [future.result() for future in tensors]
+               ~~~~~~~~~~~~~^^
+  File "/home/shikhar/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/home/shikhar/miniconda3/lib/python3.13/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/shikhar/miniconda3/lib/python3.13/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/core_model_loading.py", line 818, in _job
+    return _materialize_copy(tensor, device, dtype)
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/core_model_loading.py", line 807, in _materialize_copy
+    tensor = tensor.to(device=device, dtype=dtype)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 26.00 MiB. GPU 0 has a total capacity of 47.53 GiB of which 3.81 MiB is free. Process 3997304 has 27.89 GiB memory in use. Process 4000895 has 8.69 GiB memory in use. Including non-PyTorch memory, this process has 10.93 GiB memory in use. Of the allocated memory 10.66 GiB is allocated by PyTorch, and 17.89 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

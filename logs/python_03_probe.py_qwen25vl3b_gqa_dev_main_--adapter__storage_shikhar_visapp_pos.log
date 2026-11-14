@@ -1,19 +1,7 @@
-[qwen25vl3b+sft] gqa_dev/main: 749 todo, 0 done
+[qwen25vl3b+match_m1d25t1] gqa_dev/main: 173 todo, 576 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  48/749  2.9 min
-  96/749  5.7 min
-  144/749  8.6 min
-  192/749  11.3 min
-  240/749  13.9 min
-  288/749  16.2 min
-  336/749  18.7 min
-  384/749  21.4 min
-  432/749  24.0 min
-  480/749  26.6 min
-  528/749  28.0 min
-  576/749  29.4 min
-  624/749  30.8 min
-  672/749  31.9 min
-  720/749  33.3 min
-  749/749  34.1 min
-FINISHED qwen25vl3b+sft gqa_dev main
+  48/173  2.2 min
+  96/173  4.5 min
+  144/173  6.8 min
+  173/173  8.2 min
+FINISHED qwen25vl3b+match_m1d25t1 gqa_dev main
