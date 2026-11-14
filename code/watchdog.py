@@ -29,6 +29,16 @@ def tag(cmd):
     return re.sub(r"[ /]", "_", cmd)[:80]
 
 
+def tag2(cmd):
+    import hashlib
+    return re.sub(r"[ /]", "_", cmd)[:60] + "_" + hashlib.md5(cmd.encode()).hexdigest()[:8]
+
+
+def logpath(cmd):
+    p2 = f"{L}/{tag2(cmd)}.log"
+    return p2 if os.path.exists(p2) else f"{L}/{tag(cmd)}.log"
+
+
 def qfiles():
     return {os.path.basename(p)[:-4]: p for p in sorted(os.listdir(Q)) for p in [f"{Q}/{p}"] if p.endswith(".txt")}
 
@@ -153,7 +163,7 @@ def cycle():
             continue
         st["handled"].append(key)
         cmd = l.split(": ", 1)[1]
-        lp = f"{L}/{tag(cmd)}.log"
+        lp = logpath(cmd)
         if os.path.exists(lp) and "Traceback" in open(lp, errors="ignore").read():
             n = st["retries"].get(cmd, 0)
             err = [x for x in open(lp, errors="ignore").read().splitlines() if x.strip()][-1][:160]
@@ -165,7 +175,7 @@ def cycle():
                 log(f"CRASH -> NEEDS_FIX: {cmd} | {err}")
     # ---- hangs (no log progress for HANG_MIN minutes)
     for pid, et, cmd in running_cmds():
-        lp = f"{L}/{tag(cmd)}.log"
+        lp = logpath(cmd)
         if et > HANG_MIN * 60 and os.path.exists(lp) and time.time() - os.path.getmtime(lp) > HANG_MIN * 60:
             subprocess.run(["pkill", "-TERM", "-P", str(pid)]); subprocess.run(["kill", "-TERM", str(pid)])
             log(f"HANG ({HANG_MIN} min no log progress) -> killed pid {pid}, requeued on {push_front(cmd)}: {cmd}")
@@ -177,6 +187,9 @@ def cycle():
         busy, alive = busy_queues()
         if n not in alive or n in busy:
             continue                      # only feed queues whose worker exists and is idle
+        gm = re.match(r"gpu(\d)", n)
+        if gm and gpu_free().get(int(gm.group(1)), 0) < 14000:
+            continue                      # not enough free memory on that GPU
         donors = sorted([d for d in names if d != n and (queue_len(d) > 1 or (queue_len(d) == 1 and d in busy))],
                         key=queue_len, reverse=True)
         for d in donors:

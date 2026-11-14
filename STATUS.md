@@ -1,6 +1,6 @@
-# Status (2026-11-14 04:03 UTC)
+# Status (2026-11-14 04:05 UTC)
 
-**Jobs:** 92 finished (3 failed), 15 running, 0 queued.
+**Jobs:** 92 finished (2 failed), 15 running, 3 queued.
 
 Running now:
 
@@ -23,7 +23,6 @@ Running now:
 Failed:
 - `11-14 02:59 END(143) gpu6: bash eval_adapter.sh qwen25vl3b match_m2d1t1 ops`
 - `11-14 04:03 END(99) gpu2: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16`
-- `11-14 04:03 END(0) gpu5: python 03_probe.py qwen25vl3b pope_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt  [Traceback in log]`
 
 ## Training (Qwen2.5-VL-3B, LoRA)
 
@@ -128,11 +127,11 @@ Failed:
 | qwen25vl3b+cfunk|pope_eval | blur | 1.646 | 1.213 | 0.433 |
 | qwen25vl3b+cfunk|pope_eval | noise | 2.846 | 1.360 | 1.486 |
 | qwen25vl3b+cfunk|pope_eval | inpaint | 1.385 | 1.135 | 0.250 |
-| qwen25vl3b+match_m2d1t1|gqa_eval | gray | 4.530 | 4.349 | 0.181 |
-| qwen25vl3b+match_m2d1t1|gqa_eval | black | 4.567 | 4.379 | 0.189 |
-| qwen25vl3b+match_m2d1t1|gqa_eval | blur | 4.427 | 4.285 | 0.141 |
-| qwen25vl3b+match_m2d1t1|gqa_eval | noise | 4.699 | 4.448 | 0.251 |
-| qwen25vl3b+match_m2d1t1|gqa_eval | inpaint | 3.763 | 3.663 | 0.101 |
+| qwen25vl3b+match_m2d1t1|gqa_eval | gray | 4.608 | 4.433 | 0.175 |
+| qwen25vl3b+match_m2d1t1|gqa_eval | black | 4.632 | 4.443 | 0.188 |
+| qwen25vl3b+match_m2d1t1|gqa_eval | blur | 4.448 | 4.295 | 0.153 |
+| qwen25vl3b+match_m2d1t1|gqa_eval | noise | 4.730 | 4.499 | 0.231 |
+| qwen25vl3b+match_m2d1t1|gqa_eval | inpaint | 3.842 | 3.731 | 0.111 |
 | qwen25vl3b+match_m2d1t1|pope_eval | gray | 3.167 | 2.957 | 0.210 |
 | qwen25vl3b+match_m2d1t1|pope_eval | black | 2.630 | 2.441 | 0.190 |
 | qwen25vl3b+match_m2d1t1|pope_eval | blur | 2.763 | 2.697 | 0.066 |
