@@ -23,14 +23,14 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   1056/2808  153.7 min
   1104/2808  158.3 min
   1152/2808  161.2 min
-  1200/2760  161.9 min
-1248/2616  162.4 min
-  1296/2616  169.8 min
-  1344/2616  179.0 min
-  1392/2616  185.5 min
-  1440/2616  191.3 min
-  1488/2616  198.0 min
-  1536/2616  203.6 min
+  1200/2808  163.1 min
+  1248/2808  165.4 min
+  1296/2808  167.8 min
+  1344/2808  170.0 min
+  1392/2808  172.0 min
+  1440/2808  173.5 min
+  1488/2760  174.0 min
+1536/2616  203.6 min
   1584/2616  211.6 min
   1632/2616  217.8 min
   1680/2616  223.7 min
@@ -48,3 +48,10 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   2256/2616  267.3 min
   2304/2616  269.0 min
   2352/2616  270.4 min
+  2400/2616  272.2 min
+  2448/2616  274.0 min
+  2496/2616  276.0 min
+  2544/2616  278.2 min
+  2592/2616  279.9 min
+  2616/2616  280.8 min
+FINISHED qwen25vl3b+match_m2d1t1 gqa_eval main
