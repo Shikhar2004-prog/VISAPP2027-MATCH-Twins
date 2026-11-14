@@ -1,9 +1,1 @@
-Traceback (most recent call last):
-  File "/storage/shikhar/visapp_pos/code/09_tables.py", line 150, in <module>
-    pope_table(); ops_table(); main_table(); train_table(); audit_table()
-                                             ~~~~~~~~~~~^^
-  File "/storage/shikhar/visapp_pos/code/09_tables.py", line 104, in train_table
-    std.append(f"{100 * sum(r['O']['c'] for r in R) / len(R):.1f}")
-                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~
-ZeroDivisionError: division by zero
 pages: 12

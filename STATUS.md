@@ -1,4 +1,4 @@
-# Status (2026-11-14 03:01 UTC)
+# Status (2026-11-14 03:09 UTC)
 
 **Jobs:** 85 finished (1 failed), 12 running, 2 queued.
 
@@ -25,12 +25,12 @@ Failed:
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
 | qwen25vl3b_cfunk (done) | 1500 | 0.483 | nan | nan |
-| qwen25vl3b_maskaug (training) | 1351 | 0.635 | 0.767 | nan |
+| qwen25vl3b_maskaug (training) | 1426 | 0.746 | 0.656 | nan |
 | qwen25vl3b_match_m1d25t1 (done) | 1500 | 0.535 | 0.436 | 1.74 |
 | qwen25vl3b_match_m2d1t1 (done) | 1500 | 0.437 | 0.372 | 5.22 |
 | qwen25vl3b_match_m2d25t1 (done) | 1500 | 0.462 | 0.459 | 1.40 |
 | qwen25vl3b_match_m2d5t5 (done) | 1500 | 0.434 | 1.231 | 3.55 |
-| qwen25vl3b_match_nt (training) | 1126 | 0.710 | nan | 13.87 |
+| qwen25vl3b_match_nt (training) | 1151 | 0.169 | nan | 6.40 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
 | qwen25vl3b_naive (done) | 1500 | 0.456 | nan | 12.61 |
 | qwen25vl3b_sft (done) | 1500 | 0.465 | nan | nan |
@@ -48,12 +48,12 @@ Failed:
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b+cfunk | gqa_eval | 2418 | 0.653 | 0.377 | 0.579 | 0.213 | 0.322 | 0.194 |
 | qwen25vl3b+cfunk | pope_eval | 914 | 0.941 | 0.367 | 0.828 | 0.514 | 0.243 | 0.430 |
-| qwen25vl3b+match_m2d1t1 | gqa_eval | 322 | 0.649 | 0.469 | 0.509 | 0.043 | 0.470 | 0.024 |
-| qwen25vl3b+match_m2d1t1 | pope_eval | 200 | 0.870 | 0.695 | 0.740 | 0.050 | 0.608 | 0.064 |
+| qwen25vl3b+match_m2d1t1 | gqa_eval | 362 | 0.649 | 0.461 | 0.500 | 0.041 | 0.457 | 0.028 |
+| qwen25vl3b+match_m2d1t1 | pope_eval | 237 | 0.878 | 0.692 | 0.738 | 0.051 | 0.612 | 0.062 |
 | qwen25vl3b+match_m2d5t5 | gqa_eval | 2418 | 0.681 | 0.452 | 0.511 | 0.063 | 0.420 | 0.056 |
 | qwen25vl3b+match_m2d5t5 | pope_eval | 914 | 0.906 | 0.671 | 0.728 | 0.066 | 0.588 | 0.062 |
 | qwen25vl3b+naive | gqa_eval | 2418 | 0.658 | 0.002 | 0.637 | 0.655 | -0.015 | 0.656 |
-| qwen25vl3b+naive | pope_eval | 794 | 0.926 | 0.026 | 0.825 | 0.877 | -0.044 | 0.823 |
+| qwen25vl3b+naive | pope_eval | 810 | 0.926 | 0.026 | 0.825 | 0.878 | -0.045 | 0.823 |
 | qwen25vl3b+sft | gqa_eval | 2418 | 0.672 | 0.214 | 0.230 | 0.019 | 0.188 | 0.003 |
 | qwen25vl3b+sft | pope_eval | 914 | 0.973 | 0.152 | 0.155 | 0.003 | 0.184 | -0.005 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
@@ -64,6 +64,7 @@ Failed:
 | qwen2vl2b | pope_eval | 914 | 0.818 | 0.455 | 0.469 | 0.016 | 0.409 | 0.000 |
 | qwen3vl4b | gqa_eval | 2418 | 0.703 | 0.283 | 0.297 | 0.016 | 0.268 | 0.001 |
 | qwen3vl4b | pope_eval | 914 | 0.902 | 0.432 | 0.437 | 0.008 | 0.423 | -0.003 |
+| qwen3vl8b | gqa_eval | 27 | 0.630 | 0.222 | 0.222 | 0.000 | 0.166 | -0.005 |
 | qwen3vl8b | pope_eval | 914 | 0.898 | 0.405 | 0.412 | 0.009 | 0.397 | -0.005 |
 | smolvlm256m | gqa_eval | 2418 | 0.340 | 0.099 | 0.143 | 0.058 | 0.070 | 0.016 |
 | smolvlm256m | pope_eval | 914 | 0.563 | 0.317 | 0.357 | 0.053 | 0.264 | 0.017 |
@@ -81,7 +82,7 @@ Failed:
 | llavaov7b | 0.472 | 0.006 | 0.011 |
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |
 | qwen25vl3b+cfunk | 0.037 | 0.002 | 0.012 |
-| qwen25vl3b+match_m2d1t1 | 0.851 | 0.084 | 0.019 |
+| qwen25vl3b+match_m2d1t1 | 0.841 | 0.080 | 0.018 |
 | qwen25vl3b+match_m2d5t5 | 0.803 | 0.089 | 0.015 |
 | qwen25vl3b+naive | 0.891 | 0.930 | 0.001 |
 | qwen25vl3b+sft | 0.160 | 0.003 | 0.192 |
@@ -127,11 +128,11 @@ Failed:
 | qwen25vl3b+match_m2d1t1|gqa_eval | blur | 4.771 | 4.515 | 0.256 |
 | qwen25vl3b+match_m2d1t1|gqa_eval | noise | 5.068 | 4.682 | 0.386 |
 | qwen25vl3b+match_m2d1t1|gqa_eval | inpaint | 4.242 | 4.084 | 0.158 |
-| qwen25vl3b+match_m2d1t1|pope_eval | gray | 2.806 | 2.614 | 0.192 |
-| qwen25vl3b+match_m2d1t1|pope_eval | black | 2.459 | 2.294 | 0.166 |
-| qwen25vl3b+match_m2d1t1|pope_eval | blur | 2.303 | 2.248 | 0.054 |
-| qwen25vl3b+match_m2d1t1|pope_eval | noise | 2.779 | 2.586 | 0.193 |
-| qwen25vl3b+match_m2d1t1|pope_eval | inpaint | 2.204 | 2.180 | 0.025 |
+| qwen25vl3b+match_m2d1t1|pope_eval | gray | 2.930 | 2.790 | 0.140 |
+| qwen25vl3b+match_m2d1t1|pope_eval | black | 2.509 | 2.336 | 0.174 |
+| qwen25vl3b+match_m2d1t1|pope_eval | blur | 2.560 | 2.514 | 0.046 |
+| qwen25vl3b+match_m2d1t1|pope_eval | noise | 3.020 | 2.847 | 0.173 |
+| qwen25vl3b+match_m2d1t1|pope_eval | inpaint | 2.680 | 2.654 | 0.026 |
 | qwen25vl3b+match_m2d5t5|gqa_eval | gray | 4.163 | 3.920 | 0.242 |
 | qwen25vl3b+match_m2d5t5|gqa_eval | black | 4.139 | 3.905 | 0.234 |
 | qwen25vl3b+match_m2d5t5|gqa_eval | blur | 4.022 | 3.808 | 0.214 |
