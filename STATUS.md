@@ -1,31 +1,36 @@
-# Status (2026-11-14 02:29 UTC)
+# Status (2026-11-14 03:00 UTC)
 
-**Jobs:** 82 finished (0 failed), 10 running, 4 queued.
+**Jobs:** 85 finished (1 failed), 12 running, 2 queued.
 
 Running now:
 
-- `bash eval_adapter.sh qwen25vl3b naive`
 - `python 04_match.py qwen25vl3b match_nt --steps 1500 --gc 1`
 - `python 03_probe.py llavaov7b gqa_eval main --bs 8`
 - `python 04_match.py qwen25vl3b maskaug --steps 1500 --gc 1`
-- `bash eval_adapter.sh qwen25vl3b match_m2d1t1 ops`
 - `python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d1t1 --tag match_m2d1t1 --bs 16`
 - `python 03_probe.py qwen25vl3b gqa_eval ops --n 600 --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d1t1 --tag match_m2d1t1`
 - `python 03_probe.py qwen25vl3b pope_eval ops --n 600 --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d1t1 --tag match_m2d1t1`
 - `python 03_probe.py qwen25vl3b pope_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d1t1 --tag match_m2d1t1`
 - `python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d1t1 --tag match_m2d1t1 --bs 16`
+- `python 03_probe.py qwen25vl3b gqa_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d1t1 --tag match_m2d1t1`
+- `python 03_probe.py qwen3vl8b gqa_eval main --bs 8`
+- `python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_naive --tag naive --bs 16`
+- `python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_naive --tag naive --bs 16`
+
+Failed:
+- `11-14 02:59 END(143) gpu6: bash eval_adapter.sh qwen25vl3b match_m2d1t1 ops`
 
 ## Training (Qwen2.5-VL-3B, LoRA)
 
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
 | qwen25vl3b_cfunk (done) | 1500 | 0.483 | nan | nan |
-| qwen25vl3b_maskaug (training) | 951 | 0.346 | 0.214 | nan |
+| qwen25vl3b_maskaug (training) | 1351 | 0.635 | 0.767 | nan |
 | qwen25vl3b_match_m1d25t1 (done) | 1500 | 0.535 | 0.436 | 1.74 |
 | qwen25vl3b_match_m2d1t1 (done) | 1500 | 0.437 | 0.372 | 5.22 |
 | qwen25vl3b_match_m2d25t1 (done) | 1500 | 0.462 | 0.459 | 1.40 |
 | qwen25vl3b_match_m2d5t5 (done) | 1500 | 0.434 | 1.231 | 3.55 |
-| qwen25vl3b_match_nt (training) | 851 | 0.624 | nan | 4.75 |
+| qwen25vl3b_match_nt (training) | 1101 | 0.665 | nan | 10.03 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
 | qwen25vl3b_naive (done) | 1500 | 0.456 | nan | 12.61 |
 | qwen25vl3b_sft (done) | 1500 | 0.465 | nan | nan |
@@ -39,14 +44,16 @@ Running now:
 | internvl3_2b | pope_eval | 914 | 0.899 | 0.384 | 0.392 | 0.011 | 0.381 | -0.002 |
 | internvl3_8b | gqa_eval | 2418 | 0.742 | 0.256 | 0.275 | 0.027 | 0.226 | 0.006 |
 | internvl3_8b | pope_eval | 914 | 0.949 | 0.329 | 0.334 | 0.004 | 0.324 | -0.001 |
-| llavaov7b | gqa_eval | 297 | 0.764 | 0.290 | 0.296 | 0.013 | 0.239 | -0.000 |
+| llavaov7b | gqa_eval | 403 | 0.749 | 0.283 | 0.288 | 0.012 | 0.236 | -0.000 |
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b+cfunk | gqa_eval | 2418 | 0.653 | 0.377 | 0.579 | 0.213 | 0.322 | 0.194 |
 | qwen25vl3b+cfunk | pope_eval | 914 | 0.941 | 0.367 | 0.828 | 0.514 | 0.243 | 0.430 |
+| qwen25vl3b+match_m2d1t1 | gqa_eval | 322 | 0.649 | 0.469 | 0.509 | 0.043 | 0.470 | 0.024 |
+| qwen25vl3b+match_m2d1t1 | pope_eval | 181 | 0.878 | 0.702 | 0.746 | 0.050 | 0.607 | 0.065 |
 | qwen25vl3b+match_m2d5t5 | gqa_eval | 2418 | 0.681 | 0.452 | 0.511 | 0.063 | 0.420 | 0.056 |
 | qwen25vl3b+match_m2d5t5 | pope_eval | 914 | 0.906 | 0.671 | 0.728 | 0.066 | 0.588 | 0.062 |
 | qwen25vl3b+naive | gqa_eval | 2418 | 0.658 | 0.002 | 0.637 | 0.655 | -0.015 | 0.656 |
-| qwen25vl3b+naive | pope_eval | 570 | 0.912 | 0.021 | 0.814 | 0.870 | -0.053 | 0.819 |
+| qwen25vl3b+naive | pope_eval | 794 | 0.926 | 0.026 | 0.825 | 0.877 | -0.044 | 0.823 |
 | qwen25vl3b+sft | gqa_eval | 2418 | 0.672 | 0.214 | 0.230 | 0.019 | 0.188 | 0.003 |
 | qwen25vl3b+sft | pope_eval | 914 | 0.973 | 0.152 | 0.155 | 0.003 | 0.184 | -0.005 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
@@ -74,8 +81,9 @@ Running now:
 | llavaov7b | 0.472 | 0.006 | 0.011 |
 | qwen25vl3b | 0.575 | 0.017 | 0.039 |
 | qwen25vl3b+cfunk | 0.037 | 0.002 | 0.012 |
+| qwen25vl3b+match_m2d1t1 | 0.849 | 0.088 | 0.018 |
 | qwen25vl3b+match_m2d5t5 | 0.803 | 0.089 | 0.015 |
-| qwen25vl3b+naive | 0.892 | 0.937 | 0.001 |
+| qwen25vl3b+naive | 0.891 | 0.930 | 0.001 |
 | qwen25vl3b+sft | 0.160 | 0.003 | 0.192 |
 | qwen25vl7b | 0.619 | 0.008 | 0.012 |
 | qwen2vl2b | 0.574 | 0.024 | 0.017 |
@@ -114,6 +122,16 @@ Running now:
 | qwen25vl3b+cfunk|pope_eval | blur | 1.646 | 1.213 | 0.433 |
 | qwen25vl3b+cfunk|pope_eval | noise | 2.846 | 1.360 | 1.486 |
 | qwen25vl3b+cfunk|pope_eval | inpaint | 1.385 | 1.135 | 0.250 |
+| qwen25vl3b+match_m2d1t1|gqa_eval | gray | 4.947 | 4.605 | 0.343 |
+| qwen25vl3b+match_m2d1t1|gqa_eval | black | 4.877 | 4.509 | 0.368 |
+| qwen25vl3b+match_m2d1t1|gqa_eval | blur | 4.771 | 4.515 | 0.256 |
+| qwen25vl3b+match_m2d1t1|gqa_eval | noise | 5.068 | 4.682 | 0.386 |
+| qwen25vl3b+match_m2d1t1|gqa_eval | inpaint | 4.242 | 4.084 | 0.158 |
+| qwen25vl3b+match_m2d1t1|pope_eval | gray | 2.806 | 2.614 | 0.192 |
+| qwen25vl3b+match_m2d1t1|pope_eval | black | 2.459 | 2.294 | 0.166 |
+| qwen25vl3b+match_m2d1t1|pope_eval | blur | 2.303 | 2.248 | 0.054 |
+| qwen25vl3b+match_m2d1t1|pope_eval | noise | 2.779 | 2.586 | 0.193 |
+| qwen25vl3b+match_m2d1t1|pope_eval | inpaint | 2.204 | 2.180 | 0.025 |
 | qwen25vl3b+match_m2d5t5|gqa_eval | gray | 4.163 | 3.920 | 0.242 |
 | qwen25vl3b+match_m2d5t5|gqa_eval | black | 4.139 | 3.905 | 0.234 |
 | qwen25vl3b+match_m2d5t5|gqa_eval | blur | 4.022 | 3.808 | 0.214 |

@@ -1,2 +1,12 @@
 [qwen25vl3b+match_m2d1t1] pope_eval/main: 2189 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  48/2189  3.3 min
+  96/2189  6.5 min
+  144/2189  9.5 min
+  192/2189  12.8 min
+  240/2189  16.1 min
+  288/2189  19.2 min
+  336/2189  22.1 min
+  384/2189  25.3 min
+  432/2189  28.4 min
+  480/2189  31.5 min

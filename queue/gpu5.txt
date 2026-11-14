@@ -1,1 +1,0 @@
-python 03_probe.py qwen3vl8b gqa_eval main --bs 8

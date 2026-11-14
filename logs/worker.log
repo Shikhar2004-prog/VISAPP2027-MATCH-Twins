@@ -186,3 +186,11 @@
 11-14 02:28 START gpu7: python 03_probe.py qwen25vl3b pope_eval ops --n 600 --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d1t1 --tag match_m2d1t1
 11-14 02:28 START gpu6: python 03_probe.py qwen25vl3b pope_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d1t1 --tag match_m2d1t1
 11-14 02:28 START gpu6: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d1t1 --tag match_m2d1t1 --bs 16
+11-14 02:59 END(143) gpu6: bash eval_adapter.sh qwen25vl3b match_m2d1t1 ops
+11-14 02:59 START gpu6: python 03_probe.py qwen25vl3b gqa_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d1t1 --tag match_m2d1t1
+11-14 03:00 END(0) gpu5: bash eval_adapter.sh qwen25vl3b naive
+11-14 03:00 START gpu5: python 03_probe.py qwen3vl8b gqa_eval main --bs 8
+11-14 03:00 START gpu4: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_naive --tag naive --bs 16
+11-14 03:00 END(0) gpu5: python 03_probe.py qwen3vl8b gqa_eval main --bs 8
+11-14 03:00 START gpu4: python 03_probe.py qwen3vl8b gqa_eval main --bs 8
+11-14 03:00 START gpu4: python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_naive --tag naive --bs 16
