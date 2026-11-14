@@ -13,4 +13,23 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   704/2096  3.5 min
   768/2096  3.8 min
   832/2096  4.2 min
-  896/2096  4.2 min
+  896/2096  4.5 min
+  960/2096  4.7 min
+  1024/2096  5.0 min
+  1088/2097  5.7 min
+  1152/2097  6.1 min
+  1216/2097  6.4 min
+  1280/2097  6.7 min
+  1344/2097  7.0 min
+  1408/2097  7.4 min
+  1472/2097  7.7 min
+  1536/2097  8.0 min
+  1600/2097  8.2 min
+  1664/2097  8.5 min
+  1728/2097  8.8 min
+  1792/2097  9.1 min
+  1856/2097  9.4 min
+  1920/2097  9.8 min
+  1984/2097  10.1 min   2048/2097  10.3 min
+  2097/2097  10.5 min
+FINISHED qwen25vl3b+maskaug gqa_testdev plain

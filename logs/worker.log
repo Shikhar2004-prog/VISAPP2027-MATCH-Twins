@@ -252,3 +252,9 @@
 11-14 12:32 START gpu5: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 3 --nshard 6
 11-14 12:32 START gpu6: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 4 --nshard 6
 11-14 12:32 START gpu4: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 2 --nshard 6
+11-14 12:42 END(0) gpu4: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 2 --nshard 6
+11-14 12:42 END(0) gpu7: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 5 --nshard 6
+11-14 12:42 END(0) gpu6: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 4 --nshard 6
+11-14 12:42 END(0) gpu5: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 3 --nshard 6
+11-14 12:43 END(0) gpu2: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 0 --nshard 6
+11-14 12:43 END(0) gpu3: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 1 --nshard 6

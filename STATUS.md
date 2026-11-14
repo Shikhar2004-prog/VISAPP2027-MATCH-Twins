@@ -1,15 +1,6 @@
-# Status (2026-11-14 12:37 UTC)
+# Status (2026-11-14 12:45 UTC)
 
-**Jobs:** 107 finished (3 failed), 6 running, 0 queued.
-
-Running now:
-
-- `python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 1 --nshard 6`
-- `python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 5 --nshard 6`
-- `python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 0 --nshard 6`
-- `python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 3 --nshard 6`
-- `python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 4 --nshard 6`
-- `python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16 --shard 2 --nshard 6`
+**Jobs:** 113 finished (3 failed), 0 running, 0 queued.
 
 Failed:
 - `11-14 02:59 END(143) gpu6: bash eval_adapter.sh qwen25vl3b match_m2d1t1 ops`
