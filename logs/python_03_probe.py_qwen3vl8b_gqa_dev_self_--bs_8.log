@@ -12,3 +12,12 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   320/629  5.2 min
   352/629  5.7 min
   384/629  6.3 min
+  416/629  6.8 min
+  448/629  7.3 min
+  480/629  7.8 min
+  512/629  8.3 min
+  544/629  8.8 min
+  576/629  9.3 min
+  608/629  9.7 min
+  629/629  10.1 min
+FINISHED qwen3vl8b gqa_dev self

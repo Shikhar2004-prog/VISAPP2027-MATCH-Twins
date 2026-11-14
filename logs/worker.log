@@ -179,3 +179,4 @@
 11-14 01:29 END(0) gpu4: python 03_probe.py internvl3_8b gqa_dev self --bs 8
 11-14 02:01 END(0) gpu4: bash eval_adapter.sh qwen25vl3b match_m2d5t5 ops
 11-14 02:01 START gpu4: python 03_probe.py qwen3vl8b gqa_dev self --bs 8
+11-14 02:11 END(0) gpu4: python 03_probe.py qwen3vl8b gqa_dev self --bs 8
