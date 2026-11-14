@@ -1,12 +1,11 @@
-# Status (2026-11-14 08:05 UTC)
+# Status (2026-11-14 08:15 UTC)
 
-**Jobs:** 106 finished (2 failed), 4 running, 0 queued.
+**Jobs:** 106 finished (2 failed), 3 running, 0 queued.
 
 Running now:
 
 - `python 03_probe.py llavaov7b gqa_eval main --bs 8`
 - `python 03_probe.py qwen25vl3b gqa_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug`
-- `python 03_probe.py qwen25vl3b pope_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt`
 - `python 03_probe.py qwen25vl3b gqa_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt`
 
 Failed:
@@ -37,18 +36,18 @@ Failed:
 | internvl3_2b | pope_eval | 914 | 0.899 | 0.384 | 0.392 | 0.011 | 0.381 | -0.002 |
 | internvl3_8b | gqa_eval | 2418 | 0.742 | 0.256 | 0.275 | 0.027 | 0.226 | 0.006 |
 | internvl3_8b | pope_eval | 914 | 0.949 | 0.329 | 0.334 | 0.004 | 0.324 | -0.001 |
-| llavaov7b | gqa_eval | 1152 | 0.716 | 0.282 | 0.290 | 0.013 | 0.234 | 0.002 |
+| llavaov7b | gqa_eval | 1207 | 0.712 | 0.280 | 0.288 | 0.013 | 0.234 | 0.003 |
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b+cfunk | gqa_eval | 2418 | 0.653 | 0.377 | 0.579 | 0.213 | 0.322 | 0.194 |
 | qwen25vl3b+cfunk | pope_eval | 914 | 0.941 | 0.367 | 0.828 | 0.514 | 0.243 | 0.430 |
-| qwen25vl3b+maskaug | gqa_eval | 2109 | 0.586 | 0.189 | 0.213 | 0.030 | 0.194 | 0.003 |
+| qwen25vl3b+maskaug | gqa_eval | 2370 | 0.611 | 0.191 | 0.213 | 0.028 | 0.189 | 0.003 |
 | qwen25vl3b+maskaug | pope_eval | 914 | 0.952 | 0.149 | 0.153 | 0.010 | 0.179 | -0.005 |
 | qwen25vl3b+match_m2d1t1 | gqa_eval | 2418 | 0.672 | 0.463 | 0.522 | 0.065 | 0.444 | 0.051 |
 | qwen25vl3b+match_m2d1t1 | pope_eval | 914 | 0.885 | 0.693 | 0.736 | 0.047 | 0.610 | 0.056 |
 | qwen25vl3b+match_m2d5t5 | gqa_eval | 2418 | 0.681 | 0.452 | 0.511 | 0.063 | 0.420 | 0.056 |
 | qwen25vl3b+match_m2d5t5 | pope_eval | 914 | 0.906 | 0.671 | 0.728 | 0.066 | 0.588 | 0.062 |
-| qwen25vl3b+match_nt | gqa_eval | 2014 | 0.638 | 0.147 | 0.617 | 0.479 | 0.172 | 0.423 |
-| qwen25vl3b+match_nt | pope_eval | 870 | 0.891 | 0.218 | 0.834 | 0.648 | 0.191 | 0.594 |
+| qwen25vl3b+match_nt | gqa_eval | 2249 | 0.659 | 0.155 | 0.637 | 0.492 | 0.177 | 0.441 |
+| qwen25vl3b+match_nt | pope_eval | 914 | 0.895 | 0.220 | 0.841 | 0.652 | 0.194 | 0.597 |
 | qwen25vl3b+naive | gqa_eval | 2418 | 0.658 | 0.002 | 0.637 | 0.655 | -0.015 | 0.656 |
 | qwen25vl3b+naive | pope_eval | 914 | 0.926 | 0.023 | 0.829 | 0.883 | -0.046 | 0.830 |
 | qwen25vl3b+sft | gqa_eval | 2418 | 0.672 | 0.214 | 0.230 | 0.019 | 0.188 | 0.003 |
@@ -82,7 +81,7 @@ Failed:
 | qwen25vl3b+maskaug | 0.160 | 0.005 | 0.169 |
 | qwen25vl3b+match_m2d1t1 | 0.832 | 0.071 | 0.019 |
 | qwen25vl3b+match_m2d5t5 | 0.803 | 0.089 | 0.015 |
-| qwen25vl3b+match_nt | 0.937 | 0.719 | 0.000 |
+| qwen25vl3b+match_nt | 0.940 | 0.720 | 0.000 |
 | qwen25vl3b+naive | 0.896 | 0.936 | 0.001 |
 | qwen25vl3b+sft | 0.160 | 0.003 | 0.192 |
 | qwen25vl7b | 0.619 | 0.008 | 0.012 |
