@@ -12,3 +12,5 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   480/600  151.6 min
   528/600  175.6 min
   576/600  198.0 min
+  600/600  212.4 min
+FINISHED qwen25vl3b+match_m2d1t1 pope_eval ops
