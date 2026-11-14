@@ -10,12 +10,12 @@ Objective & Acc & naive ECA & ECA & fragile & artifact & GQA test-dev & POPE \\
 \midrule
 Base (no fine-tuning) & .672 & .299 & \textbf{.276} & .029 & +0.010 & 60.4 & 86.6 \\
 SFT & .672 & .230 & \textbf{.214} & .019 & +0.003 & 58.1 & 67.4 \\
-Mask-Aug$^\dagger$ & .610 & .220 & \textbf{.195} & .033 & -0.009 & -- & -- \\
+Mask-Aug$^\dagger$ & .599 & .218 & \textbf{.190} & .035 & -0.007 & -- & -- \\
 CF-Unknown (DeFacto-style) & .653 & .579 & \textbf{.377} & .213 & +0.194 & 57.3 & 75.5 \\
-Naive margin & .658 & .637 & \textbf{.002} & .655 & +0.656 & -- & -- \\
-MATCH w/o twin CE$^\dagger$ & .675 & .650 & \textbf{.187} & .473 & +0.409 & -- & -- \\
+Naive margin & .658 & .637 & \textbf{.002} & .655 & +0.656 & -- & 84.6 \\
+MATCH w/o twin CE$^\dagger$ & .676 & .651 & \textbf{.199} & .461 & +0.416 & -- & -- \\
 MATCH, $\lambda_D{=}0.5$ (sensitivity) & .681 & .511 & \textbf{.452} & .063 & +0.056 & 59.2 & 87.8 \\
-MATCH (ours, dev-selected)$^\dagger$ & .642 & .505 & \textbf{.450} & .058 & +0.047 & -- & 86.9 \\
+MATCH (ours, dev-selected)$^\dagger$ & .641 & .506 & \textbf{.451} & .058 & +0.048 & -- & 86.9 \\
 \bottomrule
 \end{tabular}
 \end{table*}

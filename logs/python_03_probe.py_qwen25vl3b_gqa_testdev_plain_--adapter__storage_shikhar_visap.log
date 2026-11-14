@@ -7,10 +7,16 @@
   448/10146  8.5 min
   512/10146  10.0 min
   576/10146  11.5 min
-~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
-    return func(*args, **kwargs)
-  File "/storage/shikhar/visapp_pos/code/vlm.py", line 101, in generate
+  640/10146  12.7 min
+  704/10146  13.8 min
+  768/10146  15.1 min
+  832/10146  16.3 min
+  896/10146  17.3 min
+  960/10146  18.3 min
+  1024/10146  19.4 min
+  1088/10146  20.9 min
+  1152/10146  22.1 min
+ile "/storage/shikhar/visapp_pos/code/vlm.py", line 101, in generate
     out = self.model.generate(**enc, max_new_tokens=max_new_tokens, do_sample=False,
                               num_beams=1, pad_token_id=self.tok.pad_token_id)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/peft/peft_model.py", line 1012, in generate
@@ -52,8 +58,14 @@
   7616/12578  117.0 min
   7680/12578  118.3 min
   7744/12578  119.8 min
-ges/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1308, in forward
-    image_embeds = self.get_image_features(pixel_values, image_grid_thw, return_dict=True).pooler_output
+  7808/12578  121.3 min
+  7872/12578  122.8 min
+  7936/12578  124.2 min
+  8000/12578  125.6 min
+  8064/12578  126.9 min
+  8128/12578  128.5 min
+  8192/12578  129.9 min
+rue).pooler_output
                    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
     output = func(self, *args, **kwargs)
@@ -67,9 +79,14 @@ ges/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1308, in forwar
   10304/12578  149.1 min
   10368/12578  150.2 min
   10432/12578  151.1 min
-e 1762, in _call_impl
-    return forward_call(*args, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 1002, in wrapper
+  10496/12578  152.4 min
+  10560/12578  154.2 min
+  10624/12578  155.4 min
+  10688/12578  157.1 min
+  10752/12578  158.8 min
+  10816/12578  160.4 min
+  10880/12578  161.5 min
+per
     outputs = func(self, *args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 472, in forward
     hidden_states = blk(
