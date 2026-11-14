@@ -7,7 +7,7 @@
 \label{sec:acc}
 \noindent Table~\ref{tab:main} and Figure~\ref{fig:decomp} separate how often a model is right from how often it is right \emph{because of the evidence}. On GQA, Qwen2.5-VL-3B answers 67.2\% of evidence-necessary questions correctly, but only 27.6\% are evidence-contingent: 41\% of its correct answers fail when the referenced objects are removed and survive when an identical mask is placed elsewhere. The rest survive evidence removal, so they come from context or the language prior. Across all eleven models only 29--44\% of correct GQA answers are evidence-contingent. On POPE, where the evidence is a single object category, the share ranges from 35\% to 61\%.
 
-Accuracy and grounding do not rank models the same way; they rank them in \emph{opposite} order. On POPE the Spearman correlation between a model's accuracy and its grounded share is $\rho={-}0.79$ ($p{=}0.004$, eleven models), and on GQA $\rho={-}0.78$ ($p{=}0.02$) among the eight models of 2B parameters or more (the SmolVLMs are weak on both axes). The most accurate model, InternVL3-8B (.949 on POPE, .742 on GQA), has the lowest grounded share on both datasets (35\%): after the queried object is erased it still answers ``yes'' in 65\% of the cases, against 38\% for Qwen2.5-VL-7B. A higher benchmark score therefore does not imply more use of the evidence.
+Accuracy and grounding do not rank models the same way; they rank them in \emph{opposite} order. On POPE the Spearman correlation between a model's accuracy and its grounded share is $\rho={-}0.75$ ($p{=}0.008$, eleven models), and on GQA $\rho={-}0.81$ ($p{=}0.015$) among the eight models of 2B parameters or more (the SmolVLMs are weak on both axes; Figure~\ref{fig:summary}a). The most accurate model, InternVL3-8B (.949 on POPE, .742 on GQA), has the lowest grounded share on both datasets (35\%): after the queried object is erased it still answers ``yes'' in 65\% of the cases, against 38\% for Qwen2.5-VL-7B. A higher benchmark score therefore does not imply more use of the evidence.
 
 \begin{figure}[!b]
 \centering
@@ -15,6 +15,13 @@ Accuracy and grounding do not rank models the same way; they rank them in \emph{
 \caption{Qwen2.5-VL-3B on GQA-Evidence. (a) The gap between accuracy and ECA is largest for \emph{choose} questions (two options are named in the question). (b) Grounding rises with evidence size, while accuracy is flat; the band is a 95\% bootstrap interval.}
 \label{fig:bytype}
 \end{figure}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/summary.pdf}
+\caption{\textbf{Two summary views.} (a) Across pretrained VLMs, accuracy and the share of correct answers that depend on the evidence are \emph{anti}-correlated (dashed: least-squares fit over the filled points). (b) Fine-tuning objectives on GQA-Evidence: each arrow goes from the grounding a naive masking analysis reports (hollow) to the twin-corrected ECA (filled). Objectives that can be satisfied by detecting masks lose most of their apparent gain; MATCH keeps it at base-level accuracy.}
+\label{fig:summary}
+\end{figure*}
 
 Figure~\ref{fig:bytype} locates the gap. \emph{Choose} questions (``Is the cup red or blue?'') reach 86\% accuracy but only a quarter of those answers depend on the evidence, while open \emph{query} questions are less accurate but twice as often grounded. Grounding also increases monotonically with the evidence area, from .20 for objects under 4\% of the image to .37 above 20\%, whereas accuracy stays flat. Small objects are answered as often, but more often without looking.
 
@@ -55,6 +62,8 @@ Figure~\ref{fig:bytype} locates the gap. \emph{Choose} questions (``Is the cup r
 \label{sec:qual}
 \noindent Figure~\ref{fig:qual} shows real Qwen2.5-VL-3B outputs for the four cells of the ECA decomposition. In the \emph{grounded} case, masking the laptop turns the answer into ``phone'' (the model's no-image guess), while a twin over the wall leaves it intact. In the \emph{shortcut} case the dog is masked, but the sofa context and the silhouette keep the answer at ``dog''. The \emph{fragile} case is the one a naive analysis misreads: the answer flips from ``black'' to ``red'' when the door is masked, which looks like evidence use, but it flips identically when an equal-sized region of the rider's leg is masked. Here the mask, not the missing door, changes the answer. Finally, the \emph{prior} case is answered correctly even without any image. Only the first case should count as visual understanding, and only the twin separates it from the third.
 
+\noindent\textbf{How often does each case occur?} Counting the four cells over all evidence-necessary GQA items makes the pattern quantitative. For Qwen2.5-VL-3B, the 67.2\% of correct answers split into 27.6\% grounded, 36.6\% shortcut (of which 17.2\% are answered correctly even without any image) and 2.9\% fragile. For InternVL3-8B, the most accurate model, the 74.2\% split into 25.6\% grounded, 45.9\% shortcut (27.3\% without any image) and 2.7\% fragile. Its seven additional points of accuracy therefore come \emph{entirely} from shortcut answers; its number of grounded answers is even slightly lower. This is the mechanism behind the anti-correlation of Figure~\ref{fig:summary}a: on these benchmarks, a stronger language model can raise accuracy faster than it raises evidence use, and only a counterfactual measurement makes the difference visible.
+
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{figs/qual.pdf}
@@ -62,12 +71,11 @@ Figure~\ref{fig:bytype} locates the gap. \emph{Choose} questions (``Is the cup r
 \label{fig:qual}
 \end{figure*}
 
-\FloatBarrier
 \subsection{Counterfactual Training Creates Mask Shortcuts}
 \label{sec:training}
 \noindent Training on counterfactuals is the natural remedy for ungrounded answers, and the twin shows that it can backfire. We fine-tune Qwen2.5-VL-3B with the CF-Unknown objective: evidence-masked images are labelled ``unanswerable'' and randomly placed rectangles of arbitrary size serve as controls, a common design for counterfactual supervision \cite{css2020}. On GQA-Evidence the naive analysis reports that grounded accuracy almost doubles, from .299 to .579. The twin tells a different story. The trained model has learned that \emph{a mask} means ``unanswerable'': 21.3\% of its correct answers now fail under a twin that hides nothing relevant (base model: 2.9\%), and the artifact term rises from .010 to .194. The artifact-corrected ECA improves only from .276 to .377, while accuracy drops from .672 to .653. Without a matched control, two thirds of the apparent gain (.202 of .280) would be credited to grounding although it comes from a mask detector.
 
-Figure~\ref{fig:shortcut} shows the shortcut on a single item, and Table~\ref{tab:train} collects all training objectives.
+Figure~\ref{fig:shortcut} shows the shortcut on a single item, Table~\ref{tab:train} collects all training objectives, and Figure~\ref{fig:summary}b visualises how far each objective's apparent grounding falls once the twin is applied.
 
 \begin{figure}[t]
 \centering
@@ -89,6 +97,6 @@ Figure~\ref{fig:shortcut} shows the shortcut on a single item, and Table~\ref{ta
 \label{sec:audit}
 \noindent At deployment no evidence annotation exists. Table~\ref{tab:audit} asks whether the self-grounded test, which uses only Qwen3-VL-8B's predicted boxes, can tell \emph{which correct answers are grounded}. The target label is the annotated twin test of Section~\ref{sec:method}. Across all \AUnModels{} pretrained models, model confidence is nearly blind to grounding (AUROC \AUconfMin--\AUconfMax): a confident answer is not a grounded one. The self-grounded twin test reaches \AUtwinMin--\AUtwinMax. For these models the naive and twin variants are equivalent, as Section~\ref{sec:artifact} predicts. The difference appears once a model has learned the mask shortcut. For the CF-Unknown model the naive self-test collapses to \AUcfuNaive{}, because \emph{every} mask removes the answer, while the twin test still reaches \AUcfuTwin.
 
-The same features do \emph{not} improve error-based abstention: risk--coverage (AURC) is unchanged relative to confidence alone, and even the annotated-evidence oracle does not help. This negative result is consistent with the rest of the paper. Many correct answers are ungrounded and many grounded answers are wrong, so evidence use and correctness are distinct axes, and an evidence signal should be used to audit \emph{why} a model answers, not to predict \emph{whether} it is right.
+The same features do \emph{not} improve error-based abstention (AURC unchanged; even the annotated oracle does not help): evidence use and correctness are distinct axes, so an evidence signal audits \emph{why} a model answers, not \emph{whether} it is right.
 
 \input{tables/audit}

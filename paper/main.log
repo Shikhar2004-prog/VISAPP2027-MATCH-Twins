@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  14 NOV 2026 14:22
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  14 NOV 2026 14:44
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -873,12 +873,23 @@ n/10 . []\OT1/ptm/m/it/10 Un-der As-sump-
  []
 
 [3] [4 <./figs/arch_O.png (PNG copy)> <./figs/arch_T.png (PNG copy)> <./figs/ar
-ch_E.png (PNG copy)> <./figs/arch_P.png (PNG copy)>]) (./sec_setup.tex
-Underfull \hbox (badness 1565) in paragraph at lines 82--1
+ch_E.png (PNG copy)> <./figs/arch_P.png (PNG copy)>]
+Underfull \hbox (badness 2894) in paragraph at lines 81--82
+\OT1/ptm/b/n/10 Why matched con-trols rule out mask short-
+ []
+
+
+Underfull \hbox (badness 2351) in paragraph at lines 84--85
+\OT1/ptm/m/it/10 term is min-imised at $\OML/ptmcm/m/it/10 g[] \OMS/pzccm/m/n/1
+0 ^^Q \OT1/ptmcm/m/n/10 0$\OT1/ptm/m/it/10 . (ii) The naive
+ []
+
+) (./sec_setup.tex
+Underfull \hbox (badness 1565) in paragraph at lines 93--1
 \OT1/ptm/m/n/10 At test time no ev-i-dence an-no-ta-tion ex-ists. A
  []
 
-) (./sec_results.tex (./tables/main.tex [5])
+[5]) (./sec_results.tex (./tables/main.tex)
 Underfull \hbox (badness 1275) in paragraph at lines 10--11
 []\OT1/ptm/m/n/10 Accuracy and ground-ing do not rank mod-els
  []
@@ -894,38 +905,42 @@ File: figs/bytype.pdf Graphic file (type pdf)
 <use figs/bytype.pdf>
 Package pdftex.def Info: figs/bytype.pdf  used on input line 14.
 (pdftex.def)             Requested size: 213.41443pt x 63.24571pt.
-<figs/decomp.pdf, id=96, 495.36943pt x 191.20923pt>
+<figs/summary.pdf, id=96, 502.04028pt x 175.50496pt>
+File: figs/summary.pdf Graphic file (type pdf)
+<use figs/summary.pdf>
+Package pdftex.def Info: figs/summary.pdf  used on input line 21.
+(pdftex.def)             Requested size: 449.59116pt x 157.17102pt.
+<figs/decomp.pdf, id=97, 495.36943pt x 191.20923pt>
 File: figs/decomp.pdf Graphic file (type pdf)
 <use figs/decomp.pdf>
-Package pdftex.def Info: figs/decomp.pdf  used on input line 23.
+Package pdftex.def Info: figs/decomp.pdf  used on input line 30.
 (pdftex.def)             Requested size: 413.62303pt x 159.6635pt.
-
-Underfull \hbox (badness 1168) in paragraph at lines 38--39
+[6 <./figs/bytype.pdf>]
+Underfull \hbox (badness 1168) in paragraph at lines 45--46
 \OT1/ptm/b/n/10 Artifact-free mod-els. \OT1/ptm/m/n/10 For Qwen2.5-VL-3B and
  []
 
-[6 <./figs/bytype.pdf>] (./tables/ops.tex
+[7 <./figs/summary.pdf>] (./tables/ops.tex
 Overfull \hbox (40.1869pt too wide) in paragraph at lines 5--18
  [][] 
  []
 
 )
-<figs/ops.pdf, id=117, 502.0058pt x 159.03918pt>
+<figs/ops.pdf, id=155, 502.0058pt x 159.03918pt>
 File: figs/ops.pdf Graphic file (type pdf)
 <use figs/ops.pdf>
-Package pdftex.def Info: figs/ops.pdf  used on input line 48.
+Package pdftex.def Info: figs/ops.pdf  used on input line 55.
 (pdftex.def)             Requested size: 213.41443pt x 67.61137pt.
- [7 <./figs/decomp.pdf>]
-<figs/qual.pdf, id=145, 509.50351pt x 234.1548pt>
+<figs/qual.pdf, id=156, 509.50351pt x 234.1548pt>
 File: figs/qual.pdf Graphic file (type pdf)
 <use figs/qual.pdf>
-Package pdftex.def Info: figs/qual.pdf  used on input line 60.
+Package pdftex.def Info: figs/qual.pdf  used on input line 69.
 (pdftex.def)             Requested size: 449.59116pt x 206.62137pt.
- [8 <./figs/ops.pdf>]
-<figs/shortcut.pdf, id=168, 249.3315pt x 124.3044pt>
+ [8 <./figs/decomp.pdf> <./figs/ops.pdf>]
+<figs/shortcut.pdf, id=202, 249.3315pt x 124.3044pt>
 File: figs/shortcut.pdf Graphic file (type pdf)
 <use figs/shortcut.pdf>
-Package pdftex.def Info: figs/shortcut.pdf  used on input line 74.
+Package pdftex.def Info: figs/shortcut.pdf  used on input line 82.
 (pdftex.def)             Requested size: 213.41443pt x 106.39894pt.
  (./tables/train.tex) [9 <./figs/qual.pdf> <./figs/shortcut.pdf>] (./tables/aud
 it.tex
@@ -956,10 +971,10 @@ L3 programming layer <2024-01-22>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 16730 strings out of 476182
- 330092 string characters out of 5795596
+ 16739 strings out of 476182
+ 330304 string characters out of 5795596
  1965975 words of memory out of 5000000
- 38337 multiletter control sequences out of 15000+600000
+ 38346 multiletter control sequences out of 15000+600000
  636634 words of font info for 173 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  84i,19n,87p,1469b,1464s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -974,10 +989,10 @@ ymbol/usyr.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb>
 </usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/tex
 live/texmf-dist/fonts/type1/urw/times/utmri8a.pfb></usr/share/texlive/texmf-dis
 t/fonts/type1/urw/zapfchan/uzcmi8a.pfb>
-Output written on main.pdf (12 pages, 1417996 bytes).
+Output written on main.pdf (12 pages, 1483377 bytes).
 PDF statistics:
- 336 PDF objects out of 1000 (max. 8388607)
- 188 compressed objects within 2 object streams
+ 371 PDF objects out of 1000 (max. 8388607)
+ 205 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 500000)
- 63 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 68 words of extra memory for PDF output out of 10000 (max. 10000000)
 

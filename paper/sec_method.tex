@@ -78,5 +78,16 @@ ECA is the mean of the first cell. The naive version $c_O(1-c_E)$ also credits \
 \end{equation}
 where $\pi(y)=\mathbb{1}[y\neq\text{no}]$ restricts the counterfactual term to evidence-necessary items and $m$ is a margin in nats. The \emph{twin term} makes the answer invariant to a mask of the same shape placed elsewhere, so $\alpha_o\to0$. The \emph{DiD margin} asks that the answer be at least $e^{m}$ times less likely when the evidence itself is removed, so the empirical $\hat\Delta$ grows. The two terms see \emph{the same} mask shape and operator, so the only feature that separates $x_T$ from $x_E$ is the content under the mask. The model cannot lower the loss by learning ``a gray box means uncertain'', which is the shortcut available to counterfactual training with unmatched controls (Section~\ref{sec:results}).
 
+\noindent\textbf{Why matched controls rule out mask shortcuts.} Call a model a \emph{mask detector} if masking changes its answer likelihood only through the \emph{pattern} of the mask, not through what the mask hides: $\ell_\theta(M_o(x,S))=\ell_\theta(x)-g_\theta(\mathrm{shape}(S),o)$ for some function $g_\theta\ge0$. Such a model has learned nothing about the evidence.
+
+\begin{proposition}[Shortcut immunity]\label{prop:shortcut}
+For every mask detector $g_\theta$: (i) the MATCH margin term equals $\mathrm{softplus}(m)$, its value at $g_\theta\equiv0$, because $\mathrm{shape}(R')=\mathrm{shape}(R)$ and both views use the same $o$; its twin term is minimised at $g_\theta\equiv0$. (ii) The naive margin $\mathrm{softplus}\big(m-[\ell(x)-\ell(x_E)]\big)=\mathrm{softplus}\big(m-g_\theta(\mathrm{shape}(R),o)\big)$ decreases monotonically in $g_\theta$ and vanishes as $g_\theta\to\infty$. (iii) For an unmatched control whose masks follow a different shape distribution than the evidence masks, any $g_\theta$ that separates the two distributions lowers the counterfactual-label loss without reference to the evidence.
+\end{proposition}
+\begin{proof}
+Substitute the detector form into each loss. In (i) the detector contributions to $\ell(x_T)$ and $\ell(x_E)$ are identical and cancel inside the margin, while $-\lambda_T\ell(x_T)=-\lambda_T\ell(x)+\lambda_T g_\theta\ge-\lambda_T\ell(x)$. In (ii) and (iii) the detector term enters with a sign that rewards it.
+\end{proof}
+
+\noindent Hence the only way to lower the MATCH margin is to make the answer depend on the \emph{content} under the mask, while unmatched objectives are free to become mask detectors; without the twin term nothing penalises a detector applied uniformly to every mask (Section~\ref{sec:training}).
+
 \subsection{Self-Grounded Twin Test (GT-free)}
 \noindent At test time no evidence annotation exists. A grounder $g$ (Qwen3-VL-8B, prompted to box every region needed to answer $q$ \emph{without} answering it) predicts $\hat R$, and twins $\hat R'_k$ are drawn from $\hat R$ alone. For the model's own answer $\hat y$ we compute the self-twin DiD $\hat\Delta^{\text{self}}$ and the self-artifact $s(x)-\frac1K\sum_k s(M(x,\hat R'_k))$. Together with $s(x)$ they feed a logistic selector fitted on a small development split. We use it in two ways: to \emph{audit} whether a correct answer is grounded, and to decide whether to \emph{abstain}.
