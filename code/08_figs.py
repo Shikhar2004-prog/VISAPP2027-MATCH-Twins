@@ -29,7 +29,7 @@ def fig_decomp():
     D = J("decomp")
     dss = [(d, t) for d, t in [("gqa_eval", "GQA-Evidence"), ("pope_eval", "POPE-Evidence (yes items)")]
            if any(k.endswith(f"|{d}|nec") and "+" not in k for k in D)]
-    fig, axes = plt.subplots(1, len(dss), figsize=(3.45 * len(dss), 1.9), squeeze=False)
+    fig, axes = plt.subplots(1, len(dss), figsize=(3.45 * len(dss), 1.72), squeeze=False)
     parts = [("free", "evidence-free support $p_E$", "#c9c7bf", ""), ("evidence", "evidence (twin DiD)", C["blue"], ""),
              ("artifact", "mask artifact", C["orange"], "////")]
     for ax, (ds, title) in zip(axes[0], dss):
@@ -62,7 +62,7 @@ def fig_bytype(model="qwen25vl3b"):
     B = J("bytype")
     if not any(k.startswith(model + "|") for k in B):
         return
-    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.1), gridspec_kw=dict(width_ratios=[1.25, 1]))
+    fig, axes = plt.subplots(1, 2, figsize=(7.0, 1.95), gridspec_kw=dict(width_ratios=[1.25, 1]))
     ax = axes[0]
     types = [t for t in ["choose", "verify", "logical", "compare", "query"] if f"{model}|structural|{t}" in B]
     x = np.arange(len(types))
@@ -136,7 +136,7 @@ def fig_bytype(model="qwen25vl3b"):
     B = J("bytype")
     if not any(k.startswith(model + "|") for k in B):
         return
-    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.1), gridspec_kw=dict(width_ratios=[1.25, 1]))
+    fig, axes = plt.subplots(1, 2, figsize=(7.0, 1.95), gridspec_kw=dict(width_ratios=[1.25, 1]))
     ax = axes[0]
     types = [t for t in ["choose", "verify", "logical", "compare", "query"] if f"{model}|structural|{t}" in B]
     x = np.arange(len(types))

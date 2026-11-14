@@ -9,17 +9,17 @@
 
 Accuracy and grounding do not rank models the same way; they rank them in \emph{opposite} order. On POPE the Spearman correlation between a model's accuracy and its grounded share is $\rho={-}0.75$ ($p{=}0.008$, eleven models), and on GQA $\rho={-}0.81$ ($p{=}0.015$) among the eight models of 2B parameters or more (the SmolVLMs are weak on both axes; Figure~\ref{fig:summary}a). The most accurate model, InternVL3-8B (.949 on POPE, .742 on GQA), has the lowest grounded share on both datasets (35\%): after the queried object is erased it still answers ``yes'' in 65\% of the cases, against 38\% for Qwen2.5-VL-7B. A higher benchmark score therefore does not imply more use of the evidence.
 
-\begin{figure}[!b]
+\begin{figure*}[t]
 \centering
-\includegraphics[width=\columnwidth]{figs/bytype.pdf}
+\includegraphics[width=0.94\textwidth]{figs/bytype.pdf}
 \caption{Qwen2.5-VL-3B on GQA-Evidence. (a) The gap between accuracy and ECA is largest for \emph{choose} questions (two options are named in the question). (b) Grounding rises with evidence size, while accuracy is flat; the band is a 95\% bootstrap interval.}
 \label{fig:bytype}
-\end{figure}
+\end{figure*}
 
 \begin{figure*}[t]
 \centering
 \includegraphics[width=\textwidth]{figs/summary.pdf}
-\caption{\textbf{Two summary views.} (a) Across pretrained VLMs, accuracy and the share of correct answers that depend on the evidence are \emph{anti}-correlated (dashed: least-squares fit over the filled points). (b) Fine-tuning objectives on GQA-Evidence: each arrow goes from the grounding a naive masking analysis reports (hollow) to the twin-corrected ECA (filled). Objectives that can be satisfied by detecting masks lose most of their apparent gain; MATCH keeps it at base-level accuracy.}
+\caption{\textbf{Two summary views.} (a) Across pretrained VLMs, accuracy and the share of correct answers that depend on the evidence are \emph{anti}-correlated (dashed: least-squares fit over the filled points). (b) Fine-tuning objectives on GQA-Evidence (one row each; right column: accuracy). Each arrow goes from the grounding a naive masking analysis reports (hollow) to the twin-corrected ECA (filled). Objectives that can be satisfied by detecting masks lose most of their apparent gain; MATCH keeps it at base-level accuracy.}
 \label{fig:summary}
 \end{figure*}
 
@@ -90,7 +90,7 @@ Figure~\ref{fig:bytype} locates the gap. \emph{Choose} questions (``Is the cup r
 
 \subsection{GT-Free Grounding Audit}
 \label{sec:audit}
-\noindent At deployment no evidence annotation exists. Table~\ref{tab:audit} asks whether the self-grounded test, which uses only Qwen3-VL-8B's predicted boxes, can tell \emph{which correct answers are grounded}. The target label is the annotated twin test of Section~\ref{sec:method}. Across all \AUnModels{} pretrained models, model confidence is nearly blind to grounding (AUROC \AUconfMin--\AUconfMax): a confident answer is not a grounded one. The self-grounded twin test reaches \AUtwinMin--\AUtwinMax. For these models the naive and twin variants are equivalent, as Section~\ref{sec:artifact} predicts. The difference appears once a model has learned the mask shortcut. For the CF-Unknown model the naive self-test collapses to \AUcfuNaive{}, because \emph{every} mask removes the answer, while the twin test still reaches \AUcfuTwin.
+\noindent Table~\ref{tab:audit} asks whether the self-grounded test, using only Qwen3-VL-8B's predicted boxes, can tell \emph{which correct answers are grounded} (label: the annotated twin test). Across all \AUnModels{} pretrained models, model confidence is nearly blind to grounding (AUROC \AUconfMin--\AUconfMax): a confident answer is not a grounded one. The self-grounded twin test reaches \AUtwinMin--\AUtwinMax. For these models the naive and twin variants are equivalent, as Section~\ref{sec:artifact} predicts. The difference appears once a model has learned the mask shortcut. For the CF-Unknown model the naive self-test collapses to \AUcfuNaive{}, because \emph{every} mask removes the answer, while the twin test still reaches \AUcfuTwin.
 
 The same features do \emph{not} improve error-based abstention (AURC unchanged; even the annotated oracle does not help): evidence use and correctness are distinct axes, so an evidence signal audits \emph{why} a model answers, not \emph{whether} it is right.
 

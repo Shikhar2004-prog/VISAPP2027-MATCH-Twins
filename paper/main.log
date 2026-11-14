@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  14 NOV 2026 16:24
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  14 NOV 2026 16:50
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -911,22 +911,22 @@ Underfull \hbox (badness 1783) in paragraph at lines 10--11
 1/ptm/m/n/10 or-
  []
 
-[6 <./figs/op_gallery.pdf>]
-<figs/bytype.pdf, id=186, 500.42279pt x 148.30162pt>
+<figs/bytype.pdf, id=142, 500.42279pt x 137.46112pt>
 File: figs/bytype.pdf Graphic file (type pdf)
 <use figs/bytype.pdf>
 Package pdftex.def Info: figs/bytype.pdf  used on input line 14.
-(pdftex.def)             Requested size: 213.41443pt x 63.24571pt.
-<figs/summary.pdf, id=187, 502.04028pt x 161.05096pt>
+(pdftex.def)             Requested size: 422.61678pt x 116.0916pt.
+<figs/summary.pdf, id=143, 508.00719pt x 168.27795pt>
 File: figs/summary.pdf Graphic file (type pdf)
 <use figs/summary.pdf>
 Package pdftex.def Info: figs/summary.pdf  used on input line 21.
-(pdftex.def)             Requested size: 449.59116pt x 144.22693pt.
-<figs/decomp.pdf, id=188, 495.36943pt x 148.67834pt>
+(pdftex.def)             Requested size: 449.59116pt x 148.92725pt.
+[6 <./figs/op_gallery.pdf>]
+<figs/decomp.pdf, id=188, 495.36943pt x 134.75914pt>
 File: figs/decomp.pdf Graphic file (type pdf)
 <use figs/decomp.pdf>
 Package pdftex.def Info: figs/decomp.pdf  used on input line 30.
-(pdftex.def)             Requested size: 413.62303pt x 124.14935pt.
+(pdftex.def)             Requested size: 413.62303pt x 112.52655pt.
 
 Underfull \hbox (badness 1072) in paragraph at lines 39--40
 \OT1/ptm/b/n/10 Is the twin it-self a valid con-trol? \OT1/ptm/m/n/10 Across al
@@ -951,8 +951,7 @@ File: figs/shortcut.pdf Graphic file (type pdf)
 Package pdftex.def Info: figs/shortcut.pdf  used on input line 78.
 (pdftex.def)             Requested size: 213.41443pt x 106.39894pt.
 
-(./tables/train.tex) [9 <./figs/qual.pdf> <./figs/ops.pdf> <./figs/shortcut.pdf
->]
+(./tables/train.tex)
 Underfull \hbox (badness 10000) in paragraph at lines 89--90
 \OT1/ptm/b/n/10 MATCH. \OT1/ptm/m/n/10 Four con-fig-u-ra-tions ($\OML/ptmcm/m/i
 t/10 m[]\OMS/pzccm/m/n/10 f\OT1/ptmcm/m/n/10 1\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m
@@ -969,7 +968,8 @@ m/m/n/10 0\OML/ptmcm/m/it/10 :\OT1/ptmcm/m/n/10 5\OML/ptmcm/m/it/10 ; \OT1/ptmc
 m/m/n/10 1\OMS/pzccm/m/n/10 g$\OT1/ptm/m/n/10 ) were com-pared
  []
 
-(./tables/audit.tex)) (./sec_conclusion.tex [10]) (./main.bbl [11]
+[9 <./figs/qual.pdf> <./figs/ops.pdf>] (./tables/audit.tex))
+(./sec_conclusion.tex [10 <./figs/shortcut.pdf>]) (./main.bbl [11]
 Underfull \hbox (badness 2846) in paragraph at lines 161--164
 []\OT1/ptm/m/n/9 Marafioti, A., Zo-har, O., Farr[]e, M., et al. (2025).
  []
@@ -993,12 +993,12 @@ L3 programming layer <2024-01-22>
  ) 
 Here is how much of TeX's memory you used:
  16746 strings out of 476182
- 330590 string characters out of 5795596
- 1961975 words of memory out of 5000000
+ 330591 string characters out of 5795596
+ 1962975 words of memory out of 5000000
  38356 multiletter control sequences out of 15000+600000
  636634 words of font info for 173 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 84i,19n,87p,1421b,1464s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,19n,87p,1285b,1464s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texli
@@ -1010,7 +1010,7 @@ ymbol/usyr.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb>
 </usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/tex
 live/texmf-dist/fonts/type1/urw/times/utmri8a.pfb></usr/share/texlive/texmf-dis
 t/fonts/type1/urw/zapfchan/uzcmi8a.pfb>
-Output written on main.pdf (12 pages, 1782880 bytes).
+Output written on main.pdf (12 pages, 1783562 bytes).
 PDF statistics:
  459 PDF objects out of 1000 (max. 8388607)
  254 compressed objects within 3 object streams
