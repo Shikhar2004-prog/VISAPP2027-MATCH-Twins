@@ -72,3 +72,4 @@
 11-14 04:02 BALANCE: moved 'python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt --bs 16' gpu7x2 -> gpu5c
 11-14 04:03 SYNC pushed a4bf5c8
 11-14 04:03 CRASH -> RETRY on gpu2: python 03_probe.py qwen25vl3b pope_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt | Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+11-14 04:15 SYNC pushed 4502f75

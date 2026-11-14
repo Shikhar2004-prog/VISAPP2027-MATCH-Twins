@@ -10,13 +10,26 @@ T  64/12578  1.1 min
   512/12578  9.3 min
   576/12578  10.4 min
   640/12578  11.5 min
-^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
-    return func(*args, **kwargs)
-  File "/storage/shikhar/visapp_pos/code/vlm.py", line 101, in generate
-    out = self.model.generate(**enc, max_new_tokens=max_new_tokens, do_sample=False,
-                              num_beams=1, pad_token_id=self.tok.pad_token_id)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/peft/peft_model.py", line 1012, in generate
+  704/12578  12.8 min
+  768/12578  13.8 min
+  832/12578  15.1 min
+  896/12578  16.3 min
+  960/12578  17.7 min
+  1024/12578  19.0 min
+  1088/12578  20.1 min
+  1152/12578  21.1 min
+  1216/12578  22.8 min
+  1280/12578  24.1 min
+  1344/12578  25.1 min
+  1408/12578  26.2 min
+  1472/12578  27.2 min
+  1536/12578  28.3 min
+  1600/12578  29.7 min
+  1664/12578  30.7 min
+  1728/12578  31.7 min
+  1792/12578  32.8 min
+  1856/12578  34.0 min
+ikhar/miniconda3/lib/python3.13/site-packages/peft/peft_model.py", line 1012, in generate
     return self.get_base_model().generate(*args, **kwargs)
            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
@@ -41,13 +54,25 @@ T  64/12578  1.1 min
   5184/12578  72.0 min
   5248/12578  73.2 min
   5312/12578  74.4 min
-, line 1762, in _call_impl
-    return forward_call(*args, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
-    output = func(self, *args, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1528, in forward
-    outputs = self.model(
-        input_ids=input_ids,
+  5376/12578  75.6 min
+  5440/12578  77.0 min
+  5504/12578  78.1 min
+  5568/12578  79.6 min
+  5632/12578  80.7 min
+  5696/12578  81.6 min
+  5760/12578  82.7 min
+  5824/12578  84.2 min
+  5888/12578  85.6 min
+  5952/12578  86.6 min
+  6016/12578  87.7 min
+  6080/12578  88.9 min
+  6144/12578  89.9 min
+  6208/12578  91.4 min
+  6272/12578  92.5 min
+  6336/12578  93.5 min
+  6400/12578  94.6 min
+  6464/12578  95.7 min
+ids,
     ...<14 lines>...
         **kwargs,
     )
@@ -64,11 +89,21 @@ T  64/12578  1.1 min
   8384/12578  103.0 min
   8448/12578  104.6 min
   8512/12578  106.2 min
-^^^^^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
-    output = func(self, *args, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1218, in get_image_features
-    vision_outputs = self.visual(pixel_values, grid_thw=image_grid_thw, return_dict=True, **kwargs)
+  8576/12578  108.0 min
+  8640/12578  109.3 min
+  8704/12578  110.8 min
+  8768/12578  111.9 min
+  8832/12578  113.6 min
+  8896/12578  115.3 min
+  8960/12578  116.2 min
+  9024/12578  117.4 min
+  9088/12578  119.2 min
+  9152/12578  121.2 min
+  9216/12578  122.5 min
+  9280/12578  123.9 min
+  9344/12578  125.7 min
+  9408/12578  127.5 min
+uts = self.visual(pixel_values, grid_thw=image_grid_thw, return_dict=True, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^

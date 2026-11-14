@@ -1,7 +1,9 @@
 [qwen25vl3b+match_nt] pope_eval/main: 2189 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.  48/2189  7.9 min
-cent call last):
-  File "/storage/shikhar/visapp_pos/code/03_probe.py", line 99, in <module>
+  96/2189  16.7 min
+  144/2189  22.7 min
+  192/2189  30.6 min
+robe.py", line 99, in <module>
     m = VLM(args.model, adapter=args.adapter)
   File "/storage/shikhar/visapp_pos/code/vlm.py", line 66, in __init__
     self.model = PeftModel.from_pretrained(self.model, adapter)
@@ -11,7 +13,11 @@ cent call last):
         model,
     ...<3 lines>...
         low_cpu_mem_usage=low_c  1296/2189  99.3 min
-File "/home/shikhar/miniconda3/lib/python3.13/site-packages/peft/peft_model.py", line 180, in __init__
+  1344/2189  106.9 min
+  1392/2189  113.4 min
+  1440/2189  119.5 min
+  1488/2189  125.9 min
+n __init__
     self.base_model._cast_adapter_dtype(
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
         adapter_name=adapter_name, autocast_adapter_dtype=autocast_adapter_dtype
