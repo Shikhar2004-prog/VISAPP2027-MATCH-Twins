@@ -1,15 +1,21 @@
 \begin{table}[t]
-\centering\small\setlength{\tabcolsep}{4pt}
-\caption{GT-free grounding audit on GQA-Evidence: AUROC for detecting which \emph{correct} answers are grounded (label from the annotated twin test; selector fit on the development split). For error-based abstention the same features do not help (AURC, lower is better; SmolVLM2-2B: MSP 0.314 vs.\ +Twin 0.314; Qwen2-VL-2B: MSP 0.106 vs.\ +Twin 0.106; InternVL3-2B: MSP 0.113 vs.\ +Twin 0.114; Qwen2.5-VL-3B: MSP 0.105 vs.\ +Twin 0.106; Qwen3-VL-4B: MSP 0.095 vs.\ +Twin 0.106; Qwen2.5-VL-7B: MSP 0.107 vs.\ +Twin 0.110; InternVL3-8B: MSP 0.081 vs.\ +Twin 0.082; Qwen3-VL-8B: MSP 0.093 vs.\ +Twin 0.096).}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}
+\caption{GT-free grounding audit on GQA-Evidence: AUROC for detecting which \emph{correct} answers are grounded (label: the annotated twin test; logistic selector fit on the development split; $n$: correct test answers). The twin is essential once a model has learned a mask shortcut (last row).}
 \label{tab:audit}
-\begin{tabular}{lcccccccc}
+\begin{tabular}{lrcccc}
 \toprule
-Signal & SmolVLM2-2B & Qwen2-VL-2B & InternVL3-2B & Qwen2.5-VL-3B & Qwen3-VL-4B & Qwen2.5-VL-7B & InternVL3-8B & Qwen3-VL-8B \\
+Model & $n$ & conf. & blind & naive & twin \\
 \midrule
-MSP & 0.527 & 0.568 & 0.594 & 0.581 & 0.573 & 0.610 & 0.605 & 0.578 \\
-Blind agreement & 0.702 & 0.605 & 0.641 & 0.578 & 0.560 & 0.631 & 0.597 & 0.609 \\
-Naive self-drop & 0.818 & 0.832 & 0.855 & 0.827 & 0.828 & 0.836 & 0.838 & 0.852 \\
-Self-twin DiD (ours) & 0.820 & 0.824 & 0.854 & 0.831 & 0.828 & 0.831 & 0.831 & 0.842 \\
+SmolVLM2-2B & 865 & 0.527 & 0.702 & 0.818 & \textbf{0.820} \\
+Qwen2-VL-2B & 1439 & 0.568 & 0.605 & \textbf{0.832} & 0.824 \\
+InternVL3-2B & 1463 & 0.594 & 0.641 & \textbf{0.855} & 0.854 \\
+Qwen2.5-VL-3B & 1436 & 0.581 & 0.578 & 0.827 & \textbf{0.831} \\
+Qwen3-VL-4B & 1508 & 0.573 & 0.560 & \textbf{0.828} & 0.828 \\
+Qwen2.5-VL-7B & 1428 & 0.610 & 0.631 & \textbf{0.836} & 0.831 \\
+InternVL3-8B & 1580 & 0.605 & 0.597 & \textbf{0.838} & 0.831 \\
+Qwen3-VL-8B & 472 & 0.580 & 0.609 & \textbf{0.843} & 0.835 \\
+\midrule
+Qwen2.5-VL-3B + CF-Unknown & 1387 & 0.631 & 0.513 & 0.575 & \textbf{0.751} \\
 \bottomrule
 \end{tabular}
 \end{table}

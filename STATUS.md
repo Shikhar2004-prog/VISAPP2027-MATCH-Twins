@@ -1,6 +1,6 @@
-# Status (2026-11-14 04:48 UTC)
+# Status (2026-11-14 04:49 UTC)
 
-**Jobs:** 99 finished (4 failed), 11 running, 6 queued.
+**Jobs:** 99 finished (4 failed), 16 running, 1 queued.
 
 Running now:
 
@@ -13,8 +13,13 @@ Running now:
 - `python 03_probe.py qwen3vl8b gqa_eval main --bs 8`
 - `python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_naive --tag naive --bs 16`
 - `python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_naive --tag naive --bs 16`
+- `python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt --bs 16`
+- `python 03_probe.py qwen25vl3b pope_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug`
+- `python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16`
 - `python 03_probe.py qwen25vl3b gqa_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug`
 - `python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt --bs 16`
+- `python 03_probe.py qwen25vl3b pope_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt`
+- `python 03_probe.py qwen25vl3b gqa_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt`
 
 Failed:
 - `11-14 02:59 END(143) gpu6: bash eval_adapter.sh qwen25vl3b match_m2d1t1 ops`
