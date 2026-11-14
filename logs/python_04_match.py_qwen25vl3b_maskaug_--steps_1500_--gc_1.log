@@ -61,3 +61,6 @@ trainable params: 29,933,568 || all params: 3,784,556,544 || trainable%: 0.7909
 {"ce": 0.6969, "ce_twin": 0.6312, "step": 1375, "loss": 1.0125, "lr": 0.0, "min": 101.0492}
 {"ce": 0.5449, "ce_twin": 0.7941, "step": 1400, "loss": 0.9419, "lr": 0.0, "min": 104.3031}
 {"ce": 0.7461, "ce_twin": 0.6562, "step": 1425, "loss": 1.0742, "lr": 0.0, "min": 107.6776}
+{"ce": 0.899, "ce_twin": 0.9413, "step": 1450, "loss": 1.3697, "lr": 0.0, "min": 111.0974}
+{"ce": 0.9274, "ce_twin": 1.3394, "step": 1475, "loss": 1.5971, "lr": 0.0, "min": 114.3638}
+TRAINED /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug

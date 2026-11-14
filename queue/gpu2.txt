@@ -1,1 +1,0 @@
-bash split_eval.sh qwen25vl3b maskaug
