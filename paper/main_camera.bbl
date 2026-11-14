@@ -1,0 +1,272 @@
+\begin{thebibliography}{}
+
+\bibitem[Agrawal et~al., 2018]{vqacp2018}
+Agrawal, A., Batra, D., Parikh, D., and Kembhavi, A. (2018).
+\newblock Don't just assume; look and answer: Overcoming priors for visual
+  question answering.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
+
+\bibitem[Angrist and Pischke, 2009]{angrist2009}
+Angrist, J.~D. and Pischke, J.-S. (2009).
+\newblock {\em Mostly Harmless Econometrics: An Empiricist's Companion}.
+\newblock Princeton University Press.
+
+\bibitem[Bai et~al., 2025a]{qwen3vl2025}
+Bai, S., Cai, Y., Chen, R., et~al. (2025a).
+\newblock {Qwen3-VL} technical report.
+\newblock {\em arXiv preprint arXiv:2511.21631}.
+
+\bibitem[Bai et~al., 2025b]{qwen25vl2025}
+Bai, S., Chen, K., Liu, X., et~al. (2025b).
+\newblock {Qwen2.5-VL} technical report.
+\newblock {\em arXiv preprint arXiv:2502.13923}.
+
+\bibitem[Bhattacharya et~al., 2025]{festa2025}
+Bhattacharya, D., Kulkarni, A., and Ganapathy, S. (2025).
+\newblock {FESTA}: Functionally equivalent sampling for trust assessment of
+  multimodal {LLMs}.
+\newblock In {\em Findings of the Association for Computational Linguistics:
+  EMNLP}.
+
+\bibitem[Cadene et~al., 2019]{rubi2019}
+Cadene, R., Dancette, C., Ben-younes, H., Cord, M., and Parikh, D. (2019).
+\newblock {RUBi}: Reducing unimodal biases for visual question answering.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)}.
+
+\bibitem[Card and Krueger, 1994]{card1994}
+Card, D. and Krueger, A.~B. (1994).
+\newblock Minimum wages and employment: A case study of the fast-food industry
+  in {New Jersey} and {Pennsylvania}.
+\newblock {\em American Economic Review}, 84(4):772--793.
+
+\bibitem[Chen et~al., 2024]{mmstar2024}
+Chen, L., Li, J., Dong, X., Zhang, P., Zang, Y., Chen, Z., Duan, H., Wang, J.,
+  Qiao, Y., Lin, D., and Zhao, F. (2024).
+\newblock Are we on the right way for evaluating large vision-language models?
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)}.
+
+\bibitem[Chen et~al., 2020]{css2020}
+Chen, L., Yan, X., Xiao, J., Zhang, H., Pu, S., and Zhuang, Y. (2020).
+\newblock Counterfactual samples synthesizing for robust visual question
+  answering.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
+
+\bibitem[Favero et~al., 2024]{m3id2024}
+Favero, A., Zancato, L., Trager, M., Choudhary, S., Perera, P., Achille, A.,
+  Swaminathan, A., and Soatto, S. (2024).
+\newblock Multi-modal hallucination control by visual information grounding.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
+
+\bibitem[Fu et~al., 2024]{blink2024}
+Fu, X., Hu, Y., Li, B., Feng, Y., Wang, H., Lin, X., Roth, D., Smith, N.~A.,
+  Ma, W.-C., and Krishna, R. (2024).
+\newblock {BLINK}: Multimodal large language models can see but not perceive.
+\newblock In {\em European Conference on Computer Vision (ECCV)}.
+
+\bibitem[Geifman and El-Yaniv, 2017]{geifman2017}
+Geifman, Y. and El-Yaniv, R. (2017).
+\newblock Selective classification for deep neural networks.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)}.
+
+\bibitem[Goyal et~al., 2017]{vqav2_2017}
+Goyal, Y., Khot, T., Summers-Stay, D., Batra, D., and Parikh, D. (2017).
+\newblock Making the {V} in {VQA} matter: Elevating the role of image
+  understanding in visual question answering.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
+
+\bibitem[Guan et~al., 2024]{hallusionbench2024}
+Guan, T., Liu, F., Wu, X., Xian, R., Li, Z., Liu, X., Wang, X., Chen, L.,
+  Huang, F., Yacoob, Y., Manocha, D., and Zhou, T. (2024).
+\newblock {HallusionBench}: An advanced diagnostic suite for entangled language
+  hallucination and visual illusion in large vision-language models.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
+
+\bibitem[Hase et~al., 2021]{hase2021}
+Hase, P., Xie, H., and Bansal, M. (2021).
+\newblock The out-of-distribution problem in explainability and search methods
+  for feature importance explanations.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)}.
+
+\bibitem[Hooker et~al., 2019]{roar2019}
+Hooker, S., Erhan, D., Kindermans, P.-J., and Kim, B. (2019).
+\newblock A benchmark for interpretability methods in deep neural networks.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)}.
+
+\bibitem[Hu et~al., 2022]{lora2022}
+Hu, E.~J., Shen, Y., Wallis, P., Allen-Zhu, Z., Li, Y., Wang, S., Wang, L., and
+  Chen, W. (2022).
+\newblock {LoRA}: Low-rank adaptation of large language models.
+\newblock In {\em International Conference on Learning Representations (ICLR)}.
+
+\bibitem[Huang et~al., 2024]{opera2024}
+Huang, Q., Dong, X., Zhang, P., Wang, B., He, C., Wang, J., Lin, D., Zhang, W.,
+  and Yu, N. (2024).
+\newblock {OPERA}: Alleviating hallucination in multi-modal large language
+  models via over-trust penalty and retrospection-allocation.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
+
+\bibitem[Hudson and Manning, 2019]{gqa2019}
+Hudson, D.~A. and Manning, C.~D. (2019).
+\newblock {GQA}: A new dataset for real-world visual reasoning and
+  compositional question answering.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
+
+\bibitem[Lee et~al., 2025]{vlindbench2024}
+Lee, K.-i., Kim, M., Yoon, S., Kim, M., Lee, D., Koh, H., and Jung, K. (2025).
+\newblock {VLind-Bench}: Measuring language priors in large vision-language
+  models.
+\newblock In {\em Findings of the Association for Computational Linguistics:
+  NAACL}.
+
+\bibitem[Leng et~al., 2024]{vcd2024}
+Leng, S., Zhang, H., Chen, G., Li, X., Lu, S., Miao, C., and Bing, L. (2024).
+\newblock Mitigating object hallucinations in large vision-language models
+  through visual contrastive decoding.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
+
+\bibitem[Li et~al., 2024a]{naturalbench2024}
+Li, B., Lin, Z., Peng, W., Nyandwi, J. d.~D., Jiang, D., Ma, Z., Khanuja, S.,
+  Krishna, R., Neubig, G., and Ramanan, D. (2024a).
+\newblock {NaturalBench}: Evaluating vision-language models on natural
+  adversarial samples.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)}.
+
+\bibitem[Li et~al., 2024b]{llavaov2024}
+Li, B., Zhang, Y., Guo, D., Zhang, R., Li, F., Zhang, H., Zhang, K., Zhang, P.,
+  Li, Y., Liu, Z., and Li, C. (2024b).
+\newblock {LLaVA-OneVision}: Easy visual task transfer.
+\newblock {\em arXiv preprint arXiv:2408.03326}.
+
+\bibitem[Li et~al., 2023]{pope2023}
+Li, Y., Du, Y., Zhou, K., Wang, J., Zhao, W.~X., and Wen, J.-R. (2023).
+\newblock Evaluating object hallucination in large vision-language models.
+\newblock In {\em Conference on Empirical Methods in Natural Language
+  Processing (EMNLP)}.
+
+\bibitem[Lin et~al., 2014]{coco2014}
+Lin, T.-Y., Maire, M., Belongie, S., Hays, J., Perona, P., Ramanan, D.,
+  Doll{\'a}r, P., and Zitnick, C.~L. (2014).
+\newblock Microsoft {COCO}: Common objects in context.
+\newblock In {\em European Conference on Computer Vision (ECCV)}.
+
+\bibitem[Marafioti et~al., 2025]{smolvlm2025}
+Marafioti, A., Zohar, O., Farr{\'e}, M., et~al. (2025).
+\newblock {SmolVLM}: Redefining small and efficient multimodal models.
+\newblock {\em arXiv preprint arXiv:2504.05299}.
+
+\bibitem[Rahmanzadehgervi et~al., 2024]{vlmblind2024}
+Rahmanzadehgervi, P., Bolton, L., Taesiri, M.~R., and Nguyen, A.~T. (2024).
+\newblock Vision language models are blind.
+\newblock In {\em Asian Conference on Computer Vision (ACCV)}.
+
+\bibitem[Reich et~al., 2023]{fpvg2023}
+Reich, D., Putze, F., and Schultz, T. (2023).
+\newblock Measuring faithful and plausible visual grounding in {VQA}.
+\newblock In {\em Findings of the Association for Computational Linguistics:
+  EMNLP}.
+
+\bibitem[Rong et~al., 2022]{road2022}
+Rong, Y., Leemann, T., Borisov, V., Kasneci, G., and Kasneci, E. (2022).
+\newblock A consistent and efficient evaluation strategy for attribution
+  methods.
+\newblock In {\em International Conference on Machine Learning (ICML)}.
+
+\bibitem[Ross et~al., 2017]{ross2017}
+Ross, A.~S., Hughes, M.~C., and Doshi-Velez, F. (2017).
+\newblock Right for the right reasons: Training differentiable models by
+  constraining their explanations.
+\newblock In {\em International Joint Conference on Artificial Intelligence
+  (IJCAI)}.
+
+\bibitem[Selvaraju et~al., 2019]{hint2019}
+Selvaraju, R.~R., Lee, S., Shen, Y., Jin, H., Ghosh, S., Heck, L., Batra, D.,
+  and Parikh, D. (2019).
+\newblock Taking a {HINT}: Leveraging explanations to make vision and language
+  models more grounded.
+\newblock In {\em IEEE/CVF International Conference on Computer Vision (ICCV)}.
+
+\bibitem[Shrestha et~al., 2020]{shrestha2020}
+Shrestha, R., Kafle, K., and Kanan, C. (2020).
+\newblock A negative case analysis of visual grounding methods for {VQA}.
+\newblock In {\em Annual Meeting of the Association for Computational
+  Linguistics (ACL)}.
+
+\bibitem[Srinivasan et~al., 2024]{recoverr2024}
+Srinivasan, T., Hessel, J., Gupta, T., Lin, B.~Y., Choi, Y., Thomason, J., and
+  Chandu, K.~R. (2024).
+\newblock Selective ``selective prediction'': Reducing unnecessary abstention
+  in vision-language reasoning.
+\newblock In {\em Findings of the Association for Computational Linguistics:
+  ACL}.
+
+\bibitem[Telea, 2004]{telea2004}
+Telea, A. (2004).
+\newblock An image inpainting technique based on the fast marching method.
+\newblock {\em Journal of Graphics Tools}, 9(1):23--34.
+
+\bibitem[Tong et~al., 2024a]{cambrian2024}
+Tong, S., Brown, E., Wu, P., Woo, S., Middepogu, M., Akula, S.~C., Yang, J.,
+  Yang, S., Iyer, A., Pan, X., Wang, Z., Fergus, R., LeCun, Y., and Xie, S.
+  (2024a).
+\newblock Cambrian-1: A fully open, vision-centric exploration of multimodal
+  {LLMs}.
+\newblock In {\em Advances in Neural Information Processing Systems (NeurIPS)}.
+
+\bibitem[Tong et~al., 2024b]{mmvp2024}
+Tong, S., Liu, Z., Zhai, Y., Ma, Y., LeCun, Y., and Xie, S. (2024b).
+\newblock Eyes wide shut? exploring the visual shortcomings of multimodal
+  {LLMs}.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
+
+\bibitem[Wan et~al., 2024]{crg2024}
+Wan, D., Cho, J., Stengel-Eskin, E., and Bansal, M. (2024).
+\newblock Contrastive region guidance: Improving grounding in vision-language
+  models without training.
+\newblock In {\em European Conference on Computer Vision (ECCV)}.
+
+\bibitem[Wang et~al., 2024]{qwen2vl2024}
+Wang, P., Bai, S., Tan, S., et~al. (2024).
+\newblock {Qwen2-VL}: Enhancing vision-language model's perception of the world
+  at any resolution.
+\newblock {\em arXiv preprint arXiv:2409.12191}.
+
+\bibitem[Whitehead et~al., 2022]{whitehead2022}
+Whitehead, S., Petryk, S., Shakib, V., Gonzalez, J., Darrell, T., Rohrbach, A.,
+  and Rohrbach, M. (2022).
+\newblock Reliable visual question answering: Abstain rather than answer
+  incorrectly.
+\newblock In {\em European Conference on Computer Vision (ECCV)}.
+
+\bibitem[Wu and Xie, 2024]{vstar2024}
+Wu, P. and Xie, S. (2024).
+\newblock {V*}: Guided visual search as a core mechanism in multimodal {LLMs}.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
+
+\bibitem[Zeiler and Fergus, 2014]{zeiler2014}
+Zeiler, M.~D. and Fergus, R. (2014).
+\newblock Visualizing and understanding convolutional networks.
+\newblock In {\em European Conference on Computer Vision (ECCV)}.
+
+\bibitem[Zhang et~al., 2025]{vicrop2025}
+Zhang, J., Khayatkhoei, M., Chhikara, P., and Ilievski, F. (2025).
+\newblock {MLLMs} know where to look: Training-free perception of small visual
+  details with multimodal {LLMs}.
+\newblock In {\em International Conference on Learning Representations (ICLR)}.
+
+\bibitem[Zhu et~al., 2025]{internvl3_2025}
+Zhu, J., Wang, W., Chen, Z., et~al. (2025).
+\newblock {InternVL3}: Exploring advanced training and test-time recipes for
+  open-source multimodal models.
+\newblock {\em arXiv preprint arXiv:2504.10479}.
+
+\end{thebibliography}

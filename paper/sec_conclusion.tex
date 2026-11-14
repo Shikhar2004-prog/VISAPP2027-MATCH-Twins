@@ -5,7 +5,11 @@
 
 \noindent\textbf{Recommendations.} (1) Report ECA next to accuracy. (2) Add one twin per masked item: one extra forward pass certifies, or corrects, a masking analysis. (3) Name the erasure operator and compare models by rankings, since leakage rescales every effect. (4) Do not treat blank-image accuracy as ``the'' language prior. (5) Train counterfactuals against a control matched in shape and operator, and evaluate the result with a twin before claiming better grounding.
 
-\noindent\textbf{Limitations.} Twins are exchangeable only approximately: near the evidence they can clip context, and in cluttered scenes no admissible twin may exist, which excludes such items. ECA is defined only for evidence-necessary items (gold answer $\neq$ ``no''). Our evidence regions come from scene-graph boxes and COCO masks, which are coarser than the visual cues a model may use. Leakage ($\eta_o<1$) is identified only up to the operator, so absolute evidence effects should be compared within an operator.
+\noindent\textbf{Limitations.} Twins are only approximately exchangeable (near the evidence they can clip context) and may not exist in cluttered scenes; ECA covers evidence-necessary items only; boxes and COCO masks are coarser than the cues a model may use; and leakage is identified only up to the operator.
 
+\ifdefined\cameraready
+\noindent\textbf{Code and data.} Code, evidence splits, twin placements and all raw model outputs are available at \url{https://github.com/Shikhar2004-prog/VISAPP2027-MATCH-Twins}.
+
+\fi
 \section*{\uppercase{Acknowledgements}}
 \noindent In line with the conference policy, we disclose that an AI assistant (Claude, Anthropic) was used for code development and for drafting text. All results were produced by the released code and checked by the authors.

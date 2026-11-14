@@ -1,0 +1,184 @@
+\documentclass[25pt, a0paper, portrait, margin=0mm, innermargin=14mm, blockverticalspace=12mm, colspace=14mm, subcolspace=8mm]{tikzposter}
+\usepackage{amsmath,amssymb,graphicx,xcolor,booktabs}
+\usepackage[scaled]{helvet}\renewcommand\familydefault{\sfdefault}
+\usepackage[T1]{fontenc}
+\usepackage{qrcode}
+
+% ---------------------------------------------------------------- colours (paper palette)
+\definecolor{tblue}{HTML}{2A78D6}
+\definecolor{torange}{HTML}{EB6834}
+\definecolor{tink}{HTML}{1B1B1B}
+\definecolor{tgray}{HTML}{F3F2EE}
+\definecolor{tgreen}{HTML}{1F8A4C}
+\definecolor{tred}{HTML}{D0342C}
+\definecolorstyle{twin}{
+  \definecolor{colorOne}{HTML}{2A78D6}
+  \definecolor{colorTwo}{HTML}{EB6834}
+  \definecolor{colorThree}{HTML}{F3F2EE}
+}{
+  \colorlet{backgroundcolor}{white}
+  \colorlet{framecolor}{white}
+  \colorlet{titlefgcolor}{white}
+  \colorlet{titlebgcolor}{tink}
+  \colorlet{blocktitlebgcolor}{colorOne}
+  \colorlet{blocktitlefgcolor}{white}
+  \colorlet{blockbodybgcolor}{white}
+  \colorlet{blockbodyfgcolor}{tink}
+  \colorlet{innerblocktitlebgcolor}{colorThree}
+  \colorlet{innerblocktitlefgcolor}{tink}
+  \colorlet{innerblockbodybgcolor}{colorThree}
+  \colorlet{innerblockbodyfgcolor}{tink}
+  \colorlet{notefgcolor}{tink}
+  \colorlet{notebgcolor}{colorThree}
+  \colorlet{notefrcolor}{colorThree}
+}
+\usetheme{Simple}
+\usecolorstyle{twin}
+\useblockstyle[roundedcorners=6, linewidth=0pt, titleinnersep=9mm, bodyinnersep=11mm]{Default}
+\usetitlestyle[roundedcorners=0, linewidth=0pt, titletotopverticalspace=0mm, titletoblockverticalspace=14mm]{Filled}
+
+\newcommand{\hl}[1]{\textcolor{tblue}{\textbf{#1}}}
+\newcommand{\ho}[1]{\textcolor{torange}{\textbf{#1}}}
+\newcommand{\bignum}[3]{%
+  \begin{minipage}[t]{0.47\linewidth}\centering
+  {\fontsize{60}{64}\selectfont\textbf{\textcolor{#1}{#2}}}\\[3mm]
+  \parbox{0.95\linewidth}{\centering\normalsize #3}\end{minipage}}
+
+\settitle{%
+  \vbox{\centering
+    {\fontsize{78}{86}\selectfont\bfseries\color{white} Right Answer, Wrong Pixels?\par}\vspace{6mm}
+    {\fontsize{50}{58}\selectfont\color{white} Matched-Twin Counterfactuals for Measuring and Training\\[2mm] Evidence Use in Vision-Language Models\par}\vspace{14mm}
+    {\fontsize{40}{46}\selectfont\color{white}\textbf{Shikhar Dubey}\quad$\cdot$\quad Indian Institute of Technology Mandi, India\quad$\cdot$\quad s24130@students.iitmandi.ac.in\par}\vspace{6mm}
+    {\fontsize{34}{40}\selectfont\color{torange!80!white} VISAPP 2027 \,$\cdot$\, Valletta, Malta\par}}}
+
+\tikzposterlatexaffectionproofoff
+\begin{document}
+\maketitle[width=\paperwidth, linewidth=0pt, innersep=26mm]
+
+\begin{columns}
+% =====================================================================================================
+\column{0.335}
+\block{1. The problem: accuracy $\neq$ looking}{
+\centering\includegraphics[width=\linewidth]{../paper/figs/teaser.pdf}\\[6mm]
+\raggedright
+The standard test \emph{masks the evidence} and checks whether the answer changes. But a mask does two things at once: it \textbf{removes the evidence} \emph{and} \textbf{inserts an artifact}. Here both models drop ``yes'' when the frisbee is masked --- but \ho{40\%} of SmolVLM2's drop is caused by the \emph{mask itself}.
+}
+
+\block{2. Key idea: a matched twin}{
+\centering\includegraphics[width=0.92\linewidth]{../paper/figs/twin_build.pdf}\\[4mm]
+\raggedright
+A \hl{twin} $R'$ has the \emph{same shape and operator} as the evidence $R$, but sits on irrelevant pixels. The twin \textbf{difference-in-differences}
+\[
+\hat\Delta_K(x)=\frac1K\sum_{k}s\big(M_o(x,R'_k)\big)-s\big(M_o(x,R)\big)
+\]
+cancels the mask artifact: $\mathbb{E}[\hat\Delta_K]=\eta_o\,\tau(R)$ (\textbf{Prop.~1}), and the artifact itself becomes \emph{observable}. One twin = one extra forward pass.
+}
+
+\block{3. Five ways to erase evidence}{
+\centering\includegraphics[width=\linewidth]{../paper/figs/op_gallery.pdf}\\[4mm]
+\raggedright
+Operators differ in how much they \textbf{leak} (a gray or black silhouette still reveals the outline). The twin separates leakage from artifact; blank-image ``priors'' swing from \ho{.06} to \ho{.82} depending only on the operator.
+}
+
+\block{Setup at a glance}{
+\raggedright
+\begin{itemize}\setlength\itemsep{2mm}
+\item \textbf{11 open VLMs}, 0.26B--8B: SmolVLM/SmolVLM2, Qwen2/2.5/3-VL, InternVL3, LLaVA-OneVision.
+\item \textbf{GQA-Evidence} (3{,}000 test / 749 dev; scene-graph boxes) and \textbf{POPE-Evidence} (COCO instance masks).
+\item \textbf{5 operators}: gray, black, blur, noise, inpaint (inpaint held out from training).
+\item \textbf{7 training objectives}, LoRA on Qwen2.5-VL-3B, identical data and budget; model selection on dev only.
+\end{itemize}
+}
+
+% =====================================================================================================
+\column{0.33}
+\block{4. MATCH: training that cannot be gamed by masks}{
+\centering\includegraphics[width=\linewidth]{arch_standalone.pdf}\\[6mm]
+\raggedright
+\[
+\begin{aligned}
+\mathcal{L}_{\textsc{match}}= &-\ell(x)\;-\;\lambda_T\,\ell(x_T)\\
+&+\lambda_D\,\mathrm{softplus}\big(m-[\ell(x_T)-\ell(x_E)]\big)
+\end{aligned}
+\]
+{\normalsize answer loss \,+\, \textcolor{tblue}{twin invariance} (artifact $\to 0$) \,+\, \textcolor{torange}{DiD margin} (answer must depend on the evidence content)}
+\vspace{2mm}
+\innerblock{Prop.~4 --- shortcut immunity}{A model that reacts only to the \emph{shape or style} of a mask (a ``mask detector'') cannot lower the MATCH margin, because twin and evidence masks share both. Naive margins and unmatched controls \emph{reward} such detectors.}
+}
+
+\block{5. Decomposing accuracy}{
+\raggedright
+For every item, exactly:
+\[
+p_O=\underbrace{p_B}_{\text{prior}}+\underbrace{(p_E-p_B)}_{\text{context}}+\underbrace{(\bar p_T-p_E)}_{\text{evidence}}+\underbrace{(p_O-\bar p_T)}_{\text{artifact}}
+\]
+\textbf{Evidence-contingent accuracy (ECA)} counts an answer only if it is correct, survives the twin, and fails without the evidence.\\[5mm]
+\centering\includegraphics[width=\linewidth]{../paper/figs/decomp.pdf}
+}
+
+\block{Leakage vs.\ artifact}{
+\begin{minipage}[c]{0.52\linewidth}\centering\includegraphics[width=\linewidth]{../paper/figs/ops.pdf}\end{minipage}\hfill
+\begin{minipage}[c]{0.44\linewidth}\raggedright
+\textbf{(a)} Every model has the \emph{same} operator profile: the spread is \hl{leakage}, a property of the operator.\\[6mm]
+\textbf{(b)} Only SmolVLM2 loses answers to a twin --- an \ho{artifact}, triggered mostly by unnatural fills.
+\end{minipage}
+}
+
+\block{6. Four ways to be right}{
+\centering\includegraphics[width=\linewidth]{../paper/figs/qual.pdf}\\[4mm]
+\raggedright
+Only \textcolor{tgreen}{\textbf{grounded}} answers count. The \textcolor{tred}{\textbf{fragile}} one flips for \emph{any} mask --- a naive analysis would wrongly credit it.
+}
+
+% =====================================================================================================
+\column{0.335}
+\block{7. Findings: 11 VLMs, GQA + POPE}{
+\centering
+\bignum{tblue}{$\rho=-0.75$}{accuracy vs.\ grounded share across 11 models (POPE): \textbf{more accurate models look less}}\hfill
+\bignum{torange}{.637\,$\to$\,.002}{a naive margin \emph{looks} the most grounded --- the twin reveals it is a mask detector}\\[12mm]
+\bignum{tgreen}{.276\,$\to$\,.463}{MATCH raises evidence-contingent accuracy at \textbf{equal accuracy} (.672)}\hfill
+\bignum{tblue}{.83 vs .58}{AUROC: a GT-free twin test spots grounded answers; model confidence cannot}\\[12mm]
+\includegraphics[width=\linewidth]{../paper/figs/summary.pdf}
+}
+
+\block{8. Training objectives (Qwen2.5-VL-3B)}{
+\centering\normalsize
+\begin{tabular}{lcccc}
+\toprule
+Objective & Acc & naive ECA & \textbf{ECA} & fragile \\
+\midrule
+Base & .672 & .299 & .276 & 2.9\% \\
+SFT & .672 & .230 & .214 & 1.9\% \\
+CF-Unknown & .653 & .579 & .377 & \textcolor{tred}{21.3\%} \\
+Naive margin & .658 & .637 & \textcolor{tred}{.002} & \textcolor{tred}{65.5\%} \\
+MATCH w/o twin & .666 & .643 & .153 & \textcolor{tred}{50.0\%} \\
+\textbf{MATCH (ours)} & \textbf{.672} & .522 & \textcolor{tgreen}{\textbf{.463}} & 6.5\% \\
+\bottomrule
+\end{tabular}\\[5mm]
+\raggedright Without the twin term the gain collapses: the matched control is what makes MATCH work.
+}
+
+\block{The mask shortcut}{
+\centering\includegraphics[width=0.9\linewidth]{../paper/figs/shortcut.pdf}\\[3mm]
+\raggedright After counterfactual training with unmatched controls, the model says ``unanswerable'' to \emph{any} mask --- even a twin on the table.
+}
+
+\block{9. Take-home}{
+\raggedright
+\begin{itemize}\setlength\itemsep{3mm}
+\item Report \hl{ECA} next to accuracy --- most correct answers can be shortcuts.
+\item Add \hl{one twin} per masked item: it certifies or corrects any masking study.
+\item Name the \hl{erasure operator}; compare models by rankings.
+\item Train counterfactuals against a \hl{matched control} --- otherwise models learn to detect masks.
+\end{itemize}
+\vspace{6mm}
+\begin{minipage}{0.70\linewidth}\raggedright\normalsize
+\textbf{Code, splits, all model outputs:}\\
+github.com/Shikhar2004-prog/VISAPP2027-MATCH-Twins
+\end{minipage}\hfill
+\begin{minipage}{0.26\linewidth}\raggedleft
+\qrcode[height=5.2cm]{https://github.com/Shikhar2004-prog/VISAPP2027-MATCH-Twins}
+\end{minipage}
+}
+\end{columns}
+\end{document}

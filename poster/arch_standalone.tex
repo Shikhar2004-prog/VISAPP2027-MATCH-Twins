@@ -1,0 +1,119 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{amsmath,amssymb,graphicx,xcolor,tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\begin{document}
+\begin{tikzpicture}[
+  font=\sffamily\small, >={Latex[length=2.2mm,width=1.6mm]},
+  line width=0.6pt,
+  box/.style={draw=#1!65!black, fill=#1!7, rounded corners=3pt, align=center, inner sep=3.5pt,
+              minimum height=0.95cm, minimum width=2.75cm},
+  box/.default=gray,
+  small/.style={font=\sffamily\scriptsize},
+  tag/.style={font=\sffamily\tiny\bfseries, rounded corners=1.5pt, inner sep=1.6pt, text=white, fill=#1},
+  thumb/.style={inner sep=0pt, draw=black!30, line width=0.5pt},
+  lnode/.style={draw=black!55, fill=white, rounded corners=2pt, minimum width=1.25cm, minimum height=0.62cm, inner sep=2pt},
+  arr/.style={->, draw=black!70},
+  sec/.style={font=\sffamily\bfseries\small, anchor=west},
+]
+\def\rA{4.4} \def\rB{2.2} \def\rC{0}
+% ---------------- background panels
+\fill[blue!2.5, rounded corners=6pt] (-1.55,-1.72) rectangle (19.55,6.25);
+\fill[green!3, rounded corners=6pt] (-1.55,-5.05) rectangle (19.55,-1.95);
+% ======================================================== (a) training
+\node[sec] at (-1.35,5.85) {(a) Training: MATCH};
+\node[draw=black!40, fill=white, rounded corners=3pt, inner sep=3pt, font=\sffamily\scriptsize] at (15.9,5.85)
+  {$\mathcal{L}_{\textsc{match}} = -\ell(x)\;-\;\lambda_T\,\ell(x_T)\;+\;\lambda_D\,\pi(y)\,\mathrm{softplus}\big(m-[\ell(x_T)-\ell(x_E)]\big)$};
+
+% input + routing bus
+\node[thumb] (in) at (0,\rB) {\includegraphics[width=2.4cm]{../paper/figs/arch_O.png}};
+\node[small, align=center, below=2pt of in] {image $x$, question $q$\\[-1pt]evidence $R$ (boxes / masks)};
+\coordinate (bus) at (1.75,\rB);
+\draw[draw=black!70] (in.east) -- (bus);
+\draw[draw=black!70] (1.75,\rA) -- (1.75,\rC);
+\fill[black!70] (bus) circle (1.4pt);
+
+% why-matched callout
+\node[draw=red!55!black, fill=red!4, rounded corners=3pt, text width=4.15cm, align=left, inner sep=2.5pt,
+      font=\sffamily\scriptsize, anchor=north west] at (-1.4,-0.62)
+  {\textbf{Why matched?} With an unmatched control a model can learn ``mask $\Rightarrow$ unanswerable''
+   instead of checking the evidence (see results).};
+
+% row A: original
+\node[thumb] (vO) at (7.4,\rA) {\includegraphics[width=2.0cm]{../paper/figs/arch_O.png}};
+\node[small, above=1pt of vO] {$x$ (original)};
+\draw[arr] (1.75,\rA) -- (vO.west);
+
+% row B: twin
+\node[box=blue] (tw) at (3.85,\rB) {\textbf{twin sampler}\\[-1pt]{\scriptsize $R'=R+\delta$, same shape,}\\[-2pt]{\scriptsize off relevant objects}};
+\node[thumb] (vT) at (7.4,\rB) {\includegraphics[width=2.0cm]{../paper/figs/arch_T.png}};
+\node[small, above=1pt of vT] {$x_T=M_o(x,R')$};
+\draw[arr] (1.75,\rB) -- (tw.west);
+\draw[arr] (tw.east) -- node[small, above=1pt] {$M_o$} (vT.west);
+
+% row C: evidence
+\node[box=orange] (ev) at (3.85,\rC) {\textbf{evidence mask}\\[-1pt]{\scriptsize the region $R$ itself}};
+\node[thumb] (vE) at (7.4,\rC) {\includegraphics[width=2.0cm]{../paper/figs/arch_E.png}};
+\node[small, above=1pt of vE] {$x_E=M_o(x,R)$};
+\draw[arr] (1.75,\rC) -- (ev.west);
+\draw[arr] (ev.east) -- node[small, above=1pt] {$M_o$} (vE.west);
+
+% matched pair highlight
+\draw[dashed, draw=violet!70, rounded corners=4pt, line width=0.8pt] (6.2,-0.95) rectangle (8.6,2.95);
+\node[small, text=violet!80!black, align=center, anchor=north] at (7.4,-1.0)
+  {\textbf{matched pair}: same shape, same operator\\[-1pt]$o\sim\{$gray, black, blur, noise$\}$ --- only the content differs};
+
+% VLM
+\node[draw=violet!70!black, fill=violet!6, rounded corners=4pt, minimum width=2.3cm, minimum height=5.9cm,
+      align=center] (f) at (10.55,\rB) {};
+\node[font=\sffamily\bfseries] at (10.55,4.25) {VLM $f_\theta$};
+\node[draw=black!25, fill=white, rounded corners=2pt, minimum width=1.9cm, align=center, font=\sffamily\scriptsize] at (10.55,3.15)
+  {vision encoder\\[-1pt]\tikz\node[tag=black!45]{FROZEN};};
+\node[draw=black!25, fill=white, rounded corners=2pt, minimum width=1.9cm, align=center, font=\sffamily\scriptsize] at (10.55,1.75)
+  {language model\\[-1pt]\tikz\node[tag=orange!85!black]{LoRA $r{=}16$};};
+\node[small, align=center, text=black!65] at (10.55,0.45) {one fused\\[-1pt]forward pass};
+\draw[arr] (vO.east) -- (f.west |- vO.east);
+\draw[arr] (vT.east) -- (f.west |- vT.east);
+\draw[arr] (vE.east) -- (f.west |- vE.east);
+
+% log-likelihoods
+\node[lnode] (lO) at (13.25,\rA) {$\ell(x)$};
+\node[lnode] (lT) at (13.25,\rB) {$\ell(x_T)$};
+\node[lnode] (lE) at (13.25,\rC) {$\ell(x_E)$};
+\draw[arr] (f.east |- lO) -- (lO.west);
+\draw[arr] (f.east |- lT) -- (lT.west);
+\draw[arr] (f.east |- lE) -- (lE.west);
+\node[small, text=black!60, above=1pt of lO] {$\ell(\cdot)=\log p_\theta(y\mid\cdot,q)$};
+
+% DiD node + losses
+\node[draw=black!60, circle, fill=white, inner sep=1pt, minimum size=0.55cm] (dd) at (14.75,0.75) {$-$};
+\node[box=red, minimum width=3.45cm] (cO) at (17.6,\rA) {\textbf{answer loss}\\[-1pt]{\scriptsize $-\ell(x)$}};
+\node[box=blue, minimum width=3.45cm] (cT) at (17.6,\rB) {\textbf{twin invariance}\\[-1pt]{\scriptsize $-\lambda_T\,\ell(x_T)$ \;(artifact$\,\to0$)}};
+\node[box=orange, minimum width=3.45cm] (cD) at (17.6,0.75) {\textbf{DiD margin}\\[-1pt]{\scriptsize $\lambda_D\,\mathrm{softplus}(m-\hat\Delta)$}};
+\coordinate (jT) at (14.75,\rB);
+\draw[arr] (lO.east) -- (cO.west);
+\draw[arr] (lT.east) -- (cT.west);
+\fill[black!70] (jT) circle (1.4pt);
+\draw[arr] (jT) -- (dd.north);
+\draw[arr] (lE.east) -| (dd.south);
+\draw[arr] (dd.east) -- node[small, above=0pt] {$\hat\Delta$} (cD.west);
+\node[small, text=black!60, anchor=north] at (17.6,0.12) {$\hat\Delta=\ell(x_T)-\ell(x_E)$: evidence effect};
+\node[small, text=black!60, anchor=north] at (17.6,-0.32) {(artifact cancels by construction)};
+
+% ======================================================== (b) inference
+\node[sec] at (-1.35,-2.3) {(b) Test time: self-grounded twin test (no annotation needed)};
+\def\rD{-3.65}
+\node[thumb] (xi) at (0,\rD) {\includegraphics[width=2.0cm]{../paper/figs/arch_O.png}};
+\node[small, below=2pt of xi] {$x$, $q$};
+\node[box=yellow] (g) at (3.85,\rD) {\textbf{grounder} $g$\\[-1pt]{\scriptsize boxes what $q$ needs}\\[-2pt]{\scriptsize (gives no answer)}};
+\node[thumb] (pr) at (7.4,\rD) {\includegraphics[width=2.0cm]{../paper/figs/arch_P.png}};
+\node[small, below=2pt of pr, align=center] {\textcolor{orange!80!black}{predicted $\hat R$} + \textcolor{blue!70!black}{twins $\hat R'_{1..K}$}};
+\node[box=violet] (f2) at (10.55,\rD) {\textbf{same VLM} $f$\\[-1pt]{\scriptsize scores its answer $\hat y$}\\[-2pt]{\scriptsize in every view}};
+\node[box=gray] (ft) at (14.0,\rD) {\textbf{self-twin features}\\[-1pt]{\scriptsize $\hat\Delta^{\mathrm{self}}$, artifact, $s(x)$}};
+\node[box=green, minimum width=3.45cm] (sel) at (17.6,\rD) {\textbf{selector}\\[-1pt]{\scriptsize answer \;or\; abstain}};
+\draw[arr] (xi.east) -- (g.west);
+\draw[arr] (g.east) -- (pr.west);
+\draw[arr] (pr.east) -- (f2.west);
+\draw[arr] (f2.east) -- (ft.west);
+\draw[arr] (ft.east) -- (sel.west);
+\end{tikzpicture}
+\end{document}
