@@ -127,17 +127,18 @@ def audit_table():
     feats = ["MSP", "Blind agreement", "Naive self-drop", "Self-twin DiD (ours)"]
     rows = []
     for m in order:
-        nm = NAMES.get(m, "Qwen2.5-VL-3B + CF-Unknown")
+        nm = NAMES.get(m, "after CF-Unknown$^\\ast$")
         vals = [A[m][f_][0] for f_ in feats]
         best = max(vals)
-        cells = [(f"\\textbf{{{v:.3f}}}" if v == best else f"{v:.3f}") for v in vals]
+        fm = lambda v: f"{v:.3f}".lstrip("0")
+        cells = [(f"\\textbf{{{fm(v)}}}" if v == best else fm(v)) for v in vals]
         if m == "qwen25vl3b+cfunk":
             rows.append("\\midrule")
         rows.append(f"{nm} & {A[m]['n_test']} & " + " & ".join(cells) + " \\\\")
-    s = ("\\begin{table}[t]\n\\centering\\footnotesize\\setlength{\\tabcolsep}{3pt}\n"
+    s = ("\\begin{table}[t]\n\\centering\\footnotesize\\setlength{\\tabcolsep}{4pt}\n"
          "\\caption{GT-free grounding audit on GQA-Evidence: AUROC for detecting which \\emph{correct} answers are grounded "
          "(label: the annotated twin test; logistic selector fit on the development split; $n$: correct test answers). "
-         "The twin is essential once a model has learned a mask shortcut (last row).}\n\\label{tab:audit}\n"
+         "The twin is essential once a model has learned a mask shortcut ($^\\ast$Qwen2.5-VL-3B after CF-Unknown fine-tuning).}\n\\label{tab:audit}\n"
          "\\begin{tabular}{lrcccc}\n\\toprule\n"
          "Model & $n$ & conf. & blind & naive & twin \\\\\n\\midrule\n"
          + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")

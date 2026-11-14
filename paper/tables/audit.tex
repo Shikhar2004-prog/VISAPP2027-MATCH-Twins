@@ -1,21 +1,21 @@
 \begin{table}[t]
-\centering\footnotesize\setlength{\tabcolsep}{3pt}
-\caption{GT-free grounding audit on GQA-Evidence: AUROC for detecting which \emph{correct} answers are grounded (label: the annotated twin test; logistic selector fit on the development split; $n$: correct test answers). The twin is essential once a model has learned a mask shortcut (last row).}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{GT-free grounding audit on GQA-Evidence: AUROC for detecting which \emph{correct} answers are grounded (label: the annotated twin test; logistic selector fit on the development split; $n$: correct test answers). The twin is essential once a model has learned a mask shortcut ($^\ast$Qwen2.5-VL-3B after CF-Unknown fine-tuning).}
 \label{tab:audit}
 \begin{tabular}{lrcccc}
 \toprule
 Model & $n$ & conf. & blind & naive & twin \\
 \midrule
-SmolVLM2-2B & 865 & 0.527 & 0.702 & 0.818 & \textbf{0.820} \\
-Qwen2-VL-2B & 1439 & 0.568 & 0.605 & \textbf{0.832} & 0.824 \\
-InternVL3-2B & 1463 & 0.594 & 0.641 & \textbf{0.855} & 0.854 \\
-Qwen2.5-VL-3B & 1436 & 0.581 & 0.578 & 0.827 & \textbf{0.831} \\
-Qwen3-VL-4B & 1508 & 0.573 & 0.560 & \textbf{0.828} & 0.828 \\
-Qwen2.5-VL-7B & 1428 & 0.610 & 0.631 & \textbf{0.836} & 0.831 \\
-InternVL3-8B & 1580 & 0.605 & 0.597 & \textbf{0.838} & 0.831 \\
-Qwen3-VL-8B & 1520 & 0.580 & 0.578 & \textbf{0.841} & 0.834 \\
+SmolVLM2-2B & 865 & .527 & .702 & .818 & \textbf{.820} \\
+Qwen2-VL-2B & 1439 & .568 & .605 & \textbf{.832} & .824 \\
+InternVL3-2B & 1463 & .594 & .641 & \textbf{.855} & .854 \\
+Qwen2.5-VL-3B & 1436 & .581 & .578 & .827 & \textbf{.831} \\
+Qwen3-VL-4B & 1508 & .573 & .560 & \textbf{.828} & .828 \\
+Qwen2.5-VL-7B & 1428 & .610 & .631 & \textbf{.836} & .831 \\
+InternVL3-8B & 1580 & .605 & .597 & \textbf{.838} & .831 \\
+Qwen3-VL-8B & 1520 & .580 & .578 & \textbf{.841} & .834 \\
 \midrule
-Qwen2.5-VL-3B + CF-Unknown & 1387 & 0.631 & 0.513 & 0.575 & \textbf{0.751} \\
+after CF-Unknown$^\ast$ & 1387 & .631 & .513 & .575 & \textbf{.751} \\
 \bottomrule
 \end{tabular}
 \end{table}
