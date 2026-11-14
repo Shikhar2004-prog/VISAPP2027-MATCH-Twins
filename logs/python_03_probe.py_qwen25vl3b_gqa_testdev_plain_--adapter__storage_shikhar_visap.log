@@ -64,9 +64,13 @@
   4096/10146  76.2 min
   4160/10146  76.9 min
   4224/10146  77.7 min
-ils.py", line 3853, in _prefill
-    return self(**model_inputs, return_dict=True)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+  4288/10146  78.6 min
+  4352/10146  79.6 min
+  4416/10146  80.4 min
+  4480/10146  81.7 min
+  4544/10146  82.5 min
+  4608/10146  83.7 min
+kages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
@@ -133,11 +137,11 @@ ils.py", line 3853, in _prefill
   10368/12578  183.5 min
   10432/12578  184.8 min
   10496/12578  186.2 min
+  10560/12578  187.6 min
+  10624/12578  188.9 min
+  10688/12578  190.3 min
+  10752/12578  191.6 min
 
-  10624/12578  155.4 min
-  10688/12578  157.1 min
-  10752/12578  158.8 min
-  10816/12578  160.4 min
   10880/12578  161.5 min
   10944/12578  163.4 min
   11008/12578  165.2 min
