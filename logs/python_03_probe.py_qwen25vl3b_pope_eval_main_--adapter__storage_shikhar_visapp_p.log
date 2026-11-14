@@ -1,20 +1,32 @@
-[qwen25vl3b+match_m2d1t1] pope_eval/main: 2189 todo, 0 done
+[qwen25vl3b+match_nt] pope_eval/main: 2189 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  48/2189  3.3 min
-  96/2189  6.5 min
-  144/2189  9.5 min
-  192/2189  12.8 min
-  240/2189  16.1 min
-  288/2189  19.2 min
-  336/2189  22.1 min
-  384/2189  25.3 min
-  432/2189  28.4 min
-  480/2189  31.5 min
-  528/2189  35.4 min
-  576/2189  39.5 min
-  624/2189  43.6 min
-  672/2189  47.5 min
-  720/2189  51.4 min
-  768/2189  55.4 min
-  816/2189  59.5 min
-  864/2189  63.1 min
+Traceback (most recent call last):
+  File "/storage/shikhar/visapp_pos/code/03_probe.py", line 99, in <module>
+    m = VLM(args.model, adapter=args.adapter)
+  File "/storage/shikhar/visapp_pos/code/vlm.py", line 66, in __init__
+    self.model = PeftModel.from_pretrained(self.model, adapter)
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/peft/peft_model.py", line 585, in from_pretrained
+    model = cls(
+        model,
+    ...<3 lines>...
+        low_cpu_mem_usage=low_cpu_mem_usage,
+    )
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/peft/peft_model.py", line 180, in __init__
+    self.base_model._cast_adapter_dtype(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        adapter_name=adapter_name, autocast_adapter_dtype=autocast_adapter_dtype
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/peft/tuners/tuners_utils.py", line 641, in _cast_adapter_dtype
+    cast_adapter_dtype(self.model, adapter_name=adapter_name, autocast_adapter_dtype=autocast_adapter_dtype)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/peft/tuners/tuners_utils.py", line 2762, in cast_adapter_dtype
+    nn.Parameter(param.data.to(torch.float32), requires_grad=param.requires_grad),
+                 ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: out of memory
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

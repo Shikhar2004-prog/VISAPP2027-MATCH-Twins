@@ -126,6 +126,22 @@ def claim_free_gpus():
             return                                   # at most one new worker per cycle
 
 
+def busy_queues():
+    """queues whose worker is currently running a job (worker has a child other than sleep)"""
+    out = subprocess.run(["ps", "-eo", "pid,ppid,args"], capture_output=True, text=True).stdout.splitlines()[1:]
+    procs = [(int(a), int(b), c) for a, b, c in (l.strip().split(None, 2) for l in out if len(l.split(None, 2)) == 3)]
+    workers = {}
+    for pid, ppid, args in procs:
+        m = re.match(r"bash \S*worker(?:_v2)?\.sh (\d+)(?: (\S+))?", args)
+        if m:
+            workers[pid] = m.group(2) or f"gpu{m.group(1)}"
+    busy = set()
+    for pid, ppid, args in procs:
+        if ppid in workers and not args.startswith(("sleep", "flock")):
+            busy.add(workers[ppid])
+    return busy, set(workers.values())
+
+
 def cycle():
     claim_free_gpus()
     wl = open(f"{L}/worker.log").read().splitlines() if os.path.exists(f"{L}/worker.log") else []
@@ -158,7 +174,11 @@ def cycle():
     for n in names:
         if queue_len(n) > 0:
             continue
-        donors = sorted([d for d in names if d != n and queue_len(d) > 1], key=queue_len, reverse=True)
+        busy, alive = busy_queues()
+        if n not in alive or n in busy:
+            continue                      # only feed queues whose worker exists and is idle
+        donors = sorted([d for d in names if d != n and (queue_len(d) > 1 or (queue_len(d) == 1 and d in busy))],
+                        key=queue_len, reverse=True)
         for d in donors:
             moved = []
             def take(lines):

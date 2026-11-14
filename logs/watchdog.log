@@ -63,3 +63,10 @@
 11-14 03:11 SYNC pushed 7e2b107
 11-14 03:21 NEWGPU: GPU2 has 26 GB free -> started worker gpu2x1
 11-14 03:22 SYNC pushed 6c2767e
+11-14 04:02 BALANCE: moved 'python 03_probe.py qwen25vl3b pope_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug' gpu4 -> gpu2
+11-14 04:02 BALANCE: moved 'python 03_probe.py qwen25vl3b gqa_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug' gpu4b -> gpu2b
+11-14 04:02 BALANCE: moved 'python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16' gpu4x1 -> gpu2x1
+11-14 04:02 BALANCE: moved 'python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16' gpu6x1 -> gpu3
+11-14 04:02 BALANCE: moved 'python 03_probe.py qwen25vl3b gqa_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt' gpu6x2 -> gpu3b
+11-14 04:02 BALANCE: moved 'python 03_probe.py qwen25vl3b pope_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt' gpu6x3 -> gpu5
+11-14 04:02 BALANCE: moved 'python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt --bs 16' gpu7x2 -> gpu5c

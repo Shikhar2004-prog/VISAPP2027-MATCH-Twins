@@ -1,7 +1,2 @@
-[qwen25vl3b+match_m2d1t1] gqa_eval/main: 2616 todo, 384 done
+[qwen25vl3b+match_nt] gqa_eval/main: 3000 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-  48/2616  6.3 min
-  96/2616  12.7 min
-  144/2616  18.9 min
-  192/2616  24.5 min
-  240/2616  30.0 min
