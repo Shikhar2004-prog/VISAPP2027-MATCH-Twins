@@ -1,4 +1,16 @@
 [qwen25vl3b+maskaug] gqa_testdev/plain: 2096 todo, 0 done
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
   64/2096  0.5 min
-  128/2097  0.9 min
+  128/2096  0.8 min
+  192/2096  1.0 min
+  256/2096  1.3 min
+  320/2096  1.6 min
+  384/2096  2.0 min
+  448/2096  2.2 min
+  512/2096  2.5 min
+  576/2096  2.9 min
+  640/2096  3.2 min
+  704/2096  3.5 min
+  768/2096  3.8 min
+  832/2096  4.2 min
+  896/2096  4.2 min

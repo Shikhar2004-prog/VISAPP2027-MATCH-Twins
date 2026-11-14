@@ -36,3 +36,11 @@ A reviewer-style audit of the project after the first ~20 finished jobs. Each po
 
 ## Update 2026-11-13 17:20 UTC: MATCH works on balanced data
 Dev split (GQA, Qwen2.5-VL-3B): MATCH m=2, λD=.5, λT=.5 reaches acc .722 (base .709), ECA .473 (base .279), fragile 4.8%, artifact .041. CF-Unknown on dev (partial): ECA .397, fragile 20.5%, artifact .197. MATCH is Pareto-better than base on dev, so it is claimed if test confirms. The test evaluation is queued with priority; the remaining sweep configs (λD=1.0, m=1) still compete on dev.
+
+## Update 2026-11-14 12:40 UTC: final paper pass
+- Every experiment is complete except Mask-Aug on GQA test-dev, which runs as 6 GPU shards and is auto-merged by `code/merge_shards.sh`.
+- Related work now cites only peer-reviewed venues. arXiv-only works (DeFacto, SIEVES, CSGR, ViLP, …) were removed or replaced (CRG ECCV'24, OPERA/HallusionBench/V* CVPR'24, BLINK ECCV'24). arXiv remains only for the technical reports of the evaluated models, cited in the setup.
+- The dev-selected MATCH (λD=1, λT=1) on test: acc .672 (= base), ECA .463 (base .276), fragile 6.5%, POPE 86.9. MATCH without the twin term: ECA .153, fragile 50%, so the twin term is essential.
+- Accuracy vs grounded share: Spearman ρ=−0.79 (POPE, 11 models, p=.004); ρ=−0.78 (GQA, 8 models ≥2B, p=.02).
+- Grounding audit: the twin beats the naive self-test only on the shortcut model (.751 vs .575); they are equal on artifact-free models (.82–.85).
+- Floats are kept inside their sections (placeins), 12 pages, and the Overleaf zip compiles standalone.
