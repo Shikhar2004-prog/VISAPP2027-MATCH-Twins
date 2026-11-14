@@ -65,8 +65,8 @@ ile "/storage/shikhar/visapp_pos/code/vlm.py", line 101, in generate
   8064/12578  126.9 min
   8128/12578  128.5 min
   8192/12578  129.9 min
-rue).pooler_output
-                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  8256/12578  131.4 min
+              ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
     output = func(self, *args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1218, in get_image_features
@@ -86,8 +86,8 @@ rue).pooler_output
   10752/12578  158.8 min
   10816/12578  160.4 min
   10880/12578  161.5 min
-per
-    outputs = func(self, *args, **kwargs)
+  10944/12578  163.4 min
+lf, *args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 472, in forward
     hidden_states = blk(
         hidden_states,
