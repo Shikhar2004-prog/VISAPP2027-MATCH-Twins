@@ -16,19 +16,42 @@
   1024/10146  19.4 min
   1088/10146  20.9 min
   1152/10146  22.1 min
-ile "/storage/shikhar/visapp_pos/code/vlm.py", line 101, in generate
-    out = self.model.generate(**enc, max_new_tokens=max_new_tokens, do_sample=False,
-                              num_beams=1, pad_token_id=self.tok.pad_token_id)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/peft/peft_model.py", line 1012, in generate
-    return self.get_base_model().generate(*args, **kwargs)
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
-    return func(*args, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/generation/utils.py", line 2669, in generate
-    result = decoding_method(
-        self,
-    ...<5 lines>...
-        **model_kwargs,
+  1216/10146  23.3 min
+  1280/10146  24.5 min
+  1344/10146  25.6 min
+  1408/10146  26.9 min
+  1472/10146  28.0 min
+  1536/10146  29.2 min
+  1600/10146  30.4 min
+  1664/10146  31.6 min
+  1728/10146  32.7 min
+  1792/10146  33.7 min
+  1856/10146  34.9 min
+  1920/10146  36.1 min
+  1984/10146  37.2 min
+  2048/10146  38.2 min
+  2112/10146  39.5 min
+  2176/10146  41.1 min
+  2240/10146  42.7 min
+  2304/10146  43.9 min
+  2368/10146  45.0 min
+  2432/10146  46.0 min
+  2496/10146  47.4 min
+  2560/10146  49.2 min
+  2624/10146  50.4 min
+  2688/10146  51.5 min
+  2752/10146  52.9 min
+  2816/10146  54.7 min
+  2880/10146  55.8 min
+  2944/10146  56.7 min
+  3008/10146  58.1 min
+  3072/10146  59.1 min
+  3136/10146  60.1 min
+  3200/10146  60.9 min
+  3264/10146  62.2 min
+  3328/10146  63.7 min
+  3392/10146  65.1 min
+model_kwargs,
     )
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/generation/utils.py", line 2864, in _sample
     outputs = self._prefill(input_ids, generation_config, model_kwargs)
@@ -66,14 +89,35 @@ ile "/storage/shikhar/visapp_pos/code/vlm.py", line 101, in generate
   8128/12578  128.5 min
   8192/12578  129.9 min
   8256/12578  131.4 min
-              ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
-    output = func(self, *args, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1218, in get_image_features
-    vision_outputs = self.visual(pixel_values, grid_thw=image_grid_thw, return_dict=True, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1751, in _w  9984/12578  141.4 min
-  10048/12578  143.2 min
-  10112/12578  144.9 min
+  8320/12578  133.0 min
+  8384/12578  134.4 min
+  8448/12578  135.8 min
+  8512/12578  137.2 min
+  8576/12578  138.8 min
+  8640/12578  140.3 min
+  8704/12578  141.9 min
+  8768/12578  143.5 min
+  8832/12578  145.1 min
+  8896/12578  146.7 min
+  8960/12578  148.0 min
+  9024/12578  149.4 min
+  9088/12578  150.7 min
+  9152/12578  152.3 min
+  9216/12578  153.9 min
+  9280/12578  155.4 min
+  9344/12578  156.8 min
+  9408/12578  158.1 min
+  9472/12578  160.0 min
+  9536/12578  161.5 min
+  9600/12578  162.8 min
+  9664/12578  164.3 min
+  9728/12578  165.8 min
+  9792/12578  167.4 min
+  9856/12578  168.9 min
+  9920/12578  170.3 min
+  9984/12578  171.8 min
+  10048/12578  173.4 min
+
   10176/12578  146.6 min
   10240/12578  148.0 min
   10304/12578  149.1 min
@@ -87,20 +131,34 @@ ile "/storage/shikhar/visapp_pos/code/vlm.py", line 101, in generate
   10816/12578  160.4 min
   10880/12578  161.5 min
   10944/12578  163.4 min
-lf, *args, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 472, in forward
-    hidden_states = blk(
-        hidden_states,
-    ...<2 lines>...
-        **kwargs,
-    )
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/modeling_layers.py", line 93, in __call__
-    return super().__call__(*args, **kwargs)
-           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
-    return self._call_impl(*args, **kwargs)
-           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+  11008/12578  165.2 min
+  11072/12578  166.6 min
+  11136/12578  168.4 min
+  11200/12578  170.0 min
+  11264/12578  171.5 min
+  11328/12578  173.3 min
+  11392/12578  175.1 min
+  11456/12578  176.9 min
+  11520/12578  178.6 min
+  11584/12578  180.0 min
+  11648/12578  181.1 min
+  11712/12578  182.4 min
+  11776/12578  183.7 min
+  11840/12578  185.4 min
+  11904/12578  186.9 min
+  11968/12578  188.2 min
+  12032/12578  189.5 min
+  12096/12578  191.4 min
+  12160/12578  193.0 min
+  12224/12578  194.1 min
+  12288/12578  195.4 min
+  12352/12578  197.2 min
+  12416/12578  199.0 min
+  12480/12578  200.9 min
+  12544/12578  202.2 min
+  12578/12578  203.1 min
+FINISHED qwen25vl3b+match_m2d1t1 gqa_testdev plain
+a3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
     return forward_call(*args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 283, in forward
     hidden_states = hidden_states + self.attn(
