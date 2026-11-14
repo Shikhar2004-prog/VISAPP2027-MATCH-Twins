@@ -19,12 +19,12 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   864/2760  139.3 min
   912/2760  141.6 min
   960/2760  144.5 min
-1008/2616  124.8 min
-  1056/2616  132.2 min
-  1104/2616  139.1 min
-  1152/2616  146.0 min
-  1200/2616  153.9 min
-  1248/2616  162.4 min
+  1008/2808  148.5 min
+  1056/2808  153.7 min
+  1104/2808  158.3 min
+  1152/2808  161.2 min
+  1200/2760  161.9 min
+1248/2616  162.4 min
   1296/2616  169.8 min
   1344/2616  179.0 min
   1392/2616  185.5 min
@@ -43,3 +43,8 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   2016/2616  248.6 min
   2064/2616  250.7 min
   2112/2616  253.2 min
+  2160/2616  255.4 min
+  2208/2616  264.4 min
+  2256/2616  267.3 min
+  2304/2616  269.0 min
+  2352/2616  270.4 min
