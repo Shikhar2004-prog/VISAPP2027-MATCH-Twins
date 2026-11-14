@@ -83,3 +83,15 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   2592/3000  611.4 min
   2624/3000  616.8 min
   2656/3000  620.5 min
+  2688/3000  623.9 min
+  2720/3000  627.8 min
+  2752/3000  631.5 min
+  2784/3000  636.7 min
+  2816/3000  641.7 min
+  2848/3000  646.6 min
+  2880/3000  651.2 min
+  2912/3000  656.1 min
+  2944/3000  660.7 min
+  2976/3000  664.4 min
+  3000/3000  667.7 min
+FINISHED llavaov7b gqa_eval main

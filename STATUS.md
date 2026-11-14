@@ -1,10 +1,6 @@
-# Status (2026-11-14 11:18 UTC)
+# Status (2026-11-14 12:05 UTC)
 
-**Jobs:** 106 finished (2 failed), 1 running, 0 queued.
-
-Running now:
-
-- `python 03_probe.py llavaov7b gqa_eval main --bs 8`
+**Jobs:** 107 finished (2 failed), 0 running, 0 queued.
 
 Failed:
 - `11-14 02:59 END(143) gpu6: bash eval_adapter.sh qwen25vl3b match_m2d1t1 ops`
@@ -34,7 +30,7 @@ Failed:
 | internvl3_2b | pope_eval | 914 | 0.899 | 0.384 | 0.392 | 0.011 | 0.381 | -0.002 |
 | internvl3_8b | gqa_eval | 2418 | 0.742 | 0.256 | 0.275 | 0.027 | 0.226 | 0.006 |
 | internvl3_8b | pope_eval | 914 | 0.949 | 0.329 | 0.334 | 0.004 | 0.324 | -0.001 |
-| llavaov7b | gqa_eval | 2190 | 0.721 | 0.283 | 0.290 | 0.012 | 0.237 | 0.002 |
+| llavaov7b | gqa_eval | 2418 | 0.731 | 0.279 | 0.287 | 0.012 | 0.232 | 0.001 |
 | llavaov7b | pope_eval | 914 | 0.889 | 0.417 | 0.420 | 0.003 | 0.384 | -0.001 |
 | qwen25vl3b+cfunk | gqa_eval | 2418 | 0.653 | 0.377 | 0.579 | 0.213 | 0.322 | 0.194 |
 | qwen25vl3b+cfunk | pope_eval | 914 | 0.941 | 0.367 | 0.828 | 0.514 | 0.243 | 0.430 |
