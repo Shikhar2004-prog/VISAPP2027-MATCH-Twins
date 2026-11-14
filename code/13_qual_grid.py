@@ -26,11 +26,11 @@ def outline(ax, mask, col):
         ax.plot(np.r_[c[:, 0], c[0, 0]], np.r_[c[:, 1], c[0, 1]], color=col, lw=1.1, ls=(0, (3, 1.5)))
 
 
-FW, FH = 7.05, 3.24
+FW, FH = 7.05, 2.86
 fig = plt.figure(figsize=(FW, FH))
 F = lambda x, y, w, h: [x / FW, y / FH, w / FW, h / FH]
-BW, BH = 3.45, 1.56
-IW, IH = 1.05, 0.74
+BW, BH = 3.45, 1.37
+IW, IH = 0.98, 0.62
 for i, (qid, cat, col, desc) in enumerate(EX):
     bx, by = 0.04 + (i % 2) * (BW + 0.08), FH - (i // 2 + 1) * (BH + 0.06)
     fig.patches.append(FancyBboxPatch((bx / FW, by / FH), BW / FW, BH / FH, boxstyle="round,pad=0,rounding_size=0.015",

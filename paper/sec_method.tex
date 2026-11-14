@@ -19,7 +19,14 @@ where $\tau(\cdot)\ge 0$ with $\tau(\emptyset)=0$ is the \emph{evidence effect},
 \noindent Under (\ref{eq:model}), $\mathbb{E}[D]=\eta_o\tau(R)+\alpha_o(R)$. The naive drop mixes two operator-dependent nuisances: \emph{leakage} ($\eta_o<1$) and \emph{artifact} ($\alpha_o\neq0$). Two masking studies on the same model can therefore disagree for either reason, and a naive drop cannot tell which.
 
 \subsection{The Twin Estimator}
-\noindent A \emph{twin} of $R$ is a translate $R'=R+\delta$ that keeps the exact shape and area of $R$, lies fully inside the image and overlaps the forbidden set $F$ (the evidence plus every same-category object, dilated by 4\,px) by at most 10\% of $|R|$. We draw $K$ distinct twins $R'_1,\dots,R'_K$ by rejection sampling.
+\noindent A \emph{twin} of $R$ is a translate $R'=R+\delta$ that keeps the exact shape and area of $R$, lies fully inside the image and overlaps the forbidden set $F$ (the evidence plus every same-category object, dilated by 4\,px) by at most 10\% of $|R|$. We draw $K$ distinct twins $R'_1,\dots,R'_K$ by rejection sampling (Figure~\ref{fig:twinbuild}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/twin_build.pdf}
+\caption{\textbf{Building twins.} The evidence $R$ (orange) is translated to random positions; a placement is kept only if it stays inside the image and overlaps the forbidden region $F$ (evidence and same-category objects, dilated) by at most 10\%. Accepted twins (blue) have exactly the shape and area of $R$ but hide nothing the question needs; rejected candidates (gray) would clip the evidence.}
+\label{fig:twinbuild}
+\end{figure}
 
 \begin{assumption}[Twin exchangeability]\label{as:exch}
 Artifacts are exchangeable under admissible translations: $\mathbb{E}[\alpha_o(R'_k)\mid R]=\mathbb{E}[\alpha_o(R)\mid R]$, and $\tau(R'_k\cap R)=0$.

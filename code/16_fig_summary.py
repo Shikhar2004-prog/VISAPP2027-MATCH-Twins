@@ -19,7 +19,7 @@ NAMES = {"smolvlm256m": "SmolVLM-256M", "smolvlm500m": "SmolVLM-500M", "smolvlm2
          "llavaov7b": "LLaVA-OV-7B", "internvl3_8b": "InternVL3-8B", "qwen3vl8b": "Qwen3-VL-8B"}
 SMOL = {"smolvlm256m", "smolvlm500m", "smolvlm2b"}
 
-fig, axes = plt.subplots(1, 2, figsize=(7.05, 2.45), gridspec_kw=dict(width_ratios=[1, 1.08]))
+fig, axes = plt.subplots(1, 2, figsize=(7.05, 2.25), gridspec_kw=dict(width_ratios=[1, 1.08]))
 
 # ---------------- (a) accuracy vs grounded share
 ax = axes[0]

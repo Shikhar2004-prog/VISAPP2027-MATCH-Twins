@@ -29,7 +29,7 @@ def fig_decomp():
     D = J("decomp")
     dss = [(d, t) for d, t in [("gqa_eval", "GQA-Evidence"), ("pope_eval", "POPE-Evidence (yes items)")]
            if any(k.endswith(f"|{d}|nec") and "+" not in k for k in D)]
-    fig, axes = plt.subplots(1, len(dss), figsize=(3.45 * len(dss), 2.45), squeeze=False)
+    fig, axes = plt.subplots(1, len(dss), figsize=(3.45 * len(dss), 1.9), squeeze=False)
     parts = [("free", "evidence-free support $p_E$", "#c9c7bf", ""), ("evidence", "evidence (twin DiD)", C["blue"], ""),
              ("artifact", "mask artifact", C["orange"], "////")]
     for ax, (ds, title) in zip(axes[0], dss):
@@ -103,7 +103,7 @@ def fig_ops():
         return
     ops = ["gray", "black", "blur", "noise", "inpaint"]
     cols = [C["violet"], C["blue"], C["aqua"], C["orange"], C["magenta"], C["green"]]
-    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.25))
+    fig, axes = plt.subplots(2, 1, figsize=(3.35, 3.35))
     x = np.arange(len(ops))
     ax = axes[0]
     for i, m in enumerate(ms):
@@ -114,9 +114,10 @@ def fig_ops():
     ax.axhline(1, color=C["ink2"], lw=0.5)
     ax.set_xticks(x); ax.set_xticklabels(ops)
     ax.set_ylabel("effect relative to gray")
-    ax.set_title("(a) evidence effect by operator (solid: twin DiD, dotted: naive)", fontsize=7.8, loc="left", fontweight="bold")
+    ax.set_title("(a) evidence effect relative to gray\n     (solid: twin DiD, dotted: naive drop)", fontsize=7.6, loc="left", fontweight="bold")
     ax.grid(axis="y", color=C["grid"], lw=0.5); ax.set_axisbelow(True)
-    ax.legend(fontsize=6.8, loc="upper left", frameon=False)
+    ax.legend(fontsize=6.6, loc="upper left", frameon=False, ncol=2, columnspacing=0.8, handlelength=1.4)
+    ax.set_ylim(0.65, 1.55)
     ax = axes[1]
     w = 0.8 / len(ms)
     for i, m in enumerate(ms):

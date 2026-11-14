@@ -33,7 +33,7 @@ def pope_table():
 
 def ops_table():
     O = J("ops")
-    ms = [m for m in NAMES if f"{m}|pope_eval" in O][:3]
+    ms = [m for m in NAMES if f"{m}|pope_eval" in O][:4]
     if not ms:
         open(f"{T}/ops.tex", "w").write(""); return
     ops = ["gray", "black", "blur", "noise", "inpaint"]
@@ -49,12 +49,12 @@ def ops_table():
         prior = f3(O[f"{ms[0]}|pope_eval"][op]["prior"][0])
         rows.append(f"\\textsc{{{op}}} & " + " & ".join(cells) + f" & {prior} \\\\")
     n = O[f"{ms[0]}|pope_eval"]["gray"]["n"]
-    s = ("\\begin{table}[t]\n\\centering\\footnotesize\\setlength{\\tabcolsep}{2.4pt}\n"
+    s = ("\\begin{table*}[t]\n\\centering\\small\\setlength{\\tabcolsep}{4.2pt}\n"
          f"\\caption{{Operator study on POPE-Evidence yes-items ($n={n}$). $D$: naive drop, $\\hat\\Delta$: twin DiD (nats); "
          "flip$_T$: correct answers lost under a twin; prior: $p(\\text{yes})$ of the first model for a fully masked image.}\n\\label{tab:ops}\n"
          "\\begin{tabular}{l" + "ccc" * len(ms) + "c}\n\\toprule\n"
          f" & {head} & \\\\\n{cm}\n"
-         f"Op. & {sub} & prior \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
+         f"Op. & {sub} & prior \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table*}\n")
     open(f"{T}/ops.tex", "w").write(s)
 
 

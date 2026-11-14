@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  14 NOV 2026 14:44
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  14 NOV 2026 15:02
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -856,39 +856,50 @@ File: figs/arch_P.png Graphic file (type png)
 Package pdftex.def Info: figs/arch_P.png  used on input line 117.
 (pdftex.def)             Requested size: 56.9055pt x 37.93459pt.
 )
-Underfull \hbox (badness 3333) in paragraph at lines 25--26
+<figs/twin_build.pdf, id=78, 225.39679pt x 179.18112pt>
+File: figs/twin_build.pdf Graphic file (type pdf)
+<use figs/twin_build.pdf>
+Package pdftex.def Info: figs/twin_build.pdf  used on input line 26.
+(pdftex.def)             Requested size: 213.41443pt x 169.65785pt.
+
+Underfull \hbox (badness 3333) in paragraph at lines 32--33
 []\OT1/ptm/b/n/10 Assumption 2 \OT1/ptm/m/n/10 (Twin ex-change-abil-ity)\OT1/pt
 m/b/n/10 . []\OT1/ptm/m/it/10 Ar-ti-facts
  []
 
 
-Underfull \hbox (badness 3088) in paragraph at lines 25--26
+Underfull \hbox (badness 3088) in paragraph at lines 32--33
 \OT1/ptm/m/it/10 are ex-change-able un-der ad-mis-si-ble trans-la-tions:
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 36--37
+Underfull \hbox (badness 10000) in paragraph at lines 43--44
 []\OT1/ptm/b/n/10 Proposition 1 \OT1/ptm/m/n/10 (Iden-ti-fi-ca-tion)\OT1/ptm/b/
 n/10 . []\OT1/ptm/m/it/10 Un-der As-sump-
  []
 
 [3] [4 <./figs/arch_O.png (PNG copy)> <./figs/arch_T.png (PNG copy)> <./figs/ar
-ch_E.png (PNG copy)> <./figs/arch_P.png (PNG copy)>]
-Underfull \hbox (badness 2894) in paragraph at lines 81--82
+ch_E.png (PNG copy)> <./figs/arch_P.png (PNG copy)> <./figs/twin_build.pdf>]
+Underfull \hbox (badness 2894) in paragraph at lines 88--89
 \OT1/ptm/b/n/10 Why matched con-trols rule out mask short-
  []
 
 
-Underfull \hbox (badness 2351) in paragraph at lines 84--85
+Underfull \hbox (badness 2351) in paragraph at lines 91--92
 \OT1/ptm/m/it/10 term is min-imised at $\OML/ptmcm/m/it/10 g[] \OMS/pzccm/m/n/1
 0 ^^Q \OT1/ptmcm/m/n/10 0$\OT1/ptm/m/it/10 . (ii) The naive
  []
 
 ) (./sec_setup.tex
-Underfull \hbox (badness 1565) in paragraph at lines 93--1
+Underfull \hbox (badness 1565) in paragraph at lines 100--1
 \OT1/ptm/m/n/10 At test time no ev-i-dence an-no-ta-tion ex-ists. A
  []
 
+<figs/op_gallery.pdf, id=138, 397.756pt x 107.91559pt>
+File: figs/op_gallery.pdf Graphic file (type pdf)
+<use figs/op_gallery.pdf>
+Package pdftex.def Info: figs/op_gallery.pdf  used on input line 6.
+(pdftex.def)             Requested size: 449.59116pt x 121.9794pt.
 [5]) (./sec_results.tex (./tables/main.tex)
 Underfull \hbox (badness 1275) in paragraph at lines 10--11
 []\OT1/ptm/m/n/10 Accuracy and ground-ing do not rank mod-els
@@ -900,50 +911,65 @@ Underfull \hbox (badness 1783) in paragraph at lines 10--11
 1/ptm/m/n/10 or-
  []
 
-<figs/bytype.pdf, id=95, 500.42279pt x 148.30162pt>
+[6 <./figs/op_gallery.pdf>]
+<figs/bytype.pdf, id=186, 500.42279pt x 148.30162pt>
 File: figs/bytype.pdf Graphic file (type pdf)
 <use figs/bytype.pdf>
 Package pdftex.def Info: figs/bytype.pdf  used on input line 14.
 (pdftex.def)             Requested size: 213.41443pt x 63.24571pt.
-<figs/summary.pdf, id=96, 502.04028pt x 175.50496pt>
+<figs/summary.pdf, id=187, 502.04028pt x 161.05096pt>
 File: figs/summary.pdf Graphic file (type pdf)
 <use figs/summary.pdf>
 Package pdftex.def Info: figs/summary.pdf  used on input line 21.
-(pdftex.def)             Requested size: 449.59116pt x 157.17102pt.
-<figs/decomp.pdf, id=97, 495.36943pt x 191.20923pt>
+(pdftex.def)             Requested size: 449.59116pt x 144.22693pt.
+<figs/decomp.pdf, id=188, 495.36943pt x 148.67834pt>
 File: figs/decomp.pdf Graphic file (type pdf)
 <use figs/decomp.pdf>
 Package pdftex.def Info: figs/decomp.pdf  used on input line 30.
-(pdftex.def)             Requested size: 413.62303pt x 159.6635pt.
-[6 <./figs/bytype.pdf>]
-Underfull \hbox (badness 1168) in paragraph at lines 45--46
-\OT1/ptm/b/n/10 Artifact-free mod-els. \OT1/ptm/m/n/10 For Qwen2.5-VL-3B and
+(pdftex.def)             Requested size: 413.62303pt x 124.14935pt.
+
+Underfull \hbox (badness 1072) in paragraph at lines 39--40
+\OT1/ptm/b/n/10 Is the twin it-self a valid con-trol? \OT1/ptm/m/n/10 Across al
+l
  []
 
-[7 <./figs/summary.pdf>] (./tables/ops.tex
-Overfull \hbox (40.1869pt too wide) in paragraph at lines 5--18
- [][] 
- []
-
-)
-<figs/ops.pdf, id=155, 502.0058pt x 159.03918pt>
-File: figs/ops.pdf Graphic file (type pdf)
-<use figs/ops.pdf>
-Package pdftex.def Info: figs/ops.pdf  used on input line 55.
-(pdftex.def)             Requested size: 213.41443pt x 67.61137pt.
-<figs/qual.pdf, id=156, 509.50351pt x 234.1548pt>
+<figs/qual.pdf, id=189, 509.50351pt x 206.6922pt>
 File: figs/qual.pdf Graphic file (type pdf)
 <use figs/qual.pdf>
-Package pdftex.def Info: figs/qual.pdf  used on input line 69.
-(pdftex.def)             Requested size: 449.59116pt x 206.62137pt.
- [8 <./figs/decomp.pdf> <./figs/ops.pdf>]
-<figs/shortcut.pdf, id=202, 249.3315pt x 124.3044pt>
+Package pdftex.def Info: figs/qual.pdf  used on input line 45.
+(pdftex.def)             Requested size: 449.59116pt x 182.38799pt.
+[7 <./figs/bytype.pdf>]
+<figs/ops.pdf, id=212, 241.60176pt x 238.83865pt>
+File: figs/ops.pdf Graphic file (type pdf)
+<use figs/ops.pdf>
+Package pdftex.def Info: figs/ops.pdf  used on input line 60.
+(pdftex.def)             Requested size: 213.41443pt x 210.97678pt.
+ [8 <./figs/summary.pdf> <./figs/decomp.pdf>]
+<figs/shortcut.pdf, id=272, 249.3315pt x 124.3044pt>
 File: figs/shortcut.pdf Graphic file (type pdf)
 <use figs/shortcut.pdf>
-Package pdftex.def Info: figs/shortcut.pdf  used on input line 82.
+Package pdftex.def Info: figs/shortcut.pdf  used on input line 78.
 (pdftex.def)             Requested size: 213.41443pt x 106.39894pt.
- (./tables/train.tex) [9 <./figs/qual.pdf> <./figs/shortcut.pdf>] (./tables/aud
-it.tex
+
+(./tables/train.tex) [9 <./figs/qual.pdf> <./figs/ops.pdf> <./figs/shortcut.pdf
+>]
+Underfull \hbox (badness 10000) in paragraph at lines 89--90
+\OT1/ptm/b/n/10 MATCH. \OT1/ptm/m/n/10 Four con-fig-u-ra-tions ($\OML/ptmcm/m/i
+t/10 m[]\OMS/pzccm/m/n/10 f\OT1/ptmcm/m/n/10 1\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m
+/n/10 2\OMS/pzccm/m/n/10 g$\OT1/ptm/m/n/10 ,
+ []
+
+
+Underfull \hbox (badness 7504) in paragraph at lines 89--90
+\OML/ptmcm/m/it/10 ^^U[][]\OMS/pzccm/m/n/10 f\OT1/ptmcm/m/n/10 0\OML/ptmcm/m/it
+/10 :\OT1/ptmcm/m/n/10 25\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/i
+t/10 :\OT1/ptmcm/m/n/10 5\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 1\OMS/pzccm/m/n
+/10 g$\OT1/ptm/m/n/10 , $\OML/ptmcm/m/it/10 ^^U[][]\OMS/pzccm/m/n/10 f\OT1/ptmc
+m/m/n/10 0\OML/ptmcm/m/it/10 :\OT1/ptmcm/m/n/10 5\OML/ptmcm/m/it/10 ; \OT1/ptmc
+m/m/n/10 1\OMS/pzccm/m/n/10 g$\OT1/ptm/m/n/10 ) were com-pared
+ []
+
+(./tables/audit.tex
 Overfull \hbox (41.67201pt too wide) in paragraph at lines 5--21
  [][] 
  []
@@ -971,13 +997,13 @@ L3 programming layer <2024-01-22>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 16739 strings out of 476182
- 330304 string characters out of 5795596
- 1965975 words of memory out of 5000000
- 38346 multiletter control sequences out of 15000+600000
+ 16746 strings out of 476182
+ 330590 string characters out of 5795596
+ 1961975 words of memory out of 5000000
+ 38356 multiletter control sequences out of 15000+600000
  636634 words of font info for 173 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 84i,19n,87p,1469b,1464s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,19n,87p,1421b,1464s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texli
@@ -989,10 +1015,10 @@ ymbol/usyr.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb>
 </usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/tex
 live/texmf-dist/fonts/type1/urw/times/utmri8a.pfb></usr/share/texlive/texmf-dis
 t/fonts/type1/urw/zapfchan/uzcmi8a.pfb>
-Output written on main.pdf (12 pages, 1483377 bytes).
+Output written on main.pdf (12 pages, 1782608 bytes).
 PDF statistics:
- 371 PDF objects out of 1000 (max. 8388607)
- 205 compressed objects within 3 object streams
+ 459 PDF objects out of 1000 (max. 8388607)
+ 254 compressed objects within 3 object streams
  0 named destinations out of 1000 (max. 500000)
- 68 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 78 words of extra memory for PDF output out of 10000 (max. 10000000)
 
