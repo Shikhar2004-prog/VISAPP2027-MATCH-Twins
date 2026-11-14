@@ -75,18 +75,37 @@
   4800/10146  86.4 min
   4864/10146  87.6 min
   4928/10146  88.6 min
-        ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
-    return forward_call(*args, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
-    output = func(self, *args, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1528, in forward
-    outputs = self.model(
-        input_ids=input_ids,
-    ...<14 lines>...
-        **kwargs,
-    )
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+  4992/10146  89.7 min
+  5056/10146  90.5 min
+  5120/10146  91.4 min
+  5184/10146  92.2 min
+  5248/10146  93.1 min
+  5312/10146  94.3 min
+  5376/10146  95.2 min
+  5440/10146  96.8 min
+  5504/10146  98.3 min
+  5568/10146  99.8 min
+  5632/10146  100.7 min
+  5696/10146  101.5 min
+  5760/10146  103.3 min
+  5824/10146  104.4 min
+  5888/10146  105.3 min
+  5952/10146  106.4 min
+  6016/10146  107.3 min
+  6080/10146  108.3 min
+  6144/10146  109.3 min
+  6208/10146  110.0 min
+  6272/10146  110.9 min
+  6336/10146  112.2 min
+  6400/10146  113.2 min
+  6464/10146  114.0 min
+  6528/10146  115.1 min
+  6592/10146  116.0 min
+  6656/10146  116.8 min
+  6720/10146  117.5 min
+  6784/10146  118.5 min
+  6848/10146  119.3 min
+ll_impl
     return self._call_impl(*args, **kwargs)
            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^  7232/12578  108.6 min
   7296/12578  109.9 min
@@ -149,32 +168,32 @@
   10944/12578  195.3 min
   11008/12578  196.6 min
   11072/12578  197.7 min
-
-  11200/12578  170.0 min
-  11264/12578  171.5 min
-  11328/12578  173.3 min
-  11392/12578  175.1 min
-  11456/12578  176.9 min
-  11520/12578  178.6 min
-  11584/12578  180.0 min
-  11648/12578  181.1 min
-  11712/12578  182.4 min
-  11776/12578  183.7 min
-  11840/12578  185.4 min
-  11904/12578  186.9 min
-  11968/12578  188.2 min
-  12032/12578  189.5 min
-  12096/12578  191.4 min
-  12160/12578  193.0 min
-  12224/12578  194.1 min
-  12288/12578  195.4 min
-  12352/12578  197.2 min
-  12416/12578  199.0 min
-  12480/12578  200.9 min
-  12544/12578  202.2 min
-  12578/12578  203.1 min
-FINISHED qwen25vl3b+match_m2d1t1 gqa_testdev plain
-a3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+  11136/12578  198.8 min
+  11200/12578  199.9 min
+  11264/12578  201.2 min
+  11328/12578  202.4 min
+  11392/12578  203.5 min
+  11456/12578  204.9 min
+  11520/12578  206.1 min
+  11584/12578  207.6 min
+  11648/12578  208.8 min
+  11712/12578  210.3 min
+  11776/12578  211.6 min
+  11840/12578  212.7 min
+  11904/12578  214.0 min
+  11968/12578  215.2 min
+  12032/12578  216.4 min
+  12096/12578  217.4 min
+  12160/12578  218.6 min
+  12224/12578  219.7 min
+  12288/12578  220.7 min
+  12352/12578  222.1 min
+  12416/12578  223.3 min
+  12480/12578  224.5 min
+  12544/12578  225.8 min
+  12578/12578  226.4 min
+FINISHED qwen25vl3b+naive gqa_testdev plain
+/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
     return forward_call(*args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 283, in forward
     hidden_states = hidden_states + self.attn(
