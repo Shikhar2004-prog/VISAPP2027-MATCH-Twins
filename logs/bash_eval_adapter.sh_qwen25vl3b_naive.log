@@ -60,3 +60,9 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   2784/3000  222.0 min
   2832/3000  225.4 min
   2880/3000  228.9 min
+  2928/3000  232.7 min
+  2976/3000  236.8 min
+  3000/3000  239.0 min
+FINISHED qwen25vl3b+naive gqa_eval main
+[qwen25vl3b+naive] pope_eval/main: 2189 todo, 0 done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
