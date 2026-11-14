@@ -53,24 +53,18 @@ Chen, L., Yan, X., Xiao, J., Zhang, H., Pu, S., and Zhuang, Y. (2020).
 \newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
   Recognition (CVPR)}.
 
-\bibitem[Dai et~al., 2026]{seeingnotenough2026}
-Dai, Y., Huang, B., Zhang, H., and Xie, H. (2026).
-\newblock Seeing is not enough: Vision-language models perceive evidence but
-  fail to act.
-\newblock {\em arXiv preprint arXiv:2609.22588}.
-
-\bibitem[Ding et~al., 2025]{edct2025}
-Ding, S., Vasa, S., and Ramadwar, A. (2025).
-\newblock Explanation-driven counterfactual testing for faithfulness in
-  vision-language model explanations.
-\newblock In {\em NeurIPS 2025 Workshop on Regulatable ML}.
-
 \bibitem[Favero et~al., 2024]{m3id2024}
 Favero, A., Zancato, L., Trager, M., Choudhary, S., Perera, P., Achille, A.,
   Swaminathan, A., and Soatto, S. (2024).
 \newblock Multi-modal hallucination control by visual information grounding.
 \newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
   Recognition (CVPR)}.
+
+\bibitem[Fu et~al., 2024]{blink2024}
+Fu, X., Hu, Y., Li, B., Feng, Y., Wang, H., Lin, X., Roth, D., Smith, N.~A.,
+  Ma, W.-C., and Krishna, R. (2024).
+\newblock {BLINK}: Multimodal large language models can see but not perceive.
+\newblock In {\em European Conference on Computer Vision (ECCV)}.
 
 \bibitem[Geifman and El-Yaniv, 2017]{geifman2017}
 Geifman, Y. and El-Yaniv, R. (2017).
@@ -84,11 +78,13 @@ Goyal, Y., Khot, T., Summers-Stay, D., Batra, D., and Parikh, D. (2017).
 \newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
   Recognition (CVPR)}.
 
-\bibitem[Guan et~al., 2026]{answerevidence2026}
-Guan, R., Hu, R., Chen, S., et~al. (2026).
-\newblock Answer with evidence: Consistency-aware grounded visual question
-  answering for roadside traffic scenes.
-\newblock {\em arXiv preprint arXiv:2610.05274}.
+\bibitem[Guan et~al., 2024]{hallusionbench2024}
+Guan, T., Liu, F., Wu, X., Xian, R., Li, Z., Liu, X., Wang, X., Chen, L.,
+  Huang, F., Yacoob, Y., Manocha, D., and Zhou, T. (2024).
+\newblock {HallusionBench}: An advanced diagnostic suite for entangled language
+  hallucination and visual illusion in large vision-language models.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
 
 \bibitem[Hase et~al., 2021]{hase2021}
 Hase, P., Xie, H., and Bansal, M. (2021).
@@ -107,6 +103,14 @@ Hu, E.~J., Shen, Y., Wallis, P., Allen-Zhu, Z., Li, Y., Wang, S., Wang, L., and
 \newblock {LoRA}: Low-rank adaptation of large language models.
 \newblock In {\em International Conference on Learning Representations (ICLR)}.
 
+\bibitem[Huang et~al., 2024]{opera2024}
+Huang, Q., Dong, X., Zhang, P., Wang, B., He, C., Wang, J., Lin, D., Zhang, W.,
+  and Yu, N. (2024).
+\newblock {OPERA}: Alleviating hallucination in multi-modal large language
+  models via over-trust penalty and retrospection-allocation.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
+
 \bibitem[Hudson and Manning, 2019]{gqa2019}
 Hudson, D.~A. and Manning, C.~D. (2019).
 \newblock {GQA}: A new dataset for real-world visual reasoning and
@@ -114,31 +118,12 @@ Hudson, D.~A. and Manning, C.~D. (2019).
 \newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
   Recognition (CVPR)}.
 
-\bibitem[Jojic et~al., 2026]{csgr2026}
-Jojic, M., Li, Z., and Zhou, B. (2026).
-\newblock Don't just look, intervene: Perturbation based region labeling for
-  {VQA} images.
-\newblock {\em arXiv preprint arXiv:2609.13228}.
-
-\bibitem[Lan et~al., 2026]{seeingwithout2026}
-Lan, Z., Sun, L., Walter, M.~R., and Zhou, J. (2026).
-\newblock Seeing without looking: Do vision-language benchmarks really test
-  vision?
-\newblock In {\em CVPR 2026 Workshop on Grounded Retrieval and Agentic
-  Intelligence for Vision-Language (GRAIL-V)}.
-
 \bibitem[Lee et~al., 2025]{vlindbench2024}
 Lee, K.-i., Kim, M., Yoon, S., Kim, M., Lee, D., Koh, H., and Jung, K. (2025).
 \newblock {VLind-Bench}: Measuring language priors in large vision-language
   models.
 \newblock In {\em Findings of the Association for Computational Linguistics:
   NAACL}.
-
-\bibitem[Lee and Hwang, 2026]{vig2026}
-Lee, S. and Hwang, S. (2026).
-\newblock Focusing where vision matters: Selective training for large vision
-  language models via visual information gain.
-\newblock In {\em International Conference on Machine Learning (ICML)}.
 
 \bibitem[Leng et~al., 2024]{vcd2024}
 Leng, S., Zhang, H., Chen, G., Li, X., Lu, S., Miao, C., and Bing, L. (2024).
@@ -172,42 +157,10 @@ Lin, T.-Y., Maire, M., Belongie, S., Hays, J., Perona, P., Ramanan, D.,
 \newblock Microsoft {COCO}: Common objects in context.
 \newblock In {\em European Conference on Computer Vision (ECCV)}.
 
-\bibitem[Liu et~al., 2025]{seeingbutnot2025}
-Liu, Z., Chen, Z., Liu, H., Luo, C., Tang, X., Wang, S., Zeng, J., Dai, Z.,
-  Shi, Z., Wei, T., Dumoulin, B., and Tong, H. (2025).
-\newblock Seeing but not believing: Probing the disconnect between visual
-  attention and answer correctness in {VLMs}.
-\newblock {\em arXiv preprint arXiv:2510.17771}.
-
-\bibitem[Luo et~al., 2024]{vilp2025}
-Luo, T., Cao, A., Lee, G., Johnson, J., and Lee, H. (2024).
-\newblock Probing visual language priors in {VLMs}.
-\newblock {\em arXiv preprint arXiv:2501.00569}.
-
-\bibitem[Ma et~al., 2026a]{citevqa2026}
-Ma, D., Li, J., Wang, Z., et~al. (2026a).
-\newblock {CiteVQA}: Benchmarking evidence attribution for trustworthy document
-  intelligence.
-\newblock {\em arXiv preprint arXiv:2605.12882}.
-
-\bibitem[Ma et~al., 2026b]{visipbench2026}
-Ma, L., Zhuang, Y., Deng, J., and Ren, F. (2026b).
-\newblock Seeing is believing: Benchmarking and mitigating the interference of
-  language priors on visual perception in {MLLMs}.
-\newblock {\em arXiv preprint arXiv:2610.21902}.
-
 \bibitem[Marafioti et~al., 2025]{smolvlm2025}
 Marafioti, A., Zohar, O., Farr{\'e}, M., et~al. (2025).
 \newblock {SmolVLM}: Redefining small and efficient multimodal models.
 \newblock {\em arXiv preprint arXiv:2504.05299}.
-
-\bibitem[Menzat et~al., 2026]{cot_cf2026}
-Menzat, B., S{\"u}ss, M., Wang, R., Steinegger, B., Lukasiewicz, T., and
-  Camburu, O.-M. (2026).
-\newblock Counterfactual tests for measuring chain-of-thought faithfulness in
-  visual language models.
-\newblock In {\em Findings of the Association for Computational Linguistics:
-  EMNLP}.
 
 \bibitem[Rahmanzadehgervi et~al., 2024]{vlmblind2024}
 Rahmanzadehgervi, P., Bolton, L., Taesiri, M.~R., and Nguyen, A.~T. (2024).
@@ -219,12 +172,6 @@ Reich, D., Putze, F., and Schultz, T. (2023).
 \newblock Measuring faithful and plausible visual grounding in {VQA}.
 \newblock In {\em Findings of the Association for Computational Linguistics:
   EMNLP}.
-
-\bibitem[Rodriguez and Rohrbach, 2026]{sieves2026}
-Rodriguez, H.~G. and Rohrbach, M. (2026).
-\newblock {SIEVES}: Selective prediction generalizes through visual evidence
-  scoring.
-\newblock {\em arXiv preprint arXiv:2604.25855}.
 
 \bibitem[Rong et~al., 2022]{road2022}
 Rong, Y., Leemann, T., Borisov, V., Kasneci, G., and Kasneci, E. (2022).
@@ -251,12 +198,6 @@ Shrestha, R., Kafle, K., and Kanan, C. (2020).
 \newblock A negative case analysis of visual grounding methods for {VQA}.
 \newblock In {\em Annual Meeting of the Association for Computational
   Linguistics (ACL)}.
-
-\bibitem[Singla et~al., 2026]{seeorguess2026}
-Singla, P., Garg, S., Singh, V., and Chopra, P. (2026).
-\newblock Do vision-language models see or guess? measuring and reducing
-  textual-prior reliance with a phrasing-controlled benchmark.
-\newblock {\em arXiv preprint arXiv:2606.10400}.
 
 \bibitem[Srinivasan et~al., 2024]{recoverr2024}
 Srinivasan, T., Hessel, J., Gupta, T., Lin, B.~Y., Choi, Y., Thomason, J., and
@@ -286,12 +227,6 @@ Tong, S., Liu, Z., Zhai, Y., Ma, Y., LeCun, Y., and Xie, S. (2024b).
 \newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
   Recognition (CVPR)}.
 
-\bibitem[Vo et~al., 2025]{vlmbiased2025}
-Vo, A., Nguyen, K.-N., Taesiri, M.~R., Dang, V.~T., Nguyen, A.~T., and Kim, D.
-  (2025).
-\newblock Vision language models are biased.
-\newblock {\em arXiv preprint arXiv:2505.23941}.
-
 \bibitem[Wan et~al., 2024]{crg2024}
 Wan, D., Cho, J., Stengel-Eskin, E., and Bansal, M. (2024).
 \newblock Contrastive region guidance: Improving grounding in vision-language
@@ -311,12 +246,11 @@ Whitehead, S., Petryk, S., Shakib, V., Gonzalez, J., Darrell, T., Rohrbach, A.,
   incorrectly.
 \newblock In {\em European Conference on Computer Vision (ECCV)}.
 
-\bibitem[Xu et~al., 2025]{defacto2025}
-Xu, T., Jing, H., Li, Y., Wei, Y., Feng, J., Chen, G., Gao, H., Zhang, T., and
-  Chen, F. (2025).
-\newblock {DeFacto}: Counterfactual thinking with images for enforcing
-  evidence-grounded and faithful reasoning.
-\newblock {\em arXiv preprint arXiv:2509.20912}.
+\bibitem[Wu and Xie, 2024]{vstar2024}
+Wu, P. and Xie, S. (2024).
+\newblock {V*}: Guided visual search as a core mechanism in multimodal {LLMs}.
+\newblock In {\em IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition (CVPR)}.
 
 \bibitem[Zeiler and Fergus, 2014]{zeiler2014}
 Zeiler, M.~D. and Fergus, R. (2014).
@@ -328,11 +262,6 @@ Zhang, J., Khayatkhoei, M., Chhikara, P., and Ilievski, F. (2025).
 \newblock {MLLMs} know where to look: Training-free perception of small visual
   details with multimodal {LLMs}.
 \newblock In {\em International Conference on Learning Representations (ICLR)}.
-
-\bibitem[Zhou et~al., 2026]{visualignorance2026}
-Zhou, R., Zhang, Q., and Wang, Y. (2026).
-\newblock Diagnosing visual ignorance in vision-language models.
-\newblock {\em arXiv preprint arXiv:2606.06890}.
 
 \bibitem[Zhu et~al., 2025]{internvl3_2025}
 Zhu, J., Wang, W., Chen, Z., et~al. (2025).

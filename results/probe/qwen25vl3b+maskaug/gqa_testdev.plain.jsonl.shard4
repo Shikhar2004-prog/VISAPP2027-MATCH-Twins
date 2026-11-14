@@ -1,0 +1,64 @@
+{"qid": "201303229", "O": {"pred": "tall", "c": 0, "lg": -1.319, "ly": null}}
+{"qid": "201079952", "O": {"pred": "curtain rod and curtain.", "c": 0, "lg": -5.0225, "ly": null}}
+{"qid": "201902993", "O": {"pred": "keyboard", "c": 1, "lg": -0.1225, "ly": null}}
+{"qid": "201637161", "O": {"pred": "white, orange, pink, yellow, red,", "c": 0, "lg": -1.043, "ly": null}}
+{"qid": "20120533", "O": {"pred": "aluminum", "c": 1, "lg": -0.0032, "ly": null}}
+{"qid": "2059565", "O": {"pred": "brown.", "c": 0, "lg": -2.7974, "ly": null}}
+{"qid": "201573918", "O": {"pred": "concrete.", "c": 1, "lg": -0.6687, "ly": null}}
+{"qid": "20797665", "O": {"pred": "no", "c": 1, "lg": -0.0, "ly": null}}
+{"qid": "20508243", "O": {"pred": "right", "c": 1, "lg": -0.0002, "ly": null}}
+{"qid": "201303404", "O": {"pred": "black and white striped.", "c": 0, "lg": -1.2004, "ly": null}}
+{"qid": "2076819", "O": {"pred": "dense", "c": 1, "lg": -0.3249, "ly": null}}
+{"qid": "201951776", "O": {"pred": "no", "c": 1, "lg": -0.5763, "ly": null}}
+{"qid": "20746468", "O": {"pred": "narrow", "c": 1, "lg": -0.0047, "ly": null}}
+{"qid": "20287551", "O": {"pred": "black", "c": 1, "lg": -0.2951, "ly": null}}
+{"qid": "20462076", "O": {"pred": "jacket.", "c": 0, "lg": -3.1822, "ly": null}}
+{"qid": "201935966", "O": {"pred": "shelf unit.", "c": 0, "lg": -0.3436, "ly": null}}
+{"qid": "20306767", "O": {"pred": "yes", "c": 1, "lg": -0.0003, "ly": null}}
+{"qid": "201497916", "O": {"pred": "computer monitor", "c": 0, "lg": -1.2527, "ly": null}}
+{"qid": "20899558", "O": {"pred": "blue and gray", "c": 0, "lg": -0.6196, "ly": null}}
+{"qid": "20300428", "O": {"pred": "traffic light", "c": 1, "lg": -1.1683, "ly": null}}
+{"qid": "201370428", "O": {"pred": "black and white", "c": 1, "lg": -0.0057, "ly": null}}
+{"qid": "20857175", "O": {"pred": "no\nbedding system is lying on top of", "c": 0, "lg": -0.002, "ly": null}}
+{"qid": "202081210", "O": {"pred": "no", "c": 1, "lg": -0.0163, "ly": null}}
+{"qid": "20541270", "O": {"pred": "right", "c": 1, "lg": -0.0089, "ly": null}}
+{"qid": "201480278", "O": {"pred": "no", "c": 1, "lg": -0.0112, "ly": null}}
+{"qid": "201370398", "O": {"pred": "silver and black.", "c": 0, "lg": -1.5804, "ly": null}}
+{"qid": "2097681", "O": {"pred": "computer monitor with black screen.", "c": 0, "lg": -1.6917, "ly": null}}
+{"qid": "201480696", "O": {"pred": "rectangular.", "c": 1, "lg": -0.9752, "ly": null}}
+{"qid": "20667494", "O": {"pred": "table", "c": 0, "lg": -1.2112, "ly": null}}
+{"qid": "201064812", "O": {"pred": "sofa.", "c": 1, "lg": -0.1287, "ly": null}}
+{"qid": "202243368", "O": {"pred": "black and white striped.", "c": 0, "lg": -1.6023, "ly": null}}
+{"qid": "201669504", "O": {"pred": "yes", "c": 1, "lg": -0.0026, "ly": null}}
+{"qid": "20285405", "O": {"pred": "clean", "c": 1, "lg": -0.1183, "ly": null}}
+{"qid": "201887286", "O": {"pred": "broccoli.", "c": 1, "lg": -0.2633, "ly": null}}
+{"qid": "202082102", "O": {"pred": "keyboard", "c": 0, "lg": -1.629, "ly": null}}
+{"qid": "20940166", "O": {"pred": "no", "c": 1, "lg": -0.0088, "ly": null}}
+{"qid": "20923256", "O": {"pred": "fire truck.", "c": 0, "lg": -3.4048, "ly": null}}
+{"qid": "20632010", "O": {"pred": "yes", "c": 1, "lg": -0.1606, "ly": null}}
+{"qid": "20692296", "O": {"pred": "book and soap dish.", "c": 0, "lg": -3.0297, "ly": null}}
+{"qid": "202243431", "O": {"pred": "car.", "c": 0, "lg": -4.1683, "ly": null}}
+{"qid": "20711546", "O": {"pred": "teddy bear", "c": 0, "lg": -1.1557, "ly": null}}
+{"qid": "201510327", "O": {"pred": "apple", "c": 0, "lg": -2.7412, "ly": null}}
+{"qid": "201663481", "O": {"pred": "yes", "c": 1, "lg": -0.0624, "ly": null}}
+{"qid": "201153292", "O": {"pred": "giraffe\ngiraffe\ngir", "c": 0, "lg": -0.0037, "ly": null}}
+{"qid": "201535714", "O": {"pred": "jacket.", "c": 0, "lg": -2.1151, "ly": null}}
+{"qid": "20503737", "O": {"pred": "yes", "c": 0, "lg": -0.9749, "ly": null}}
+{"qid": "20797833", "O": {"pred": "plant", "c": 0, "lg": -3.1562, "ly": null}}
+{"qid": "202106445", "O": {"pred": "yes", "c": 1, "lg": -0.0, "ly": null}}
+{"qid": "201621812", "O": {"pred": "speaker system speaker system speaker system speaker system speaker system", "c": 0, "lg": -0.4171, "ly": null}}
+{"qid": "20473110", "O": {"pred": "yes", "c": 1, "lg": -0.0001, "ly": null}}
+{"qid": "201759317", "O": {"pred": "glass.", "c": 1, "lg": -0.0001, "ly": null}}
+{"qid": "20797661", "O": {"pred": "cat", "c": 1, "lg": -0.0014, "ly": null}}
+{"qid": "20754796", "O": {"pred": "no\nskateboard is brown but small", "c": 0, "lg": -0.3875, "ly": null}}
+{"qid": "202156967", "O": {"pred": "brown.", "c": 1, "lg": -0.5317, "ly": null}}
+{"qid": "20508714", "O": {"pred": "woman and man", "c": 0, "lg": -0.6188, "ly": null}}
+{"qid": "20403344", "O": {"pred": "yes", "c": 1, "lg": -0.0047, "ly": null}}
+{"qid": "20939902", "O": {"pred": "yes", "c": 1, "lg": -0.0129, "ly": null}}
+{"qid": "201902726", "O": {"pred": "speaker box.", "c": 0, "lg": -3.762, "ly": null}}
+{"qid": "201621466", "O": {"pred": "couches", "c": 0, "lg": -7.9263, "ly": null}}
+{"qid": "201536434", "O": {"pred": "right", "c": 1, "lg": -0.4303, "ly": null}}
+{"qid": "201770899", "O": {"pred": "bottle.", "c": 1, "lg": -0.0925, "ly": null}}
+{"qid": "201556938", "O": {"pred": "metallic.", "c": 0, "lg": -0.966, "ly": null}}
+{"qid": "201795103", "O": {"pred": "gray.", "c": 0, "lg": -3.792, "ly": null}}
+{"qid": "20245901", "O": {"pred": "boy.", "c": 0, "lg": -1.4959, "ly": null}}

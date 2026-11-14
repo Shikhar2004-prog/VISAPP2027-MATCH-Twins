@@ -5,7 +5,7 @@
 \subsection{Setting and the Masking Confound}
 \noindent A VLM $f$ maps an image $x\in\mathcal{X}$ and a question $q$ to a distribution over answers, and we write $s(x)=\log p_f(y\mid x,q)$ for the log-likelihood of a fixed answer $y$ (the gold answer for evaluation, the model's own answer $\hat y$ for test-time use). An item carries an \emph{evidence region} $R\subset\Omega$ of the pixel grid $\Omega$: the union of all objects the question refers to (GQA scene-graph boxes) or all instances of the queried category (COCO masks). A \emph{masking operator} $M_o(x,S)$ removes the pixels in $S\subset\Omega$ by an operator $o\in\{\textsc{gray},\textsc{black},\textsc{blur},\textsc{noise},\textsc{inpaint}\}$.
 
-Every masking study since occlusion sensitivity \cite{zeiler2014} reads the \emph{naive drop} $D(x)=s(x)-s(M_o(x,R))$ as the causal contribution of $R$. Recent VLM audits do the same with black boxes, segment masks and evidence erasure \cite{seeingwithout2026,defacto2025,csgr2026}. But $M_o(x,R)$ changes two things at once: it removes the content of $R$, and it inserts an out-of-distribution pattern of the shape of $R$ \cite{hase2021,road2022}. We model both explicitly.
+Every masking study since occlusion sensitivity \cite{zeiler2014} reads the \emph{naive drop} $D(x)=s(x)-s(M_o(x,R))$ as the causal contribution of $R$. Contrastive decoding and region guidance for VLMs do the same with noised or blacked-out inputs \cite{vcd2024,m3id2024,crg2024}. But $M_o(x,R)$ changes two things at once: it removes the content of $R$, and it inserts an out-of-distribution pattern of the shape of $R$ \cite{hase2021,road2022}. We model both explicitly.
 
 \begin{assumption}[Additive effects]\label{as:add}
 For any region $S$,

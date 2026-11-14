@@ -1,0 +1,64 @@
+{"qid": "201902997", "O": {"pred": "computer mouse.", "c": 0, "lg": -1.9037, "ly": null}}
+{"qid": "20982537", "O": {"pred": "people", "c": 0, "lg": -1.3335, "ly": null}}
+{"qid": "20306193", "O": {"pred": "yes", "c": 1, "lg": -0.5764, "ly": null}}
+{"qid": "202218839", "O": {"pred": "pan.", "c": 1, "lg": -0.0504, "ly": null}}
+{"qid": "201952977", "O": {"pred": "left side", "c": 0, "lg": -0.0555, "ly": null}}
+{"qid": "20856960", "O": {"pred": "no", "c": 1, "lg": -0.0003, "ly": null}}
+{"qid": "201974972", "O": {"pred": "tank top.", "c": 1, "lg": -0.2424, "ly": null}}
+{"qid": "201974979", "O": {"pred": "tank top.", "c": 1, "lg": -0.3608, "ly": null}}
+{"qid": "2046473", "O": {"pred": "right", "c": 1, "lg": -0.4292, "ly": null}}
+{"qid": "20942157", "O": {"pred": "woman Answer(s) may vary.", "c": 0, "lg": -1.957, "ly": null}}
+{"qid": "202244099", "O": {"pred": "carrot", "c": 0, "lg": -3.8734, "ly": null}}
+{"qid": "20489632", "O": {"pred": "tan and white checkered.", "c": 0, "lg": -1.5606, "ly": null}}
+{"qid": "201428996", "O": {"pred": "stove top oven", "c": 0, "lg": -0.6679, "ly": null}}
+{"qid": "201481824", "O": {"pred": "yes", "c": 1, "lg": -0.1434, "ly": null}}
+{"qid": "20462075", "O": {"pred": "jacket", "c": 0, "lg": -3.5578, "ly": null}}
+{"qid": "20878946", "O": {"pred": "wide", "c": 1, "lg": -0.2927, "ly": null}}
+{"qid": "201996815", "O": {"pred": "glass", "c": 1, "lg": -0.0039, "ly": null}}
+{"qid": "20303081", "O": {"pred": "sitting.", "c": 0, "lg": -6.8007, "ly": null}}
+{"qid": "20300420", "O": {"pred": "cars and trucks.", "c": 0, "lg": -0.0217, "ly": null}}
+{"qid": "201504960", "O": {"pred": "no\nshorts are blue but small", "c": 0, "lg": -0.1607, "ly": null}}
+{"qid": "201878325", "O": {"pred": "woman wearing hat and coat.", "c": 0, "lg": -1.3458, "ly": null}}
+{"qid": "20648122", "O": {"pred": "yes", "c": 1, "lg": -0.633, "ly": null}}
+{"qid": "20117834", "O": {"pred": "bare", "c": 0, "lg": -6.3745, "ly": null}}
+{"qid": "201056079", "O": {"pred": "male", "c": 1, "lg": -0.0047, "ly": null}}
+{"qid": "201056072", "O": {"pred": "player.", "c": 0, "lg": -5.6607, "ly": null}}
+{"qid": "20672944", "O": {"pred": "left", "c": 1, "lg": -0.0627, "ly": null}}
+{"qid": "201760591", "O": {"pred": "no", "c": 1, "lg": -0.0265, "ly": null}}
+{"qid": "201879167", "O": {"pred": "chair", "c": 0, "lg": -12.3255, "ly": null}}
+{"qid": "20667492", "O": {"pred": "tablecloth", "c": 0, "lg": -1.1655, "ly": null}}
+{"qid": "201056252", "O": {"pred": "standing", "c": 0, "lg": -6.6999, "ly": null}}
+{"qid": "202121334", "O": {"pred": "no", "c": 0, "lg": -2.1271, "ly": null}}
+{"qid": "201763810", "O": {"pred": "yes", "c": 0, "lg": -7.3756, "ly": null}}
+{"qid": "20340772", "O": {"pred": "table and chairs", "c": 0, "lg": -0.9525, "ly": null}}
+{"qid": "20518589", "O": {"pred": "counter top.", "c": 0, "lg": -2.4004, "ly": null}}
+{"qid": "20645705", "O": {"pred": "no\nheater is white but small", "c": 0, "lg": -0.3143, "ly": null}}
+{"qid": "201859351", "O": {"pred": "plastic.", "c": 1, "lg": -0.0037, "ly": null}}
+{"qid": "201976414", "O": {"pred": "no\ntriangular is correct\nAnswer: no", "c": 0, "lg": -0.0207, "ly": null}}
+{"qid": "201640606", "O": {"pred": "woman in blue shirt.", "c": 0, "lg": -5.4733, "ly": null}}
+{"qid": "20692294", "O": {"pred": "left", "c": 1, "lg": -0.0001, "ly": null}}
+{"qid": "201556497", "O": {"pred": "chair", "c": 0, "lg": -1.3459, "ly": null}}
+{"qid": "201624174", "O": {"pred": "pizza pie.", "c": 0, "lg": -0.0393, "ly": null}}
+{"qid": "201492240", "O": {"pred": "socks", "c": 0, "lg": -13.2304, "ly": null}}
+{"qid": "20692079", "O": {"pred": "small", "c": 1, "lg": -0.1203, "ly": null}}
+{"qid": "201153293", "O": {"pred": "giraffe", "c": 1, "lg": -0.0055, "ly": null}}
+{"qid": "20652278", "O": {"pred": "color, color", "c": 0, "lg": -9.5002, "ly": null}}
+{"qid": "20883191", "O": {"pred": "yes", "c": 1, "lg": -0.0127, "ly": null}}
+{"qid": "20797830", "O": {"pred": "personality type personification cat personification personification", "c": 0, "lg": -1.7559, "ly": null}}
+{"qid": "201401744", "O": {"pred": "no", "c": 1, "lg": -0.2529, "ly": null}}
+{"qid": "20536249", "O": {"pred": "standing.", "c": 0, "lg": -4.9682, "ly": null}}
+{"qid": "201467402", "O": {"pred": "color", "c": 1, "lg": -0.1277, "ly": null}}
+{"qid": "20518339", "O": {"pred": "no", "c": 1, "lg": -0.0266, "ly": null}}
+{"qid": "201548930", "O": {"pred": "balloon.", "c": 0, "lg": -2.8447, "ly": null}}
+{"qid": "202169340", "O": {"pred": "yes", "c": 1, "lg": -0.0703, "ly": null}}
+{"qid": "20757114", "O": {"pred": "yes", "c": 1, "lg": -0.0433, "ly": null}}
+{"qid": "202053318", "O": {"pred": "no\nyoung but male", "c": 0, "lg": -0.0183, "ly": null}}
+{"qid": "20435303", "O": {"pred": "paper", "c": 1, "lg": -0.0007, "ly": null}}
+{"qid": "20901821", "O": {"pred": "no", "c": 1, "lg": -0.0165, "ly": null}}
+{"qid": "202100478", "O": {"pred": "no", "c": 1, "lg": -0.4749, "ly": null}}
+{"qid": "20427613", "O": {"pred": "yes", "c": 1, "lg": -0.0003, "ly": null}}
+{"qid": "201975054", "O": {"pred": "no", "c": 1, "lg": -0.0487, "ly": null}}
+{"qid": "202100782", "O": {"pred": "stove top oven.", "c": 0, "lg": -0.4636, "ly": null}}
+{"qid": "201556939", "O": {"pred": "pen cap and pen tip.", "c": 0, "lg": -0.1801, "ly": null}}
+{"qid": "20248178", "O": {"pred": "yes", "c": 1, "lg": -0.0037, "ly": null}}
+{"qid": "20245906", "O": {"pred": "boy Answer him skateboarding.", "c": 0, "lg": -2.0358, "ly": null}}

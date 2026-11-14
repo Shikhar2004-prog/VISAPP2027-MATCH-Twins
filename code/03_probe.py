@@ -19,11 +19,14 @@ ap = argparse.ArgumentParser()
 ap.add_argument("model"); ap.add_argument("dataset"); ap.add_argument("condset")
 ap.add_argument("--n", type=int, default=0); ap.add_argument("--adapter", default=None)
 ap.add_argument("--tag", default=""); ap.add_argument("--bs", type=int, default=12)
+ap.add_argument("--shard", type=int, default=-1); ap.add_argument("--nshard", type=int, default=1)
 args = ap.parse_args()
 
 rows = load_jsonl(f"{PROC}/{args.dataset}.jsonl")
 if args.n:
     rows = rows[: args.n]
+if args.shard >= 0:
+    rows = rows[args.shard::args.nshard]
 ground = {}
 if args.condset == "self":
     for g in load_jsonl(f"{RES}/ground/{args.dataset}.jsonl"):
@@ -43,7 +46,7 @@ else:
     raise SystemExit("bad condset")
 
 name = args.model + (f"+{args.tag}" if args.tag else "")
-out_p = f"{RES}/probe/{name}/{args.dataset}.{args.condset}.jsonl"
+out_p = f"{RES}/probe/{name}/{args.dataset}.{args.condset}.jsonl" + (f".shard{args.shard}" if args.shard >= 0 else "")
 os.makedirs(os.path.dirname(out_p), exist_ok=True)
 done = set()
 if os.path.exists(out_p):

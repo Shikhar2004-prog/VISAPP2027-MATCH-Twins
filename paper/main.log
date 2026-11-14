@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  14 NOV 2026 12:19
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.4.4)  14 NOV 2026 12:33
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -643,6 +643,9 @@ Package bm Info: No bold for \U/msb/m/n, using \pmb.
 Package bm Info: No bold for \OT1/ptm/bx/n, using \pmb.
 Package bm Info: No bold for \OT1/ptm/m/it, using \pmb.
 )
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty
+Package: placeins 2005/04/18  v 2.2
+)
 (./SCITEPRESS.sty
 Conference Style for SCITEPRESS for LaTeX 2e -- version of May 2023
 \titlebox=\skip64
@@ -659,25 +662,25 @@ File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
 (./main.aux)
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 34.
-LaTeX Font Info:    ... okay on input line 34.
-LaTeX Font Info:    Checking defaults for OMS/pzccm/m/n on input line 34.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OMS/pzccm/m/n on input line 35.
 LaTeX Font Info:    Trying to load font information for OMS+pzccm on input line
- 34.
+ 35.
  (/usr/share/texlive/texmf-dist/tex/latex/psnfss/omspzccm.fd
 File: omspzccm.fd 2000/01/03 Fontinst v1.801 font definitions for OMS/pzccm.
 )
-LaTeX Font Info:    ... okay on input line 34.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 34.
-LaTeX Font Info:    ... okay on input line 34.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 34.
-LaTeX Font Info:    ... okay on input line 34.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 34.
-LaTeX Font Info:    ... okay on input line 34.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 34.
-LaTeX Font Info:    ... okay on input line 34.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 34.
-LaTeX Font Info:    ... okay on input line 34.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 35.
+LaTeX Font Info:    ... okay on input line 35.
 
 (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
@@ -704,13 +707,13 @@ e
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
 
-Underfull \hbox (badness 1454) in paragraph at lines 47--47
+Underfull \hbox (badness 1454) in paragraph at lines 48--48
 []\OT1/ptm/m/n/9 Vision-Language Mod-els, Vi-sual Ques-tion An-swer-ing, Vi-sua
 l Ground-ing, Coun-ter-fac-tual Eval-u-a-tion,
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 47--47
+Underfull \hbox (badness 10000) in paragraph at lines 48--48
 
  []
 
@@ -792,12 +795,12 @@ dist/fonts/enc/dvips/base/8r.enc}
 
 
 
-]) (./sec_related.tex [2 <./figs/teaser.pdf>]) (./sec_method.tex
-Underfull \hbox (badness 1210) in paragraph at lines 12--1
-\OT1/ptm/m/n/10 zoom-ins with a trained se-lec-tor (Ro-driguez and
+]
+Underfull \hbox (badness 2744) in paragraph at lines 22--23
+[]\OT1/ptm/b/n/10 An em-pir-i-cal study \OT1/ptm/m/n/10 of eleven open VLMs
  []
 
-(./fig_arch.tex
+) (./sec_related.tex [2 <./figs/teaser.pdf>]) (./sec_method.tex (./fig_arch.tex
 LaTeX Font Info:    Font shape `OT1/phv/m/n' will be
 (Font)              scaled to size 8.99994pt on input line 117.
 LaTeX Font Info:    Font shape `OT1/phv/b/n' will be
@@ -875,24 +878,19 @@ Underfull \hbox (badness 1565) in paragraph at lines 82--1
 \OT1/ptm/m/n/10 At test time no ev-i-dence an-no-ta-tion ex-ists. A
  []
 
-[5]) (./sec_results.tex
-Overfull \hbox (6.0pt too wide) in paragraph at lines 4--5
-[][][][][][] 
- []
-
-(./tables/main.tex)
+) (./sec_results.tex (./tables/main.tex [5])
 <figs/bytype.pdf, id=95, 500.42279pt x 148.30162pt>
 File: figs/bytype.pdf Graphic file (type pdf)
 <use figs/bytype.pdf>
-Package pdftex.def Info: figs/bytype.pdf  used on input line 16.
+Package pdftex.def Info: figs/bytype.pdf  used on input line 14.
 (pdftex.def)             Requested size: 213.41443pt x 63.24571pt.
 <figs/decomp.pdf, id=96, 495.36943pt x 191.20923pt>
 File: figs/decomp.pdf Graphic file (type pdf)
 <use figs/decomp.pdf>
-Package pdftex.def Info: figs/decomp.pdf  used on input line 25.
+Package pdftex.def Info: figs/decomp.pdf  used on input line 23.
 (pdftex.def)             Requested size: 413.62303pt x 159.6635pt.
 
-Underfull \hbox (badness 1168) in paragraph at lines 40--41
+Underfull \hbox (badness 1168) in paragraph at lines 38--39
 \OT1/ptm/b/n/10 Artifact-free mod-els. \OT1/ptm/m/n/10 For Qwen2.5-VL-3B and
  []
 
@@ -905,77 +903,41 @@ Overfull \hbox (40.1869pt too wide) in paragraph at lines 5--18
 <figs/ops.pdf, id=117, 502.0058pt x 159.03918pt>
 File: figs/ops.pdf Graphic file (type pdf)
 <use figs/ops.pdf>
-Package pdftex.def Info: figs/ops.pdf  used on input line 50.
+Package pdftex.def Info: figs/ops.pdf  used on input line 48.
 (pdftex.def)             Requested size: 213.41443pt x 67.61137pt.
  [7 <./figs/decomp.pdf>]
 <figs/qual.pdf, id=145, 509.50351pt x 234.1548pt>
 File: figs/qual.pdf Graphic file (type pdf)
 <use figs/qual.pdf>
-Package pdftex.def Info: figs/qual.pdf  used on input line 61.
+Package pdftex.def Info: figs/qual.pdf  used on input line 59.
 (pdftex.def)             Requested size: 449.59116pt x 206.62137pt.
 <figs/shortcut.pdf, id=146, 249.3315pt x 124.3044pt>
 File: figs/shortcut.pdf Graphic file (type pdf)
 <use figs/shortcut.pdf>
-Package pdftex.def Info: figs/shortcut.pdf  used on input line 74.
+Package pdftex.def Info: figs/shortcut.pdf  used on input line 72.
 (pdftex.def)             Requested size: 213.41443pt x 106.39894pt.
- (./tables/train.tex) [8 <./figs/ops.pdf>]
-(./tables/audit.tex
+ (./tables/train.tex) (./tables/audit.tex
 Overfull \hbox (41.67201pt too wide) in paragraph at lines 5--21
  [][] 
  []
 
-)) (./sec_conclusion.tex [9 <./figs/qual.pdf> <./figs/shortcut.pdf>])
-(./main.bbl
-Underfull \hbox (badness 1052) in paragraph at lines 57--61
-[]\OT1/ptm/m/n/9 Dai, Y., Huang, B., Zhang, H., and Xie, H. (2026).
- []
+)) (./sec_conclusion.tex [8 <./figs/ops.pdf>] [9 <./figs/qual.pdf> <./figs/shor
+tcut.pdf>]) (./main.bbl [10
 
-
-Underfull \hbox (badness 2073) in paragraph at lines 57--61
-\OT1/ptm/m/n/9 ceive ev-i-dence but fail to act.  \OT1/ptm/m/it/9 arXiv preprin
-t
- []
-
-[10]
-Underfull \hbox (badness 2846) in paragraph at lines 200--203
+]
+Underfull \hbox (badness 2846) in paragraph at lines 161--164
 []\OT1/ptm/m/n/9 Marafioti, A., Zo-har, O., Farr[]e, M., et al. (2025).
  []
 
-
-Underfull \hbox (badness 4608) in paragraph at lines 205--211
-[]\OT1/ptm/m/n/9 Menzat, B., S[]uss, M., Wang, R., Steineg-ger, B.,
- []
-
-
-Underfull \hbox (badness 1082) in paragraph at lines 256--260
-\OT1/ptm/m/n/9 Do vision-language mod-els see or guess? mea-
- []
-
-
-Underfull \hbox (badness 1412) in paragraph at lines 256--260
-\OT1/ptm/m/n/9 sur-ing and re-duc-ing textual-prior re-liance with a
- []
-
-
-Underfull \hbox (badness 3884) in paragraph at lines 256--260
-\OT1/ptm/m/n/9 phrasing-controlled bench-mark.  \OT1/ptm/m/it/9 arXiv preprint
- []
-
 [11]
-Underfull \hbox (badness 1354) in paragraph at lines 302--306
+Underfull \hbox (badness 1354) in paragraph at lines 237--241
 []\OT1/ptm/m/n/9 Wang, P., Bai, S., Tan, S., et al. (2024).  Qwen2-
  []
 
 
-Underfull \hbox (badness 1478) in paragraph at lines 302--306
+Underfull \hbox (badness 1478) in paragraph at lines 237--241
 \OT1/ptm/m/n/9 of the world at any res-o-lu-tion.  \OT1/ptm/m/it/9 arXiv prepri
 nt
- []
-
-
-Underfull \hbox (badness 1062) in paragraph at lines 315--320
-\OT1/ptm/m/n/9 grounded and faith-ful rea-son-ing.  \OT1/ptm/m/it/9 arXiv prepr
-int
  []
 
 ) [12
@@ -985,15 +947,19 @@ int
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
  ) 
 Here is how much of TeX's memory you used:
- 16714 strings out of 476182
- 329582 string characters out of 5795596
- 1964975 words of memory out of 5000000
- 38325 multiletter control sequences out of 15000+600000
+ 16730 strings out of 476182
+ 330092 string characters out of 5795596
+ 1965975 words of memory out of 5000000
+ 38337 multiletter control sequences out of 15000+600000
  636634 words of font info for 173 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
- 84i,19n,87p,1469b,1464s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,19n,87p,1492b,1464s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texli
@@ -1005,7 +971,7 @@ ymbol/usyr.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb>
 </usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/tex
 live/texmf-dist/fonts/type1/urw/times/utmri8a.pfb></usr/share/texlive/texmf-dis
 t/fonts/type1/urw/zapfchan/uzcmi8a.pfb>
-Output written on main.pdf (12 pages, 1420154 bytes).
+Output written on main.pdf (12 pages, 1417529 bytes).
 PDF statistics:
  336 PDF objects out of 1000 (max. 8388607)
  188 compressed objects within 2 object streams
