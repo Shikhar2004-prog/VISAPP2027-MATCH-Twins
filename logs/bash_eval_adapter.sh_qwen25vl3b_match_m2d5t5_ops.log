@@ -471,3 +471,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   480/600  43.1 min
   528/600  47.2 min
   576/600  51.4 min
+  600/600  53.6 min
+FINISHED qwen25vl3b+match_m2d5t5 gqa_eval ops
+[qwen25vl3b+match_m2d5t5] pope_eval/ops: 600 todo, 0 done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
