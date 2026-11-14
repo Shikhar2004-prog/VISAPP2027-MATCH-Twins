@@ -1,6 +1,6 @@
 [qwen25vl3b+match_nt] pope_eval/main: 2189 todo, 0 done
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Traceback (most recent call last):
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.  48/2189  7.9 min
+cent call last):
   File "/storage/shikhar/visapp_pos/code/03_probe.py", line 99, in <module>
     m = VLM(args.model, adapter=args.adapter)
   File "/storage/shikhar/visapp_pos/code/vlm.py", line 66, in __init__

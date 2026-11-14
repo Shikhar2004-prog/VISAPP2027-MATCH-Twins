@@ -6,8 +6,11 @@ T  64/12578  1.1 min
   256/12578  4.7 min
   320/12578  5.9 min
   384/12578  7.0 min
-.generate(ims[b:b + args.bs], qs[b:b + args.bs])
-             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  448/12578  8.1 min
+  512/12578  9.3 min
+  576/12578  10.4 min
+  640/12578  11.5 min
+^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
     return func(*args, **kwargs)
   File "/storage/shikhar/visapp_pos/code/vlm.py", line 101, in generate
@@ -33,8 +36,12 @@ T  64/12578  1.1 min
   4864/12578  66.0 min
   4928/12578  67.4 min
   4992/12578  68.6 min
-~~~~~~~~^^^^^^^^^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+  5056/12578  69.8 min
+  5120/12578  70.9 min
+  5184/12578  72.0 min
+  5248/12578  73.2 min
+  5312/12578  74.4 min
+, line 1762, in _call_impl
     return forward_call(*args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
     output = func(self, *args, **kwargs)
@@ -54,7 +61,10 @@ T  64/12578  1.1 min
   8192/12578  98.0 min
   8256/12578  99.5 min
   8320/12578  101.2 min
-              ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  8384/12578  103.0 min
+  8448/12578  104.6 min
+  8512/12578  106.2 min
+^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
     output = func(self, *args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1218, in get_image_features
