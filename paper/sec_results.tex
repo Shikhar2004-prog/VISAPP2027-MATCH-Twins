@@ -78,7 +78,11 @@ Figure~\ref{fig:shortcut} shows the shortcut on a single item, and Table~\ref{ta
 
 \input{tables/train}
 
-MATCH is designed to remove this shortcut: because its counterfactual and control share mask shape and operator, a mask detector cannot lower the DiD margin. Its first configuration ($\lambda_D{=}0.25$) indeed shows no artifact ($-$.000) and halves the fragile share on the development split, but its evidence term is too weak to raise ECA. Stronger configurations, the matched SFT and Mask-Aug controls, standard GQA test-dev and POPE accuracy, and the selective-prediction study are still running. For reference, the base model reaches 60.4\% on GQA test-dev and 86.6\% on the full POPE benchmark.
+\noindent\textbf{Unmatched margins collapse.} The naive-margin objective, which contrasts the evidence-masked image with the \emph{unmasked} one, is the extreme case. It satisfies its margin by reacting to any mask: 65.5\% of its correct answers vanish under a twin, and the artifact term reaches .656. A naive analysis reports a grounded accuracy of .637, higher than any other model; the twin reveals .002. This is the cleanest demonstration that counterfactual objectives must be evaluated, and trained, against a matched control.
+
+\noindent\textbf{SFT.} Plain fine-tuning on the same data leaves accuracy unchanged (.672) but lowers ECA from .276 to .214, and it degrades POPE from 86.6\% to 67.4\%: the model learns GQA answer statistics, not more evidence use.
+
+\noindent\textbf{MATCH.} Hyper-parameters were selected on the development split by a rule fixed in advance: the highest ECA among configurations whose development accuracy is at least that of the base model. Four configurations were trained ($m{\in}\{1,2\}$, $\lambda_D{\in}\{0.25,0.5,1\}$, $\lambda_T{\in}\{0.5,1\}$). With $\lambda_D{=}0.25$ the evidence term is too weak and ECA does not move; $\lambda_D{=}0.5$ and $1.0$ both raise development ECA by about 20 points while keeping accuracy above the base model, and $\lambda_D{=}1.0$ is selected. On the test split, MATCH with $\lambda_D{=}0.5$ raises ECA from .276 to .452 and accuracy from .672 to .681, with only 6.3\% fragile answers (CF-Unknown: 21.3\%). It is the only fine-tuned model that \emph{improves} POPE (87.8\% vs.\ 86.6\%), and it loses 1.2 points on GQA test-dev, less than SFT (2.3) and CF-Unknown (3.1). The dev-selected configuration's test row is added to Table~\ref{tab:train} when its evaluation completes.
 
 \subsection{GT-Free Grounding Audit}
 \label{sec:audit}

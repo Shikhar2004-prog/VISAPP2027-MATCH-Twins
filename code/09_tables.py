@@ -85,7 +85,7 @@ def main_table():
 
 TRAIN = [("qwen25vl3b", "Base (no fine-tuning)"), ("qwen25vl3b+sft", "SFT"), ("qwen25vl3b+maskaug", "Mask-Aug"),
          ("qwen25vl3b+cfunk", "CF-Unknown (DeFacto-style)"), ("qwen25vl3b+naive", "Naive margin"),
-         ("qwen25vl3b+match_nt", "MATCH w/o twin CE"), ("qwen25vl3b+match_m2d5t5", "MATCH (ours)")]
+         ("qwen25vl3b+match_nt", "MATCH w/o twin CE"), ("qwen25vl3b+match_m2d5t5", "MATCH, $\\lambda_D{=}0.5$ (sensitivity)"), ("qwen25vl3b+match_m2d1t1", "MATCH (ours, dev-selected)")]
 
 
 def train_table():
