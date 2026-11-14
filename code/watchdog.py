@@ -55,7 +55,10 @@ def big_ok(n):
 
 def movable(cmd):
     """only independent jobs may change queue: plain probes / grounding without a trained adapter"""
-    return cmd.startswith(("python 03_probe.py", "python 05_ground.py")) and "--adapter" not in cmd
+    if not cmd.startswith(("python 03_probe.py", "python 05_ground.py")):
+        return False
+    m = re.search(r"--adapter (\S+)", cmd)
+    return m is None or os.path.exists(os.path.join(m.group(1), "adapter_model.safetensors"))
 
 
 def compatible(cmd):

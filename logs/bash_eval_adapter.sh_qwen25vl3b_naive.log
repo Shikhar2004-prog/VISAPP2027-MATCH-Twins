@@ -110,3 +110,6 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   2016/2189  124.2 min
   2064/2189  129.8 min
   2112/2189  134.7 min
+  2160/2189  139.1 min
+  2189/2189  141.9 min
+FINISHED qwen25vl3b+naive pope_eval main
