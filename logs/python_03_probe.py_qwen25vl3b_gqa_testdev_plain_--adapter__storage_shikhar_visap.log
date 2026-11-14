@@ -1,8 +1,13 @@
 [qwen25vl3b+match_nt] gqa_testdev/plain: 10146 todo, 2432 dWarnWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloaTrac  64/10146  1.2 min
-all last):
-  File "/storage/shikhar/visapp_pos/code/03_probe.py", line 136, in <module>
-    preds += m.generate(ims[b:b + args.bs], qs[b:b + args.bs])
-             ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  128/10146  2.4 min
+  192/10146  3.5 min
+  256/10146  4.7 min
+  320/10146  5.8 min
+  384/10146  6.9 min
+  448/10146  8.5 min
+  512/10146  10.0 min
+  576/10146  11.5 min
+~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
     return func(*args, **kwargs)
   File "/storage/shikhar/visapp_pos/code/vlm.py", line 101, in generate
@@ -39,9 +44,15 @@ all last):
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^  7232/12578  108.6 min
-iniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
-    return forward_call(*args, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1308, in forward
+  7296/12578  109.9 min
+  7360/12578  111.3 min
+  7424/12578  112.8 min
+  7488/12578  114.1 min
+  7552/12578  115.6 min
+  7616/12578  117.0 min
+  7680/12578  118.3 min
+  7744/12578  119.8 min
+ges/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1308, in forward
     image_embeds = self.get_image_features(pixel_values, image_grid_thw, return_dict=True).pooler_output
                    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
@@ -49,9 +60,14 @@ iniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, i
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1218, in get_image_features
     vision_outputs = self.visual(pixel_values, grid_thw=image_grid_thw, return_dict=True, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1751, in _w  9984/12578  141.4 min
-urn self._call_impl(*args, **kwargs)
-           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+  10048/12578  143.2 min
+  10112/12578  144.9 min
+  10176/12578  146.6 min
+  10240/12578  148.0 min
+  10304/12578  149.1 min
+  10368/12578  150.2 min
+  10432/12578  151.1 min
+e 1762, in _call_impl
     return forward_call(*args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 1002, in wrapper
     outputs = func(self, *args, **kwargs)

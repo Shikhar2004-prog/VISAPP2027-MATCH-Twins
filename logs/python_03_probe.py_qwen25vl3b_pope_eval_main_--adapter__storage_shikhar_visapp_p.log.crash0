@@ -20,8 +20,9 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   1488/2189  125.9 min
   1536/2189  132.6 min
   1584/2189  138.5 min
-type(
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+  1632/2189  145.1 min
+  1680/2189  150.7 min
+
         adapter_name=adapter_name, autocast_adapter_dtype=autocast_adapter_dtype
         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     )
