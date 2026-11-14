@@ -55,3 +55,4 @@
 11-14 01:08 HANG (45 min no log progress) -> killed pid 3991301, requeued on gpu2b: python 03_probe.py qwen25vl3b gqa_dev main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m1d25t1 --tag match_m1d25t1
 11-14 01:10 CRASH -> RETRY on gpu4b: python 03_probe.py internvl3_8b gqa_dev self --bs 8 | torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 26.00 MiB. GPU 0 has a total capacity of 47.53 GiB of which 3.81 MiB is free. Process 3997304 has 
 11-14 01:17 SYNC pushed fdf8fc0
+11-14 01:28 SYNC pushed 014d88d
