@@ -56,3 +56,30 @@ trainable params: 29,933,568 || all params: 3,784,556,544 || trainable%: 0.7909
 {"ce": 1.6995, "ce_twin": 1.5876, "did": 5.6669, "l_did": 0.2146, "step": 1250, "loss": 3.5017, "lr": 0.0, "min": 140.9467}
 {"ce": 0.6123, "ce_twin": 0.5792, "did": 3.4604, "l_did": 1.0267, "step": 1275, "loss": 2.2182, "lr": 0.0, "min": 143.6767}
 {"ce": 0.2984, "ce_twin": 0.3682, "did": 4.3351, "l_did": 0.369, "step": 1300, "loss": 1.0356, "lr": 0.0, "min": 146.3981}
+{"ce": 2.5314, "ce_twin": 3.3004, "did": 2.5404, "l_did": 0.6565, "step": 1325, "loss": 6.4883, "lr": 0.0, "min": 149.2671}
+{"ce": 0.5847, "ce_twin": 0.7105, "did": 4.6514, "l_did": 0.7244, "step": 1350, "loss": 2.0196, "lr": 0.0, "min": 151.9874}
+{"ce": 0.6159, "ce_twin": 0.6272, "did": 5.3538, "l_did": 0.4195, "step": 1375, "loss": 1.6626, "lr": 0.0, "min": 154.699}
+{"ce": 0.6346, "ce_twin": 0.8666, "did": 7.1013, "l_did": 0.1616, "step": 1400, "loss": 1.6629, "lr": 0.0, "min": 157.4361}
+{"ce": 0.9581, "ce_twin": 0.8437, "did": 6.4137, "l_did": 0.0335, "step": 1425, "loss": 1.8353, "lr": 0.0, "min": 160.3019}
+{"ce": 0.9453, "ce_twin": 1.0298, "did": 3.5676, "l_did": 0.7875, "step": 1450, "loss": 2.7626, "lr": 0.0, "min": 163.128}
+{"ce": 1.2995, "ce_twin": 2.4245, "did": 3.818, "l_did": 0.6245, "step": 1475, "loss": 4.3485, "lr": 0.0, "min": 165.9356}
+TRAINED /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_m2d1t1
+[qwen25vl3b+match_m2d1t1] gqa_dev/main: 749 todo, 0 done
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  48/749  1.5 min
+  96/749  2.9 min
+  144/749  4.3 min
+  192/749  5.8 min
+  240/749  7.2 min
+  288/749  8.6 min
+  336/749  10.1 min
+  384/749  11.6 min
+  432/749  13.0 min
+  480/749  14.5 min
+  528/749  16.0 min
+  576/749  17.5 min
+  624/749  18.9 min
+  672/749  20.2 min
+  720/749  21.6 min
+  749/749  22.3 min
+FINISHED qwen25vl3b+match_m2d1t1 gqa_dev main

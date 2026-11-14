@@ -12,3 +12,11 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   320/600  76.8 min
   352/600  84.2 min
   384/600  92.5 min
+  416/600  100.1 min
+  448/600  107.4 min
+  480/600  114.2 min
+  512/600  122.1 min
+  544/600  129.1 min
+  576/600  136.0 min
+  600/600  141.6 min
+FINISHED qwen25vl7b pope_eval ops

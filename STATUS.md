@@ -1,6 +1,6 @@
-# Status (2026-11-14 00:10 UTC)
+# Status (2026-11-14 00:55 UTC)
 
-**Jobs:** 75 finished (0 failed), 6 running, 8 queued.
+**Jobs:** 77 finished (0 failed), 6 running, 6 queued.
 
 Running now:
 
@@ -8,18 +8,19 @@ Running now:
 - `bash eval_adapter.sh qwen25vl3b match_m2d5t5 ops`
 - `bash sweep_dev.sh m1d25t1 1.0 0.25 1.0`
 - `bash eval_adapter.sh qwen25vl3b naive`
-- `bash sweep_dev.sh m2d1t1 2.0 1.0 1.0`
-- `python 03_probe.py qwen25vl7b pope_eval ops --n 600 --bs 8`
+- `python 04_match.py qwen25vl3b match_nt --steps 1500 --gc 1`
+- `python 03_probe.py llavaov7b gqa_eval main --bs 8`
 
 ## Training (Qwen2.5-VL-3B, LoRA)
 
 | variant | step | answer CE | twin CE | DiD (nats) |
 |---|---|---|---|---|
 | qwen25vl3b_cfunk (done) | 1500 | 0.483 | nan | nan |
-| qwen25vl3b_match_m1d25t1 (training) | 1426 | 0.729 | 0.650 | 1.65 |
-| qwen25vl3b_match_m2d1t1 (training) | 1301 | 0.298 | 0.368 | 4.34 |
+| qwen25vl3b_match_m1d25t1 (done) | 1500 | 0.535 | 0.436 | 1.74 |
+| qwen25vl3b_match_m2d1t1 (done) | 1500 | 0.437 | 0.372 | 5.22 |
 | qwen25vl3b_match_m2d25t1 (done) | 1500 | 0.462 | 0.459 | 1.40 |
 | qwen25vl3b_match_m2d5t5 (done) | 1500 | 0.434 | 1.231 | 3.55 |
+| qwen25vl3b_match_nt (training) | 1 | 0.555 | nan | 2.60 |
 | qwen25vl3b_match_v0 (done) | 1500 | 1.244 | 1.595 | 4.55 |
 | qwen25vl3b_naive (done) | 1500 | 0.456 | nan | 12.61 |
 | qwen25vl3b_sft (done) | 1500 | 0.465 | nan | nan |
@@ -38,7 +39,7 @@ Running now:
 | qwen25vl3b+cfunk | pope_eval | 914 | 0.941 | 0.367 | 0.828 | 0.514 | 0.243 | 0.430 |
 | qwen25vl3b+match_m2d5t5 | gqa_eval | 2418 | 0.681 | 0.452 | 0.511 | 0.063 | 0.420 | 0.056 |
 | qwen25vl3b+match_m2d5t5 | pope_eval | 914 | 0.906 | 0.671 | 0.728 | 0.066 | 0.588 | 0.062 |
-| qwen25vl3b+naive | gqa_eval | 1896 | 0.625 | 0.002 | 0.607 | 0.622 | -0.013 | 0.625 |
+| qwen25vl3b+naive | gqa_eval | 2347 | 0.657 | 0.002 | 0.637 | 0.654 | -0.015 | 0.654 |
 | qwen25vl3b+sft | gqa_eval | 2418 | 0.672 | 0.214 | 0.230 | 0.019 | 0.188 | 0.003 |
 | qwen25vl3b+sft | pope_eval | 914 | 0.973 | 0.152 | 0.155 | 0.003 | 0.184 | -0.005 |
 | qwen25vl3b | gqa_eval | 2418 | 0.672 | 0.276 | 0.299 | 0.029 | 0.225 | 0.010 |
@@ -105,21 +106,31 @@ Running now:
 | qwen25vl3b+cfunk|pope_eval | blur | 1.646 | 1.213 | 0.433 |
 | qwen25vl3b+cfunk|pope_eval | noise | 2.846 | 1.360 | 1.486 |
 | qwen25vl3b+cfunk|pope_eval | inpaint | 1.385 | 1.135 | 0.250 |
-| qwen25vl3b+sft|gqa_eval | gray | 0.952 | 0.984 | -0.033 |
-| qwen25vl3b+sft|gqa_eval | black | 0.958 | 0.984 | -0.026 |
-| qwen25vl3b+sft|gqa_eval | blur | 0.930 | 0.961 | -0.031 |
-| qwen25vl3b+sft|gqa_eval | noise | 0.980 | 0.985 | -0.005 |
-| qwen25vl3b+sft|gqa_eval | inpaint | 0.954 | 0.975 | -0.021 |
+| qwen25vl3b+match_m2d5t5|gqa_eval | gray | 4.006 | 3.789 | 0.217 |
+| qwen25vl3b+match_m2d5t5|gqa_eval | black | 3.977 | 3.760 | 0.217 |
+| qwen25vl3b+match_m2d5t5|gqa_eval | blur | 3.886 | 3.704 | 0.182 |
+| qwen25vl3b+match_m2d5t5|gqa_eval | noise | 3.778 | 3.583 | 0.195 |
+| qwen25vl3b+match_m2d5t5|gqa_eval | inpaint | 3.436 | 3.293 | 0.144 |
+| qwen25vl3b+sft|gqa_eval | gray | 1.082 | 1.090 | -0.008 |
+| qwen25vl3b+sft|gqa_eval | black | 1.078 | 1.091 | -0.012 |
+| qwen25vl3b+sft|gqa_eval | blur | 1.027 | 1.039 | -0.012 |
+| qwen25vl3b+sft|gqa_eval | noise | 1.089 | 1.075 | 0.014 |
+| qwen25vl3b+sft|gqa_eval | inpaint | 1.049 | 1.060 | -0.010 |
+| qwen25vl3b+sft|pope_eval | gray | 0.335 | 0.344 | -0.009 |
+| qwen25vl3b+sft|pope_eval | black | 0.229 | 0.245 | -0.016 |
+| qwen25vl3b+sft|pope_eval | blur | 0.380 | 0.383 | -0.004 |
+| qwen25vl3b+sft|pope_eval | noise | 0.349 | 0.362 | -0.013 |
+| qwen25vl3b+sft|pope_eval | inpaint | 0.447 | 0.451 | -0.004 |
 | qwen25vl7b|gqa_eval | gray | 1.652 | 1.627 | 0.024 |
 | qwen25vl7b|gqa_eval | black | 1.625 | 1.611 | 0.014 |
 | qwen25vl7b|gqa_eval | blur | 1.473 | 1.460 | 0.013 |
 | qwen25vl7b|gqa_eval | noise | 1.531 | 1.514 | 0.017 |
 | qwen25vl7b|gqa_eval | inpaint | 1.596 | 1.572 | 0.024 |
-| qwen25vl7b|pope_eval | gray | 1.714 | 1.742 | -0.028 |
-| qwen25vl7b|pope_eval | black | 1.399 | 1.432 | -0.033 |
-| qwen25vl7b|pope_eval | blur | 1.713 | 1.727 | -0.015 |
-| qwen25vl7b|pope_eval | noise | 1.363 | 1.391 | -0.028 |
-| qwen25vl7b|pope_eval | inpaint | 2.071 | 2.070 | 0.001 |
+| qwen25vl7b|pope_eval | gray | 1.776 | 1.805 | -0.029 |
+| qwen25vl7b|pope_eval | black | 1.375 | 1.412 | -0.037 |
+| qwen25vl7b|pope_eval | blur | 1.687 | 1.698 | -0.011 |
+| qwen25vl7b|pope_eval | noise | 1.379 | 1.400 | -0.021 |
+| qwen25vl7b|pope_eval | inpaint | 2.198 | 2.198 | -0.001 |
 | qwen3vl8b|pope_eval | gray | 2.462 | 2.489 | -0.027 |
 | qwen3vl8b|pope_eval | black | 1.999 | 2.047 | -0.048 |
 | qwen3vl8b|pope_eval | blur | 2.053 | 2.070 | -0.017 |
