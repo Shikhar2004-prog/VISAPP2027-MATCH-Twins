@@ -211,3 +211,13 @@
 11-14 04:02 START gpu3: python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16
 11-14 04:03 END(0) gpu5: python 03_probe.py qwen25vl3b pope_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt
 11-14 04:03 END(99) gpu2: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16
+11-14 04:46 END(143) gpu7: python 03_probe.py qwen25vl3b gqa_testdev plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt --bs 16
+11-14 04:46 END(0) gpu2: python 03_probe.py qwen25vl3b gqa_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug
+11-14 04:46 END(0) gpu5: python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt --bs 16
+11-14 04:46 END(0) gpu3: python 03_probe.py qwen25vl3b gqa_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt
+11-14 04:46 END(0) gpu3: python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug --bs 16
+11-14 04:46 END(0) gpu2: python 03_probe.py qwen25vl3b pope_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug
+11-14 04:46 START gpu7: python 03_probe.py qwen25vl3b pope_eval main --n 1000 --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt
+11-14 04:46 START gpu5: python 03_probe.py qwen25vl3b pope_full plain --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt --bs 16
+11-14 04:47 END(143) gpu7: python 03_probe.py qwen25vl3b pope_eval main --n 1000 --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_match_nt --tag match_nt
+11-14 04:47 START gpu7: python 03_probe.py qwen25vl3b gqa_eval main --adapter /storage/shikhar/visapp_pos/ckpt/qwen25vl3b_maskaug --tag maskaug

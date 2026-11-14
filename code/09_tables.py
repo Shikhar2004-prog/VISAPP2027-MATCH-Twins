@@ -99,8 +99,8 @@ def train_table():
         std = []
         for ds in ["gqa_testdev", "pope_full"]:
             p = f"{RES}/probe/{key}/{ds}.plain.jsonl"
-            if os.path.exists(p):
-                R = [json.loads(l) for l in open(p)]
+            R = [json.loads(l) for l in open(p) if l.strip()] if os.path.exists(p) else []
+            if len(R) >= 12000 or (ds == "pope_full" and len(R) >= 9000):
                 std.append(f"{100 * sum(r['O']['c'] for r in R) / len(R):.1f}")
             else:
                 std.append("--")
@@ -120,28 +120,26 @@ def train_table():
 
 
 def audit_table():
-    A, S = J("ground_audit"), J("selective")
-    ms = [m for m in NAMES if m in A]
-    if not ms:
+    A = J("ground_audit")
+    order = [m for m in NAMES if m in A] + [m for m in ["qwen25vl3b+cfunk"] if m in A]
+    if not order:
         open(f"{T}/audit.tex", "w").write(""); return
     feats = ["MSP", "Blind agreement", "Naive self-drop", "Self-twin DiD (ours)"]
     rows = []
-    for f_ in feats:
-        cells = []
-        for m in ms:
-            v = A[m][f_]
-            cells.append(f"{v[0]:.3f}")
-        rows.append(f"{f_} & " + " & ".join(cells) + " \\\\")
-    sel = []
-    for m in ms:
-        if m in S:
-            sel.append(f"{NAMES[m]}: MSP {S[m]['MSP']['aurc']:.3f} vs.\\ +Twin {S[m]['+Twin']['aurc']:.3f}")
-    s = ("\\begin{table}[t]\n\\centering\\small\\setlength{\\tabcolsep}{4pt}\n"
+    for m in order:
+        nm = NAMES.get(m, "Qwen2.5-VL-3B + CF-Unknown")
+        vals = [A[m][f_][0] for f_ in feats]
+        best = max(vals)
+        cells = [(f"\\textbf{{{v:.3f}}}" if v == best else f"{v:.3f}") for v in vals]
+        if m == "qwen25vl3b+cfunk":
+            rows.append("\\midrule")
+        rows.append(f"{nm} & {A[m]['n_test']} & " + " & ".join(cells) + " \\\\")
+    s = ("\\begin{table}[t]\n\\centering\\footnotesize\\setlength{\\tabcolsep}{3pt}\n"
          "\\caption{GT-free grounding audit on GQA-Evidence: AUROC for detecting which \\emph{correct} answers are grounded "
-         "(label from the annotated twin test; selector fit on the development split). For error-based abstention the same features "
-         "do not help (AURC, lower is better; " + "; ".join(sel) + ").}\n\\label{tab:audit}\n"
-         "\\begin{tabular}{l" + "c" * len(ms) + "}\n\\toprule\n"
-         "Signal & " + " & ".join(NAMES[m] for m in ms) + " \\\\\n\\midrule\n"
+         "(label: the annotated twin test; logistic selector fit on the development split; $n$: correct test answers). "
+         "The twin is essential once a model has learned a mask shortcut (last row).}\n\\label{tab:audit}\n"
+         "\\begin{tabular}{lrcccc}\n\\toprule\n"
+         "Model & $n$ & conf. & blind & naive & twin \\\\\n\\midrule\n"
          + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n\\end{table}\n")
     open(f"{T}/audit.tex", "w").write(s)
 

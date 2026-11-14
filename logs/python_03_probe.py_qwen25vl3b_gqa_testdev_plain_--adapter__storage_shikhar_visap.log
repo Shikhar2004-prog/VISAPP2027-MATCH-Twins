@@ -29,9 +29,16 @@ T  64/12578  1.1 min
   1728/12578  31.7 min
   1792/12578  32.8 min
   1856/12578  34.0 min
-ikhar/miniconda3/lib/python3.13/site-packages/peft/peft_model.py", line 1012, in generate
-    return self.get_base_model().generate(*args, **kwargs)
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  1920/12578  35.1 min
+  1984/12578  36.2 min
+  2048/12578  37.2 min
+  2112/12578  38.2 min
+  2176/12578  39.4 min
+  2240/12578  40.5 min
+  2304/12578  41.6 min
+  2368/12578  42.7 min
+  2432/12578  43.9 min
+
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
     return func(*args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/generation/utils.py", line 2669, in generate
@@ -72,13 +79,18 @@ ikhar/miniconda3/lib/python3.13/site-packages/peft/peft_model.py", line 1012, in
   6336/12578  93.5 min
   6400/12578  94.6 min
   6464/12578  95.7 min
-ids,
-    ...<14 lines>...
-        **kwargs,
-    )
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
-    return self._call_impl(*args, **kwargs)
-           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  6528/12578  96.8 min
+  6592/12578  98.0 min
+  6656/12578  99.0 min
+  6720/12578  100.1 min
+  6784/12578  101.1 min
+  6848/12578  102.1 min
+  6912/12578  103.4 min
+  6976/12578  104.5 min
+  7040/12578  105.7 min
+  7104/12578  106.4 min
+  7168/12578  107.4 min
+
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
     return forward_call(*args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1308, in fo  8064/12578  94.7 min
@@ -103,8 +115,14 @@ ids,
   9280/12578  123.9 min
   9344/12578  125.7 min
   9408/12578  127.5 min
-uts = self.visual(pixel_values, grid_thw=image_grid_thw, return_dict=True, **kwargs)
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+  9472/12578  129.2 min
+  9536/12578  130.9 min
+  9600/12578  132.8 min
+  9664/12578  134.5 min
+  9728/12578  136.3 min
+  9792/12578  137.8 min
+  9856/12578  138.6 min
+le.py", line 1751, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
