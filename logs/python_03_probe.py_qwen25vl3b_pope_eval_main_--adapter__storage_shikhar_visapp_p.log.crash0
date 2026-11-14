@@ -10,9 +10,8 @@ Traceback (most recent call last):
     model = cls(
         model,
     ...<3 lines>...
-        low_cpu_mem_usage=low_cpu_mem_usage,
-    )
-  File "/home/shikhar/miniconda3/lib/python3.13/site-packages/peft/peft_model.py", line 180, in __init__
+        low_cpu_mem_usage=low_c  1296/2189  99.3 min
+File "/home/shikhar/miniconda3/lib/python3.13/site-packages/peft/peft_model.py", line 180, in __init__
     self.base_model._cast_adapter_dtype(
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
         adapter_name=adapter_name, autocast_adapter_dtype=autocast_adapter_dtype

@@ -2,8 +2,11 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 T  64/12578  1.1 min
   128/12578  2.2 min
-"/storage/shikhar/visapp_pos/code/03_probe.py", line 136, in <module>
-    preds += m.generate(ims[b:b + args.bs], qs[b:b + args.bs])
+  192/12578  3.3 min
+  256/12578  4.7 min
+  320/12578  5.9 min
+  384/12578  7.0 min
+.generate(ims[b:b + args.bs], qs[b:b + args.bs])
              ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
     return func(*args, **kwargs)
@@ -26,9 +29,11 @@ T  64/12578  1.1 min
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/generation/utils.py", line 3853, in _prefill
     return self(**model_inputs, return_dict=True)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/  4736/12578  63.5 min
-e 1751, in _wrapped_call_impl
-    return self._call_impl(*args, **kwargs)
-           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  4800/12578  64.7 min
+  4864/12578  66.0 min
+  4928/12578  67.4 min
+  4992/12578  68.6 min
+~~~~~~~~^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
     return forward_call(*args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
@@ -45,8 +50,11 @@ e 1751, in _wrapped_call_impl
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
     return forward_call(*args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1308, in fo  8064/12578  94.7 min
-= self.get_image_features(pixel_values, image_grid_thw, return_dict=True).pooler_output
-                   ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  8128/12578  96.5 min
+  8192/12578  98.0 min
+  8256/12578  99.5 min
+  8320/12578  101.2 min
+              ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/utils/generic.py", line 835, in wrapper
     output = func(self, *args, **kwargs)
   File "/home/shikhar/miniconda3/lib/python3.13/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1218, in get_image_features
