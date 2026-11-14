@@ -91,19 +91,18 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
   5696/6440  98.6 min
   5760/6440  99.6 min
   5824/6440  100.5 min
-in
-  5888/7016  103.0 min
-  5952/7016  104.6 min
-  6016/7016  105.5 min
-  6080/7016  106.6 min
-  6144/7016  107.6 min
-  6208/7016  108.6 min
-  6272/7016  109.6 min
-  6336/7016  110.6 min
-  6400/7016  111.5 min
-  6464/7016  112.5 min
-  6528/7016  113.7 min
-  6592/7016  114.8 min
+  5888/6440  101.3 min
+  5952/6440  102.1 min
+  6016/6440  102.9 min
+  6080/6440  103.6 min
+  6144/6440  104.4 min
+  6208/6440  105.1 min
+  6272/6440  105.9 min
+  6336/6440  106.6 min
+  6400/6440  107.3 min
+  6440/6440  107.8 min
+FINISHED qwen25vl3b+maskaug pope_full plain
+ min
   6656/7016  115.7 min
   6720/7016  116.7 min
   6784/7016  117.7 min
