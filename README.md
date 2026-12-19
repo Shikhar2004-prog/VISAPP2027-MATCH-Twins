@@ -2,6 +2,8 @@
 
 Research code and paper sources for measuring and training *evidence use* in vision-language models (VLMs).
 
+**Paper:** [camera-ready PDF](https://shikhar2004-prog.github.io/portfolio/papers/right-answer-wrong-pixels-visapp2027.pdf) · **DOI:** [10.5281/zenodo.25422712](https://doi.org/10.5281/zenodo.25422712)
+
 **Idea.** Masking-based tests ("remove the evidence, see if the answer changes") mix up two effects: losing the evidence, and being disturbed by the mask itself. We add a **twin mask**, the same shape and operator placed on irrelevant pixels. The **twin difference-in-differences** separates *evidence* from *artifact*. The same construction gives:
 
 - **ECA** (evidence-contingent accuracy) and a telescoping decomposition of accuracy into prior, context, evidence and artifact.
